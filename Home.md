@@ -6,7 +6,7 @@ Iré contando poco a poco, cómo progresa el desarrollo el TFG
 
 ## **JULIO 2024**
 
-> **Semana 2** 
+> **Semana 3** 
 
 **Estado del arte**
 
@@ -20,7 +20,7 @@ También me gusta cacharrear y "jugar" con hardware.
 <br />
 
 
-> **Semana 3**
+> **Semana 4**
 
 ¿Qué he hecho esta semana?
 

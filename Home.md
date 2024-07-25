@@ -6,11 +6,35 @@ Iré contando poco a poco, cómo progresa el desarrollo el TFG
 
 ## **JULIO 2024**
 
-**> Estado del arte**
+> **Semana 2** 
+
+**Estado del arte**
 
 ¿Qué me interesa? ¿Sobre qué investigar?
 
 El ámbito de la salud es un tema que me genera gran interes y un campo de la robótica en el que me gustaría sumergirme.
 
 También me gusta cacharrear y "jugar" con hardware.
+
+<br />
+<br />
+
+
+> **Semana 3**
+
+¿Qué he hecho esta semana?
+
+* He estado buscando artículos sobre la monitorización de pacientes mediante sistemas de sensores y el IoT.
+
+* Además, he buscado cómo procesar la información recaudada por los sensores.
+
+* He encontrado un artículo interesante sobre los smart wearable system, dónde habla sobre los tipos de sensores y materiales utilizados para que funcionen de forma eficiente.
+
+<br />
+<br />
+<br />
+
+
+![image](https://github.com/user-attachments/assets/26b62ddc-399c-4a3b-a72b-abf5c6a73e51)
+
 

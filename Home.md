@@ -38,3 +38,20 @@ También me gusta cacharrear y "jugar" con hardware.
 ![image](https://github.com/user-attachments/assets/26b62ddc-399c-4a3b-a72b-abf5c6a73e51)
 
 
+
+***
+## **AGOSTO 2024**
+
+> **Semana 1** 
+
+Esta semana no he podido avanzar puesto que he estado enferma pero he ido a recoger material (sensores, placas) para poder y probando código
+
+<br />
+<br />
+
+
+> **Semana 2** 
+
+
+<br />
+<br />

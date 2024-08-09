@@ -51,7 +51,7 @@ Esta semana no he podido avanzar puesto que he estado enferma pero he ido a reco
 
 
 > **Semana 2** 
-
+Tampoco he podido avanzar esta semana puesto que sigo enferma, a ver si puedo avanzar la semana que viene. 
 
 <br />
 <br />

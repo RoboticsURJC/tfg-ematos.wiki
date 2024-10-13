@@ -24,3 +24,15 @@ Mi motivación principal para realizar este trabajo es aunar el hardware y softw
 - Referencias a estudios científicos, artículos, y otros TFG relacionados.
 - Fuentes que han servido como base para la elaboración del proyecto.
 - Diarios de progreso. (Actualizaciones periódicas sobre los avances logrados)
+
+<br/>
+
+Ariculos utilizamos para la investigación del tema:
+
+<br/>
+
+
+| Nombre del artículo | Journal | Journal Impact Factor | Categoría de JCR | Cuartil de categoría | Indicador de citación de revistas |
+| ------------------- | ------  | --------------------- | --------------   | -------------------- | --------------------------------  |
+|Robot-Delivered Cognitive Stimulation Games for Older Adults: Usability and Acceptability Evaluation|ASSOC COMPUTING MACHINERY|Desconocido|ROBOTICS en ESCI edición|Q2|1.15 (2023)|
+

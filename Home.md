@@ -46,23 +46,3 @@ También me gusta cacharrear y "jugar" con hardware.
 ![image](https://github.com/user-attachments/assets/26b62ddc-399c-4a3b-a72b-abf5c6a73e51)
 
 </details>
-
-
-
-
-***
-## **OCTUBRE 2024**
-
-<details>
-<summary>Semana 3</summary>
-
-<br />
-
-He tenido una crisis con el tema que quería investigar, ya que no sabía cómo plantearlo o cómo ejecutarlo.
-Por ello he decidido seguir investigando más temas que me parecen interesantes.
-
-He encontrado algo que me ha llamado mucho la atención, robotica estimulante para enfermedades neurodegenerativas (por ejemplo, el alzheimer)
-<br />
-<br />
-
-</details>

@@ -1,2 +1,2 @@
 - [Introducción](Home)
-- [Julio](JULIO_2024)
+- [Julio](JULIO-2024)

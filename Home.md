@@ -35,5 +35,6 @@ Ariculos utilizamos para la investigación del tema:
 | Nombre del artículo | Journal | Journal Impact Factor | Categoría de JCR | Cuartil de categoría | Indicador de citación de revistas |
 | ------------------- | ------  | --------------------- | --------------   | -------------------- | --------------------------------  |
 |Robot-Delivered Cognitive Stimulation Games for Older Adults: Usability and Acceptability Evaluation|ASSOC COMPUTING MACHINERY|Desconocido|ROBOTICS en ESCI edición|Q2|1.15 (2023)|
-|DIGIT: A Novel Design for a Low-Cost Compact High-Resolution Tactile Sensor With Application to In-Hand Manipulation|IEEE-INST ELECTRICAL ELECTRONICS ENGINEERS INC|Desconocido|ROBOTICS in SCIE edition|Q2|1.23(2023)|
+| DIGIT: A Novel Design for a Low-Cost Compact High-Resolution Tactile Sensor With Application to In-Hand Manipulation | IEEE-INST ELECTRICAL ELECTRONICS ENGINEERS INC | Desconocido | ROBOTICS in SCIE edition | Q2 | 1.23 (2023)|
+|Use of nonintrusive sensor-based information and communication technology for real-world evidence for clinical trials in dementia |ALZHEIMERS & DEMENTIA, WILEY | Desconocido |CLINICAL NEUROLOGY in SCIE edition|Q1|3.55 (2023)|
 

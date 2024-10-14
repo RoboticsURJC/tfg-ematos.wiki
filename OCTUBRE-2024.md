@@ -10,6 +10,12 @@ He tenido una crisis con el tema que quería investigar, ya que no sabía cómo 
 Por ello he decidido seguir investigando más temas que me parecen interesantes.
 
 He encontrado algo que me ha llamado mucho la atención, robotica estimulante para enfermedades neurodegenerativas (por ejemplo, el alzheimer)
+
+
+
+![thri1004-33-f05](https://github.com/user-attachments/assets/e40b7dcb-b248-44f3-8018-cbd4655e8349)
+
+
 <br />
 <br />
 

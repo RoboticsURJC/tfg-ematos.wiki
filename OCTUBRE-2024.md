@@ -2,7 +2,7 @@
 ## **¿QUÉ HE AVANZADO ESTE MES?**
 
 <details>
-<summary>Semana 3</summary>
+<summary>Semana 2</summary>
 
 <br />
 
@@ -10,6 +10,26 @@ He tenido una crisis con el tema que quería investigar, ya que no sabía cómo 
 Por ello he decidido seguir investigando más temas que me parecen interesantes.
 
 He encontrado algo que me ha llamado mucho la atención, robotica estimulante para enfermedades neurodegenerativas (por ejemplo, el alzheimer)
+<br />
+<br />
+
+</details>
+
+<details>
+<summary>Semana 3</summary>
+
+<br />
+He seguido investigando algún que otro tema más pues no estoy segura todavía por dónde ir.
+Investigando temas relacionados con sensores he encontrado un artículo sobre sensor táctil de con aplicación en la manipulación manual.
+
+<br/>
+<br/>
+
+
+![DIGITs-mounted-on-an-Allegro-multi-finger-hand-To-validate-our-sensor-design-we-learn_Q320](https://github.com/user-attachments/assets/a3926f9f-dd6c-490e-af07-32f309335a31)
+
+ 
+
 <br />
 <br />
 

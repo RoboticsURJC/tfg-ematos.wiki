@@ -34,6 +34,8 @@ Investigando temas relacionados con sensores he encontrado un artículo sobre se
 
 ![DIGITs-mounted-on-an-Allegro-multi-finger-hand-To-validate-our-sensor-design-we-learn_Q320](https://github.com/user-attachments/assets/a3926f9f-dd6c-490e-af07-32f309335a31)
 
+Sigo interesada en buscar ideas relacionadas con la estimulación cognitiva de las personas mayores.
+
  
 
 <br />

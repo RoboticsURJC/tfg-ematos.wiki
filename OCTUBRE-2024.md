@@ -71,6 +71,16 @@ Voy a usar cómo base del proyecto este modelo de "cara"
 
 
 <br />
+(No voy a desarrollar los brazos ya que sería un proyecto "tocho" más)
 <br />
+<br>
+La idea a desarrollar es la siguiente:
+<br />
+
+- Utilizar la cabeza y tronco.
+- Usar cámara para la detección de caras.
+- Añadir al tronco unas ruedas para que el robot pueda interactuar con las personas y pueda seguir su movimento.
+- Para aseguranos de que no se acerque demasiado a la persona me voy a apoyar en un sensor ultrasonido (Aparte de utilizar la visión).
+- Usar microfonos y altavoces para que el robot pueda interactuar con la persona activamente.
 
 </details>

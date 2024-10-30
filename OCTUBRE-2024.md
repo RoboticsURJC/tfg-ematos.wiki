@@ -65,6 +65,12 @@ https://pib.rocks/
 
 https://www.wevolver.com/specs/maki.robot
 
+He descartado este proyecto ya que considero que no tiene un aspecto muy afable para la interacción.
+
+![image](https://github.com/user-attachments/assets/c7ebbe12-ec4a-4c3a-b236-adae3bcca5fc)
+
+
+
 Voy a usar cómo base del proyecto este modelo de "cara"
 
 ![image](https://github.com/user-attachments/assets/5ef7c1f5-d6b1-4150-b2c8-f045a4ef1051)

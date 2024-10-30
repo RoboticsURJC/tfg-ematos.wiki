@@ -46,6 +46,28 @@ Sigo interesada en buscar ideas relacionadas con la estimulación cognitiva de l
 
 <details>
 <summary>Semana 5</summary>
+<br />
+Creo que ya he decidido cómo voy a enfocar el proyecto.
+<br />
+
+<br />
+La idea sigue estando relacionada con la ayuda a la gente mayor.
+Tenía como idea usar sensores para estimular cognitivamente pero descarté la idea puesto que mi tutor me explicó que sería más atractivo usar un humanoide.
+<br />
+
+Pregunté en laboratorio para saber si podría utilizar el Nao, pero no estaban en condiciones de ser usados.
+<br />
+
+Empecé a buscar modelos 3D de robots sociales para poder utilizar y encontre cosas muy interesantes.
+Aquí dejo algunos de los proyectos que he visto.
+
+https://pib.rocks/
+
+https://www.wevolver.com/specs/maki.robot
+
+Voy a usar cómo base del proyecto este modelo de "cara"
+
+![image](https://github.com/user-attachments/assets/5ef7c1f5-d6b1-4150-b2c8-f045a4ef1051)
 
 
 <br />

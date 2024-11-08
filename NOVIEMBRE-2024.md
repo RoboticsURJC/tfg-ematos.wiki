@@ -24,7 +24,14 @@ Tras decidir (por el momento) qué voy hacer, estoy viendo cómo modificar el mo
 
 He estado mirando cómo modificar el modelo 3D.
 
-Creo que voy a utilizar blender para modificar el modelo en el que me voy a basar
+Creo que voy a utilizar blender para modificar el modelo en el que me voy a basar.
+
+He buscado cómo modificar ficheros stl (ficheros para impresión 3D) y me he apoyado en esta página para poder modificar ficheros en blender 
+[Importar ficheros stl](https://geekflare.com/es/best-stl-file-editors/)
+
+
+![image](https://github.com/user-attachments/assets/7e3982f4-f194-461c-8dda-ed144d923018)
+
 <br />
 <br />
 

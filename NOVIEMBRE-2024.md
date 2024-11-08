@@ -23,6 +23,8 @@ Tras decidir (por el momento) qué voy hacer, estoy viendo cómo modificar el mo
 <br />
 
 He estado mirando cómo modificar el modelo 3D.
+
+Creo que voy a utilizar blender para modificar el modelo en el que me voy a basar
 <br />
 <br />
 

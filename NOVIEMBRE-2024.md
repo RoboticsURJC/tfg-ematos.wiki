@@ -12,6 +12,8 @@ Tras decidir (por el momento) qué voy hacer, estoy viendo cómo modificar el mo
 - También tengo que tener en cuenta el tamaño de la screen que voy a utilizar para ver si se necesita hacer el hueco más grande.
 - Tengo que pensar cómo incorporar las ruedas al diseño.
 - Cómo añadir el ultrasonidos en el tronco.
+- Cómo añadir los sensores para percibir el sonido (uno en cada lado de la cabeza).
+
 
 <br />
 

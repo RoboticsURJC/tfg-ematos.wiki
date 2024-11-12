@@ -46,15 +46,22 @@ He buscado cómo modificar ficheros stl (ficheros para impresión 3D) y me he ap
 <summary>Semana 3</summary>
 
 <br />
-Como no me interesa el cuerpo entero del robot, me tengo que quedar con piezas en concreto y no todas
+Como no me interesa el cuerpo entero del robot, me tengo que quedar con piezas en concreto y no todas.
 
-De la carpeta de body me interesa Clavivle right y left 
+<br/>
+<br/>
 
-![image](https://github.com/user-attachments/assets/95829c1a-2bc8-40f0-ab31-0f3789bb34e0)
+![cuerpo](https://github.com/user-attachments/assets/51a1194f-b452-447c-b6af-a76f866c9658)
 
+<br/>
+<br/>
 
-<br />
-<br />
+De momento estas son las piezas que voy a reutilizar y modificar del body
+
+<br/>
+
+![image](https://github.com/user-attachments/assets/7460db91-e291-41b6-940b-5fe5ca2b569d)
+
 
 </details>
 

@@ -39,3 +39,22 @@ He buscado cómo modificar ficheros stl (ficheros para impresión 3D) y me he ap
 
 </details>
 
+
+
+
+<details>
+<summary>Semana 3</summary>
+
+<br />
+Como no me interesa el cuerpo entero del robot, me tengo que quedar con piezas en concreto y no todas
+
+De la carpeta de body me interesa Clavivle right y left 
+
+![image](https://github.com/user-attachments/assets/95829c1a-2bc8-40f0-ab31-0f3789bb34e0)
+
+
+<br />
+<br />
+
+</details>
+

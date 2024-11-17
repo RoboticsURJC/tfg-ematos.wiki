@@ -37,3 +37,11 @@ Para capturar una imagen se puede utilizar:
 ```bash
 rpicam-still -o ~/Desktop/image.jpg
 ```
+
+
+Para capturar un vídeo se puede utilizar:
+
+```bash
+rpicam-vid -o ~/Desktop/video.mp4
+```
+

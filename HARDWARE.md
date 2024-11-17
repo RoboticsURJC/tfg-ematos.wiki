@@ -19,3 +19,7 @@ width="300">
 
 
 Para utilizar la cámara he seguido la siguiente guía: [Pi Camera](https://projects.raspberrypi.org/en/projects/getting-started-with-picamera) 
+
+![Grabación de pantalla 2024-11-17 195431](https://github.com/user-attachments/assets/b622e684-8830-4a17-a081-7d2146fbcbee)
+
+

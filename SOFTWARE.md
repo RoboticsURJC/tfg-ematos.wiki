@@ -1,6 +1,5 @@
-## Software 
 
-### Raspberry Pi OS 
+## Raspberry Pi OS 
 
 ![image](https://github.com/user-attachments/assets/af24dc16-ce37-4a3e-afe4-bd150af6db33)
 

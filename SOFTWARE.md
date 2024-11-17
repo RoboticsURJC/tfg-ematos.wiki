@@ -1,1 +1,18 @@
 ## Software 
+
+### Raspberry Pi OS 
+
+![image](https://github.com/user-attachments/assets/af24dc16-ce37-4a3e-afe4-bd150af6db33)
+
+
+Para realizar el proyecto voy a usar el sistema operativo Raspberry Pi OS. Y me he ayudado de la siguiente página para descargar la imagen 
+([Sistema Operativo](https://www.raspberrypi.com/software/)).
+
+Lo primero que he tenido que hacer es instalar la imagen de disco.
+
+<br>
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/4432d821-6894-4ac2-9897-e54295410627"
+width="700">
+</p>

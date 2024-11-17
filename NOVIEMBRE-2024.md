@@ -1,10 +1,6 @@
 ***
-## **¿QUÉ HE AVANZADO ESTE MES?**
 
-<details>
-<summary>Semana 1</summary>
-
-<br />
+## Semana 1 (1/11/24 - 3/11/24)
 
 Tras decidir (por el momento) qué voy hacer, estoy viendo cómo modificar el modelo 3D del humanoide para que se ajuste a mis requerimientos.
 
@@ -14,15 +10,9 @@ Tras decidir (por el momento) qué voy hacer, estoy viendo cómo modificar el mo
 - Cómo añadir el ultrasonidos en el tronco.
 - Cómo añadir los sensores para percibir el sonido (uno en cada lado de la cabeza).
 
+<br>
 
-<br />
-
-</details>
-
-<details>
-<summary>Semana 2</summary>
-
-<br />
+## Semana 2 (4/11/24 - 10/11/24)
 
 He estado mirando cómo modificar el modelo 3D.
 
@@ -33,13 +23,6 @@ He buscado cómo modificar ficheros stl (ficheros para impresión 3D) y me he ap
 
 
 ![image](https://github.com/user-attachments/assets/7e3982f4-f194-461c-8dda-ed144d923018)
-
-<br />
-<br />
-
-</details>
-
-
 
 
 <details>

@@ -9,3 +9,13 @@ Contenido de la caja de la raspberry que me han dejado en el laboratorio.
 
 <img src="https://github.com/user-attachments/assets/1d425911-c323-4903-8bff-b44772efa7d9"
 width="500">
+
+<br>
+
+## Raspberry Pi Camera Module V2
+
+<img src="https://github.com/user-attachments/assets/34f90deb-9697-4a5f-87ac-988e1e1bd7dd"
+width="300">
+
+
+Para utilizar la cámara he seguido la siguiente guía: [Pi Camera](https://projects.raspberrypi.org/en/projects/getting-started-with-picamera) 

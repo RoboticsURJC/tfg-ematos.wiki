@@ -25,7 +25,15 @@ Una vez instalada:
 
 ## Instalación módulo cámara
 
+Para instalar la librería de la cámara he utilizo los siguientes comandos.
+
 ```bash
 sudo apt update
 sudo apt install python3-picamzero
+```
+
+Para capturar una imagen se puede utilizar:
+
+```bash
+rpicam-still -o ~/Desktop/image.jpg
 ```

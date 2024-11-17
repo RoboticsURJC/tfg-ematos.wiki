@@ -15,3 +15,8 @@ Lo primero que he tenido que hacer es instalar la imagen de disco.
 <img src="https://github.com/user-attachments/assets/4432d821-6894-4ac2-9897-e54295410627"
 width="700">
 </p>
+
+Una vez instalada: 
+- Elegimos qué modelo de dispositivo estamos utilizando.
+- Seleccionamos sistema operativo que queremos instalar. En mi caso he instalado Raspberry Pi OS (64 bits).
+- Elegimos dónde queremos instalar esta imagen. En mi caso lo he instalado el la tarjeta microSD que viene con la raspberry.

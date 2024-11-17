@@ -38,29 +38,7 @@ De momento estas son las piezas que voy a reutilizar y modificar del body
 
 Por otro lado he tenido que poner a punto la raspberry.
 
+Para ello he tenido que instalar un sistema operativo (Raspberry Pi OS).
 
-<details>
-<summary>Semana 3</summary>
-
-<br />
-Como no me interesa el cuerpo entero del robot, me tengo que quedar con piezas en concreto y no todas.
-
-<br/>
-<br/>
-
-![cuerpo](https://github.com/user-attachments/assets/51a1194f-b452-447c-b6af-a76f866c9658)
-
-<br/>
-<br/>
-
-De momento estas son las piezas que voy a reutilizar y modificar del body
-
-<br/>
-
-![image](https://github.com/user-attachments/assets/7460db91-e291-41b6-940b-5fe5ca2b569d)
-
-
-
-Por otro lado he tenido que poner a punto la raspberry.
-</details>
+También he instalado una librería para poder utilizar la Pi Camera.
 

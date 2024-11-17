@@ -24,6 +24,18 @@ He buscado cómo modificar ficheros stl (ficheros para impresión 3D) y me he ap
 
 ![image](https://github.com/user-attachments/assets/7e3982f4-f194-461c-8dda-ed144d923018)
 
+## Semana 3 (11/11/24 - 17/11/24)
+
+Como no me interesa el cuerpo entero del robot, me tengo que quedar con piezas en concreto y no todas.
+
+![cuerpo](https://github.com/user-attachments/assets/51a1194f-b452-447c-b6af-a76f866c9658)
+
+De momento estas son las piezas que voy a reutilizar y modificar del body
+
+![image](https://github.com/user-attachments/assets/7460db91-e291-41b6-940b-5fe5ca2b569d)
+
+Por otro lado he tenido que poner a punto la raspberry.
+
 
 <details>
 <summary>Semana 3</summary>

@@ -1,13 +1,6 @@
 ***
 
-## **PROGRESOS**
-
-<details>
-
-<summary>Semana 3</summary>
-
-<br />
-
+## Semana 3 (15/07/24 - 21/07/24)
 
 **Estado del arte**
 
@@ -17,12 +10,9 @@ El ámbito de la salud es un tema que me genera gran interes y un campo de la ro
 
 También me gusta cacharrear y "jugar" con hardware.
 
-</details>
 
 
-<details>
-
-<summary>Semana 4</summary>
+## Semana 4 (22/07/24 - 28/07/24)
 
 <br />
 

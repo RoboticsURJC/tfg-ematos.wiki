@@ -20,3 +20,12 @@ Una vez instalada:
 - Elegimos qué modelo de dispositivo estamos utilizando.
 - Seleccionamos sistema operativo que queremos instalar. En mi caso he instalado Raspberry Pi OS (64 bits).
 - Elegimos dónde queremos instalar esta imagen. En mi caso lo he instalado el la tarjeta microSD que viene con la raspberry.
+
+
+
+## Instalación módulo cámara
+
+```bash
+sudo apt update
+sudo apt install python3-picamzero
+```

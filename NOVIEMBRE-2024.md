@@ -63,5 +63,7 @@ De momento estas son las piezas que voy a reutilizar y modificar del body
 ![image](https://github.com/user-attachments/assets/7460db91-e291-41b6-940b-5fe5ca2b569d)
 
 
+
+Por otro lado he tenido que poner a punto la raspberry.
 </details>
 

@@ -43,3 +43,7 @@ Para ello he tenido que instalar un sistema operativo (Raspberry Pi OS).
 
 También he instalado una librería para poder utilizar la Pi Camera.
 
+
+## Semana 4 (17/11/24 - 23/11/24)
+
+Esta semana me voy a centrar en buscar y probar algoritmos de detección de caras.

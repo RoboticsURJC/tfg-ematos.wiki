@@ -26,13 +26,19 @@ El módulo de cámara se puede utilizar para tomar videos de alta definición, a
 
 También puede usar las bibliotecas que agrupamos con la cámara para crear efectos.
 
+<br>
 
 
+<p align="center">
 <img src="https://github.com/user-attachments/assets/34f90deb-9697-4a5f-87ac-988e1e1bd7dd"
 width="300">
+</p>
 
+<br>
 
 Para utilizar la cámara he seguido la siguiente guía: [Pi Camera](https://projects.raspberrypi.org/en/projects/getting-started-with-picamera) 
+
+<br>
 
 **Cómo se conecta a la raspberry** 
 
@@ -45,5 +51,7 @@ El acelerador USB Coral agrega un coprocesador Edge TPU a su sistema, lo que per
 
 <br>
 
+<p align="center">
 <img src="https://github.com/user-attachments/assets/4425023d-7508-4d82-b97f-74a4a072e519"
 width="400">
+</p>

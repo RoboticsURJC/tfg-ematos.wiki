@@ -1,5 +1,13 @@
 
 ## Raspberry Pi 4
+
+La [Raspberry Pi](https://raspberrypi.cl/categoria-producto/kits/) es una computadora de bajo costo y con un tamaño compacto, del porte de una tarjeta de crédito, puede ser conectada a un monitor de computador o un TV, y usarse con un mouse y teclado estándar. 
+
+Es un pequeño computador que correo un sistema operativo linux capaz de permitirle a las personas de todas las edades explorar la computación y aprender a programar lenguajes como [Scratch](https://scratch.mit.edu/studios/1567856/) y [Python](https://www.python.org/). 
+
+Es capaz de hacer la mayoría de las tareas típicas de un computador de escritorio, desde navegar en internet, reproducir videos en alta resolución, manipular documentos de ofimática, hasta reproducir juegos.
+
+
 <img src="https://github.com/user-attachments/assets/8adc474b-0022-4a07-ad96-00a97472dcd4"
 width="600">
 
@@ -14,12 +22,28 @@ width="500">
 
 ## Raspberry Pi Camera Module V2
 
+El módulo de cámara se puede utilizar para tomar videos de alta definición, así como fotografías. Es fácil de usar para principiantes, pero tiene mucho que ofrecer a los usuarios avanzados si está buscando expandir su conocimiento. Hay muchos ejemplos en línea de personas que lo usan para “hiperlapse”, cámara lenta y otras aplicaciones de visión artificial. 
+
+También puede usar las bibliotecas que agrupamos con la cámara para crear efectos.
+
+
+
 <img src="https://github.com/user-attachments/assets/34f90deb-9697-4a5f-87ac-988e1e1bd7dd"
 width="300">
 
 
 Para utilizar la cámara he seguido la siguiente guía: [Pi Camera](https://projects.raspberrypi.org/en/projects/getting-started-with-picamera) 
 
+**Cómo se conecta a la raspberry** 
+
 ![Grabación de pantalla 2024-11-17 195431](https://github.com/user-attachments/assets/b622e684-8830-4a17-a081-7d2146fbcbee)
 
 
+## Coral USB Accelerator
+
+El acelerador USB Coral agrega un coprocesador Edge TPU a su sistema, lo que permite la inferencia de aprendizaje automático de alta velocidad en una amplia gama de sistemas, simplemente conectándolo a un puerto USB.
+
+<br>
+
+<img src="https://github.com/user-attachments/assets/4425023d-7508-4d82-b97f-74a4a072e519"
+width="400">

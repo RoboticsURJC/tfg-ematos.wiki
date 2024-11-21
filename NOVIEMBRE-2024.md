@@ -46,4 +46,14 @@ También he instalado una librería para poder utilizar la Pi Camera.
 
 ## Semana 4 (17/11/24 - 23/11/24)
 
-Esta semana me voy a centrar en buscar y probar algoritmos de detección de caras.
+Esta semana  me he centrado en buscar y probar algoritmos de detección de caras.
+
+Para ello he recogido el Coral USB Acceletator ya que la raspberry no tiene toda la potencia que necesito para estos algortimos.
+
+El trabajo está dividido en dos partes:
+
+- Detectar caras.
+- Reconocer las caras.
+
+He empezado por la detección de caras, leyendo artículos y proyetos de detección de cara para saber cómo hacerlo.
+

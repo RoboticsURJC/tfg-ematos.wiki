@@ -44,7 +44,7 @@ Para ello he tenido que instalar un sistema operativo (Raspberry Pi OS).
 También he instalado una librería para poder utilizar la Pi Camera.
 
 
-## Semana 4 (17/11/24 - 23/11/24)
+## Semana 4 (18/11/24 - 24/11/24)
 
 Esta semana  me he centrado en buscar y probar algoritmos de detección de caras.
 
@@ -56,4 +56,11 @@ El trabajo está dividido en dos partes:
 - Reconocer las caras.
 
 He empezado por la detección de caras, leyendo artículos y proyetos de detección de cara para saber cómo hacerlo.
+
+He encontrado artículos sobre la detección de caras utilizando opencv  [open-cv](https://github.com/RoboticsURJC/tfg-ematos/blob/main/articles/Face_Detection_and_Recognition_Using_OpenCV.pdf). 
+
+He utilizado el algoritmo que se describe en el artículo en una asignatura de la carrera pero no funciona del todo bien puesto que no detecta las caras en cualquier circustancia.
+
+Por ello, voy a probar YOLO para detectar las caras.
+
 

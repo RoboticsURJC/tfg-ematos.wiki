@@ -64,3 +64,6 @@ He utilizado el algoritmo que se describe en el artículo en una asignatura de l
 Por ello, voy a probar YOLO para detectar las caras.
 
 
+<br>
+
+## Semana 5 (25/11/24 - 30/11/24)

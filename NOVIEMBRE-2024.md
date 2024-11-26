@@ -104,3 +104,14 @@ pip install ultralytics
 <br>
 
 Una vez instalado YOLO he probado a entrenar un modelo siguiendo la siguiente guía (página oficial de YOLO): [train](https://blog.roboflow.com/how-to-train-yolov8-on-a-custom-dataset/#export-and-upload-weights) 
+
+Al utilizar la cámara he tenido un problemilla puesto que la imagen se veía borrosa.
+
+Esto era debido a que había probado esta herramienta blanco que venía en la caja y que gira la lente.
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/85254df1-fb5e-4f59-baf5-2e57cd7e5a4c"
+width="200">
+</p>
+
+No me había dado cuenta de eso, y buscando el problema encontré que girando la lente enfocas o desenfocas la imagen.

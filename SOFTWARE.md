@@ -61,3 +61,19 @@ Para instalar YOLO utilizamos el siguiente comando:
 pip install ultarlytics
 
 ```
+
+
+## Librería Picamera2
+
+Para utilizar la cámara en mi código he tenido que instalar la librería picamera2.
+
+Me he ayudado de la siguiente página: [picamera2](https://pypi.org/project/picamera2/)
+
+He tenido que utilizar los siguientes comandos:
+
+``` bash
+sudo apt install -y python3-libcamera python3-kms++
+sudo apt install -y python3-prctl libatlas-base-dev ffmpeg libopenjp2-7 python3-pip
+pip3 install numpy --upgrade
+pip3 install picamera2
+``` 

@@ -45,3 +45,19 @@ Para capturar un vídeo se puede utilizar:
 rpicam-vid -o ~/Desktop/video.mp4
 ```
 
+<br>
+
+## YOLOv8
+
+![image](https://github.com/user-attachments/assets/4ed836fa-8628-433a-98b4-00aad4a6cacd)
+
+YOLOv8 es la última iteración de la serie Ultralytics YOLO, diseñada para mejorar el rendimiento de la detección de objetos en tiempo real con funciones avanzadas.
+
+Para su instalación he seguido la seguido la siguiente página: [yolo](https://yolov8.com/) 
+
+Para instalar YOLO utilizamos el siguiente comando:
+
+```bash
+pip install ultarlytics
+
+```

@@ -56,6 +56,13 @@ Para ello he tenido que instalar un sistema operativo (Raspberry Pi OS).
 
 También he instalado una librería para poder utilizar la Pi Camera.
 
+Para probar la cámara utilicé el siguiente comando:
+
+``` bash
+libcamera-hello --timeout 0
+``` 
+
+<br>
 
 ## Semana 4 (18/11/24 - 24/11/24)
 

@@ -101,3 +101,6 @@ Tras la creación del entorno virtual he instalado YOLO:
 ``` bash
 pip install ultralytics
 ```
+<br>
+
+Una vez instalado YOLO he probado a entrenar un modelo siguiendo la siguiente guía (página oficial de YOLO): [train](https://blog.roboflow.com/how-to-train-yolov8-on-a-custom-dataset/#export-and-upload-weights) 

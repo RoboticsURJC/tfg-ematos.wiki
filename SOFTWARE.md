@@ -62,6 +62,7 @@ pip install ultarlytics
 
 ```
 
+<br>
 
 ## Librería Picamera2
 

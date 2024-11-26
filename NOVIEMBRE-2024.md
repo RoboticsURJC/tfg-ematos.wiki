@@ -87,3 +87,17 @@ Me he intentado instalar YOLOv8 (que es la versión más reciente de YOLO), pero
 <img src="https://github.com/user-attachments/assets/fb360f90-7a70-4ae3-ba6c-8ec08c8a0efe"
 width="500">
 </p>
+
+
+Por lo que he tenido que utilizar un entorno virtual para poder instalarlo
+
+``` bash
+python3 -m venv myenv
+source myenv/bin/activate
+```
+
+Tras la creación del entorno virtual he instalado YOLO:
+
+``` bash
+pip install ultralytics
+```

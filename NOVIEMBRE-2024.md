@@ -122,3 +122,5 @@ width="200">
 </p>
 
 No me había dado cuenta de eso, y buscando el problema encontré que girando la lente enfocas o desenfocas la imagen.
+
+Para poder utilizar la cámara he tenido que instalar la librería de picamera2

@@ -23,7 +23,11 @@ He buscado cómo modificar ficheros stl (ficheros para impresión 3D) y me he ap
 
 <br>
 
-<img src="https://github.com/user-attachments/assets/7e3982f4-f194-461c-8dda-ed144d923018" widht="400">
+<p align="center">
+<img src="https://github.com/user-attachments/assets/7e3982f4-f194-461c-8dda-ed144d923018"
+width="600">
+</p>
+
 
 <br>
 
@@ -31,11 +35,20 @@ He buscado cómo modificar ficheros stl (ficheros para impresión 3D) y me he ap
 
 Como no me interesa el cuerpo entero del robot, me tengo que quedar con piezas en concreto y no todas.
 
-![cuerpo](https://github.com/user-attachments/assets/51a1194f-b452-447c-b6af-a76f866c9658)
+
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/51a1194f-b452-447c-b6af-a76f866c9658"
+width="600">
+</p>
+
 
 De momento estas son las piezas que voy a reutilizar y modificar del body
 
-![image](https://github.com/user-attachments/assets/7460db91-e291-41b6-940b-5fe5ca2b569d)
+<p align="center">
+<img src="https://github.com/user-attachments/assets/7460db91-e291-41b6-940b-5fe5ca2b569d"
+width="300">
+</p>
 
 Por otro lado he tenido que poner a punto la raspberry.
 
@@ -67,3 +80,10 @@ Por ello, voy a probar YOLO para detectar las caras.
 <br>
 
 ## Semana 5 (25/11/24 - 30/11/24)
+
+Me he intentado instalar YOLOv8 (que es la versión más reciente de YOLO), pero me ha dado un error:
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/fb360f90-7a70-4ae3-ba6c-8ec08c8a0efe"
+width="500">
+</p>

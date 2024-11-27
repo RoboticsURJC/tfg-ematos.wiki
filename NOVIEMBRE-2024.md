@@ -123,4 +123,8 @@ width="200">
 
 No me había dado cuenta de eso, y buscando el problema encontré que girando la lente enfocas o desenfocas la imagen.
 
-Para poder utilizar la cámara he tenido que instalar la librería de picamera2
+Para poder utilizar la cámara he tenido que instalar la librería de picamera2.
+
+Al intentar ejecutar un programa básico importando la librería picamera2 me dio un error de module not found libcamera.
+
+He tenido reunión con Julio y me ha dicho que 

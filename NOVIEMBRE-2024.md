@@ -128,3 +128,16 @@ Para poder utilizar la cámara he tenido que instalar la librería de picamera2.
 Al intentar ejecutar un programa básico importando la librería picamera2 me dio un error de module not found libcamera.
 
 He tenido reunión con Julio y me ha dicho que pruebe otra vez a instalarme YOLO sin entorno virtual, pues me puede dar problemas a largo plazo.
+
+Al probar a instalar el paquete ultralytics con:
+
+```bash
+sudo apt install python-xyz
+``` 
+
+Me da un error:
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/19f08d06-d4fc-41fa-b7de-622fcea7b159"
+width="500">
+</p>

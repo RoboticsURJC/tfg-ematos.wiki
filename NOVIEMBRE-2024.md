@@ -127,4 +127,4 @@ Para poder utilizar la cámara he tenido que instalar la librería de picamera2.
 
 Al intentar ejecutar un programa básico importando la librería picamera2 me dio un error de module not found libcamera.
 
-He tenido reunión con Julio y me ha dicho que 
+He tenido reunión con Julio y me ha dicho que pruebe otra vez a instalarme YOLO sin entorno virtual, pues me puede dar problemas a largo plazo.

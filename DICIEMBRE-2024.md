@@ -2,3 +2,17 @@
 ## Semana 1 (1/12/24)
 
 Voy a intentar arreglar el error que me da al intentar instalar YOLO.
+
+Como no me funciona instalar el paquete con pip ni con python install voy a intentar instalarlo desde la fuente.
+
+```bash
+git clone https://github.com/ultralytics/ultralytics
+cd ultralytics
+pip install -e ultralytics
+``` 
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/fb6a64c0-5ddf-4a91-a888-279399174895" width="500">
+</p>
+
+Me sigue dando problemas, aunque lo intente descargar desde la fuente.

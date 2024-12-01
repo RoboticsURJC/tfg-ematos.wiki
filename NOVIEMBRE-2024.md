@@ -125,6 +125,16 @@ No me había dado cuenta de eso, y buscando el problema encontré que girando la
 
 Para poder utilizar la cámara he tenido que instalar la librería de picamera2.
 
+<br>
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/1a5af732-91e1-422b-aaf5-f94705cfd018"
+width="500">
+</p>
+
+<br>
+
+
 Al intentar ejecutar un programa básico importando la librería picamera2 me dio un error de module not found libcamera.
 
 He tenido reunión con Julio y me ha dicho que pruebe otra vez a instalarme YOLO sin entorno virtual, pues me puede dar problemas a largo plazo.

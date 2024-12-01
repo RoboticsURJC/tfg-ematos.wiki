@@ -16,3 +16,5 @@ pip install -e ultralytics
 </p>
 
 Me sigue dando problemas, aunque lo intente descargar desde la fuente.
+
+He encontrado esta página que dice que la solución es crear un entorno virtual: [https://github.com/orgs/ultralytics/discussions/5240](solución)

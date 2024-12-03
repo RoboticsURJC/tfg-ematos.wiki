@@ -53,6 +53,12 @@ He probado a realizar un código super sencillo para enteder bien cómo funciona
 
 He buscado alguna solución pero no he encontrado algo que me sirva, por lo que voy a intentar a usar yolo11n.pt que no me da problemas.
 
+He seguido esta página para saber cómo utilizar el modelo: [yolo11](https://docs.ultralytics.com/models/yolo11/#what-are-the-key-improvements-in-ultralytics-yolo11-compared-to-previous-versions)
+
+Este modelo preentrenado utiliza el dataset ([COCO](https://cocodataset.org/#explore)) que tiene 80 clases diferentes. 
+
+Se puede consultar en link anterior.
+
 Una vez que he podido cargar el modelo preentrenado (**yolo11n.pt**), he comprobado las predicciones que me devuelve el modelo.
 
 ![image](https://github.com/user-attachments/assets/471a6974-700c-4f4b-8d10-78f876e56e56)
@@ -60,4 +66,16 @@ Una vez que he podido cargar el modelo preentrenado (**yolo11n.pt**), he comprob
 Y la verdad es que reconoce muy bien a las personas, pero otros objetos no tan bien.
 
 Partiendo de que reconoce persona, voy a sacar los rostros.
+
+Para ello primero voy a pintar los bounding boxes para que se pueda comprobar visual dónde está detectando la persona.
+
+Para ello me apoyo del resultado de la predicción que tiene los siguientes campos: 
+
+
+![image](https://github.com/user-attachments/assets/f447586e-24ea-47c0-8cf6-948bbc2aa968)
+
+
+Una vez he sacado los coordenadas de los objetos detectados puedo dibujar los bounding boxes.
+
+![image](https://github.com/user-attachments/assets/94f0ca67-6154-4f19-a86b-d49cdab0c9c7)
 

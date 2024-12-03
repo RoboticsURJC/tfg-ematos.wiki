@@ -94,3 +94,10 @@ if cls == 0 and conf > 0.5:  # label 0 is person
         person_region = frame[y1:y2, x1:x2]
 
 ``` 
+
+El resultado de combinar yolo y MTCNN es el siguiente:
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/329fae42-8c87-465d-bf59-1881180061d4" width="500">
+</p>
+

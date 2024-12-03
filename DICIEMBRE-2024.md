@@ -40,4 +40,6 @@ Instalando YOLO en mi portátil no he tenido ningún problema.
 <img src="https://github.com/user-attachments/assets/1414a176-40d3-4ab6-ba5f-0c80d80a3d06" width="500">
 </p>
 
-Para empezar a utilizar YOLO he utilizado la siguiente página: [help yolo](https://yolov8.org/)
+Para empezar a utilizar YOLO he utilizado la siguiente página: [help yolo](https://yolov8.org/).
+
+Lo que quiero conseguir entrenar un modelo para que detecte rostros.

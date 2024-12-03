@@ -26,3 +26,19 @@ He encontrado esta página que dice que la solución es crear un entorno virtual
 
 Hablando con mi compañera Julia entendí que tenía que entrenar el modelo en mi pc y luego utilizarlo en las raspberry porque sino me iba a dar muchos problemas, como ya me están dando.
 
+Instalando YOLO en mi portátil no he tenido ningún problema.
+
+<br>
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/65ae901b-c675-4b16-90a8-21c093666fa8" width="500">
+</p>
+
+
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/1414a176-40d3-4ab6-ba5f-0c80d80a3d06" width="500">
+</p>
+
+
+

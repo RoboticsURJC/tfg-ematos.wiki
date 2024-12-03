@@ -43,3 +43,11 @@ Instalando YOLO en mi portátil no he tenido ningún problema.
 Para empezar a utilizar YOLO he utilizado la siguiente página: [help yolo](https://yolov8.org/).
 
 Lo que quiero conseguir entrenar un modelo para que detecte rostros.
+
+He probado a realizar un código super sencillo para enteder bien cómo funciona el entrenamiento pero me da error al intentar cargar el modelo **yolov8.pt**
+
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/8df885c3-29c9-48c8-8b78-8d8da073339a" width="500">
+</p>
+

@@ -51,3 +51,13 @@ He probado a realizar un código super sencillo para enteder bien cómo funciona
 <img src="https://github.com/user-attachments/assets/8df885c3-29c9-48c8-8b78-8d8da073339a" width="500">
 </p>
 
+He buscado alguna solución pero no he encontrado algo que me sirva, por lo que voy a intentar a usar yolo11n.pt que no me da problemas.
+
+Una vez que he podido cargar el modelo preentrenado (**yolo11n.pt**), he comprobado las predicciones que me devuelve el modelo.
+
+![image](https://github.com/user-attachments/assets/471a6974-700c-4f4b-8d10-78f876e56e56)
+
+Y la verdad es que reconoce muy bien a las personas, pero otros objetos no tan bien.
+
+Partiendo de que reconoce persona, voy a sacar los rostros.
+

@@ -1,6 +1,12 @@
 
 ## Raspberry Pi OS 
 
+<br>
+
+Raspberry Pi OS es un sistema operativo gratuito basado en Debian y optimizado para el hardware Raspberry Pi. Raspberry Pi OS es compatible con más de 35 000 paquetes Debian. Recomendamos Raspberry Pi OS para la mayoría de los casos de uso de Raspberry Pi.
+
+<br>
+
 ![image](https://github.com/user-attachments/assets/af24dc16-ce37-4a3e-afe4-bd150af6db33)
 
 

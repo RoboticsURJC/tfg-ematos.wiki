@@ -71,9 +71,7 @@ Para ello primero voy a pintar los bounding boxes para que se pueda comprobar vi
 
 Para ello me apoyo del resultado de la predicción que tiene los siguientes campos: 
 
-
 ![image](https://github.com/user-attachments/assets/f447586e-24ea-47c0-8cf6-948bbc2aa968)
-
 
 Una vez he sacado los coordenadas de los objetos detectados puedo dibujar los bounding boxes.
 
@@ -81,4 +79,18 @@ Una vez he sacado los coordenadas de los objetos detectados puedo dibujar los bo
 
 Tras tener el modelo que detecta personas, lo voy afinar usando otro modelo de deep learning llamado MTCNN.
 
-Me he ayudado de las siguientes páginas: [MTCNN](https://www.kaggle.com/code/timesler/guide-to-mtcnn-in-facenet-pytorch), [MTCNN info](https://cienciadedatos.net/documentos/py34-reconocimiento-facial-deeplearning-python) y [Facenet pytorch](https://github.com/timesler/facenet-pytorch)
+Me he ayudado de las siguientes páginas: [MTCNN](https://www.kaggle.com/code/timesler/guide-to-mtcnn-in-facenet-pytorch), [MTCNN info](https://cienciadedatos.net/documentos/py34-reconocimiento-facial-deeplearning-python) y [Facenet pytorch](https://github.com/timesler/facenet-pytorch).
+
+Cuando he detectado los objetos que hay, quiero quedarme solo con el bounding box de la persona.
+Después aplico MTCNN.
+
+***(remapeo x1, y1, x2, y2 puesto que frame solo entiende de pixels y los valores anteriores son floats)***
+```python
+if cls == 0 and conf > 0.5:  # label 0 is person
+
+        x1, y1, x2, y2 = map(int, box.xyxy[0]) 
+        
+        # get only the person bounding
+        person_region = frame[y1:y2, x1:x2]
+
+``` 

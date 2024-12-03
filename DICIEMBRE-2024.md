@@ -79,3 +79,6 @@ Una vez he sacado los coordenadas de los objetos detectados puedo dibujar los bo
 
 ![image](https://github.com/user-attachments/assets/94f0ca67-6154-4f19-a86b-d49cdab0c9c7)
 
+Tras tener el modelo que detecta personas, lo voy afinar usando otro modelo de deep learning llamado MTCNN.
+
+Me he ayudado de las siguientes páginas: [MTCNN](https://www.kaggle.com/code/timesler/guide-to-mtcnn-in-facenet-pytorch) y [MTCNN info](https://cienciadedatos.net/documentos/py34-reconocimiento-facial-deeplearning-python)

@@ -53,6 +53,8 @@ rpicam-vid -o ~/Desktop/video.mp4
 
 YOLOv8 es la última iteración de la serie Ultralytics YOLO, diseñada para mejorar el rendimiento de la detección de objetos en tiempo real con funciones avanzadas.
 
+Este modelo representa un avance significativo en el campo de la[ detección de](https://docs.ultralytics.com/tasks/detect/) objetos, ya que ofrece un notable equilibrio entre velocidad y precisión. En comparación con las iteraciones anteriores de los modelos YOLO , YOLOv8 destaca como la tecnología más avanzada, ya que ofrece una velocidad de inferencia impresionante sin comprometer la precisión de la detección.
+
 Para su instalación he seguido la seguido la siguiente página: [yolo](https://yolov8.com/) 
 
 Para instalar YOLO utilizamos el siguiente comando:

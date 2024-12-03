@@ -18,3 +18,11 @@ pip install -e ultralytics
 Me sigue dando problemas, aunque lo intente descargar desde la fuente.
 
 He encontrado esta página que dice que la solución es crear un entorno virtual: [https://github.com/orgs/ultralytics/discussions/5240](solución)
+
+
+<br>
+
+## Semana 2 (2/12/24 - 8/12/24)
+
+Hablando con mi compañera Julia entendí que tenía que entrenar el modelo en mi pc y luego utilizarlo en las raspberry porque sino me iba a dar muchos problemas, como ya me están dando.
+

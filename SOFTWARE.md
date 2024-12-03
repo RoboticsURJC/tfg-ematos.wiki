@@ -86,3 +86,13 @@ sudo apt install -y python3-prctl libatlas-base-dev ffmpeg libopenjp2-7 python3-
 pip3 install numpy --upgrade
 pip3 install picamera2
 ``` 
+
+
+## MTCNN 
+
+![image](https://github.com/user-attachments/assets/fbc2be5c-760e-435b-a79d-cdfb6a7fc1c5)
+
+
+MTCNN o Multi-Task Cascaded Convolutional Neural Networks es una red neuronal que detecta rostros y puntos de referencia faciales en imágenes. Fue publicada en 2016 por Zhang et al.
+
+MTCNN es una de las herramientas de detección de rostros más populares y precisas de la actualidad. Consta de 3 redes neuronales conectadas en cascada.

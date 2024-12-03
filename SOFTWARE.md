@@ -96,3 +96,9 @@ pip3 install picamera2
 MTCNN o Multi-Task Cascaded Convolutional Neural Networks es una red neuronal que detecta rostros y puntos de referencia faciales en imágenes. Fue publicada en 2016 por Zhang et al.
 
 MTCNN es una de las herramientas de detección de rostros más populares y precisas de la actualidad. Consta de 3 redes neuronales conectadas en cascada.
+
+Para poder usarlo, hay que descargar la librería facenet-pytorch:
+
+```bash
+pip install facenet-pytorch
+```

@@ -137,7 +137,7 @@ width="500">
 
 Al intentar ejecutar un programa básico importando la librería picamera2 me dio un error de module not found libcamera.
 
-He tenido reunión con Julio y me ha dicho que pruebe otra vez a instalarme YOLO sin entorno virtual, pues me puede dar problemas a largo plazo.
+He tenido reunión con mi tutor y me ha dicho que pruebe otra vez a instalarme YOLO sin entorno virtual, pues me puede dar problemas a largo plazo.
 
 Al probar a instalar el paquete ultralytics con:
 

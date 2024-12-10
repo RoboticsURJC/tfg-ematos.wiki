@@ -118,4 +118,6 @@ Algunos de los algoritmos de reconocimiento que voy a probar para comparar el fu
 - Face Recognition Using FaceNet.
 
 
-He encontrado estos algoritmos en la siguientes páginas: [reconocimiento facial](https://ieeexplore.ieee.org/abstract/document/8974493) y [reconocimiento facial 2](https://codificandobits.com/blog/reconocimiento-facial-machine-learning/)
+He encontrado estos algoritmos en la siguientes páginas: [reconocimiento facial](https://ieeexplore.ieee.org/abstract/document/8974493) y [reconocimiento facial 2](https://codificandobits.com/blog/reconocimiento-facial-machine-learning/).
+
+Según la información que he estado leyendo FaceNet es uno de los sistemas de reconocimiento facial más robustos que existe en la actualidad. De todas formas probaré diferentes modelos de reconocimiento facial.

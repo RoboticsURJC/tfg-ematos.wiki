@@ -114,6 +114,8 @@ Algunos de los algoritmos de reconocimiento que voy a probar para comparar el fu
 - Face Recognition Using Eigen Faces.
 - Face Recognition Using Fisherfase.
 - Face Recognition Using LBP.
+- Face Recognition Using one shot learning.
+- Face Recognition Using FaceNet.
 
 
-He encontrado estos algoritmos en la siguiente página: [reconocimiento facial](https://ieeexplore.ieee.org/abstract/document/8974493)
+He encontrado estos algoritmos en la siguientes páginas: [reconocimiento facial](https://ieeexplore.ieee.org/abstract/document/8974493) y [reconocimiento facial 2](https://codificandobits.com/blog/reconocimiento-facial-machine-learning/)

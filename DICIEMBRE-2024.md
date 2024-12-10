@@ -108,3 +108,12 @@ El resultado de combinar yolo y MTCNN es el siguiente:
 ## Semana 2 (9/12/24 - 15/12/24)
 
 Esta semana voy a dedicarla a probar algoritmos de identificación facial.
+
+Algunos de los algoritmos de reconocimiento que voy a probar para comparar el funcionamiento son:
+
+- Face Recognition Using Eigen Faces.
+- Face Recognition Using Fisherfase.
+- Face Recognition Using LBP.
+
+
+He encontrado estos algoritmos en la siguiente página: [reconocimiento facial](https://ieeexplore.ieee.org/abstract/document/8974493)

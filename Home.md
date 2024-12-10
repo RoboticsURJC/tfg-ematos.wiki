@@ -38,4 +38,5 @@ Ariculos utilizamos para la investigación del tema:
 | DIGIT: A Novel Design for a Low-Cost Compact High-Resolution Tactile Sensor With Application to In-Hand Manipulation | IEEE-INST ELECTRICAL ELECTRONICS ENGINEERS INC | Desconocido | ROBOTICS in SCIE edition | Q2 | 1.23 (2023)|
 |Use of nonintrusive sensor-based information and communication technology for real-world evidence for clinical trials in dementia |ALZHEIMERS & DEMENTIA, WILEY | Desconocido |CLINICAL NEUROLOGY in SCIE edition|Q1|3.55 (2023)|
 | The impact of serious games with humanoid robots on mild cognitive impairment older adults | INTERNATIONAL JOURNAL OF HUMAN-COMPUTER STUDIES | | COMPUTER SCIENCE, CYBERNETICS in SCIE edition| Q1 | 1.38 (2023)|
+|An improved face recognition algorithm and its application in attendance management system|ELSEVIER|2.7 (2023)|COMPUTER SCIENCE, THEORY & METHODS in ESCI edition|Q2|0.81 (2023)|
 

@@ -111,7 +111,7 @@ Esta semana voy a dedicarla a probar algoritmos de identificación facial.
 
 Algunos de los algoritmos de reconocimiento que voy a probar para comparar el funcionamiento son:
 
-- Face Recognition Using Eigen Faces.
+- Face Recognition Using Eigen Faces. ([Código python](https://scikit-learn.org/stable/auto_examples/applications/plot_face_recognition.html))
 - Face Recognition Using Fisherfase.
 - Face Recognition Using LBP.
 - Face Recognition Using one shot learning.

@@ -111,7 +111,7 @@ Esta semana voy a dedicarla a probar algoritmos de identificación facial.
 
 Algunos de los algoritmos de reconocimiento que voy a probar para comparar el funcionamiento son:
 
-- Face Recognition Using Eigen Faces. ([Código python](https://scikit-learn.org/stable/auto_examples/applications/plot_face_recognition.html))
+- Face Recognition Using Eigen Faces. 
 - Face Recognition Using Fisherfase.
 - Face Recognition Using LBP.
 - Face Recognition Using one shot learning.
@@ -121,3 +121,23 @@ Algunos de los algoritmos de reconocimiento que voy a probar para comparar el fu
 He encontrado estos algoritmos en la siguientes páginas: [reconocimiento facial](https://ieeexplore.ieee.org/abstract/document/8974493) y [reconocimiento facial 2](https://codificandobits.com/blog/reconocimiento-facial-machine-learning/).
 
 Según la información que he estado leyendo FaceNet es uno de los sistemas de reconocimiento facial más robustos que existe en la actualidad. De todas formas probaré diferentes modelos de reconocimiento facial.
+
+
+### - Eigen Faces: 
+
+([Código python](https://scikit-learn.org/stable/auto_examples/applications/plot_face_recognition.html))
+
+Probando este algoritmo, me di cuenta que el dataset que utiliza tiene la siguiente forma:
+
+![image](https://github.com/user-attachments/assets/a7ef70b7-0127-47c7-bca8-289fe7d918f8)
+
+
+Por lo que he creado un dataset propio con imagenes de internet (haré uno con mi cara y mis familiares) para probar el modelo.
+
+No me ha funcionado bien con mi propio dataset. Puede ser que haya fallado porque no hay suficientes datos para entrenar el modelo o que no haya creado adecuadamente el dataset.
+
+Aquí se puede observar como el modelo "no da ni una".
+
+![image](https://github.com/user-attachments/assets/bc6cf5de-bef4-45ee-a206-f30b6ddfc7b9)
+
+

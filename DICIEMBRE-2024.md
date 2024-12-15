@@ -141,3 +141,6 @@ Aquí se puede observar como el modelo "no da ni una".
 ![image](https://github.com/user-attachments/assets/bc6cf5de-bef4-45ee-a206-f30b6ddfc7b9)
 
 
+### - Fisherfase: 
+
+[Código python](https://iq.opengenus.org/face-recognition-using-fisherfaces/)

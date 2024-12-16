@@ -146,3 +146,12 @@ Aquí se puede observar como el modelo "no da ni una".
 [Código python](https://iq.opengenus.org/face-recognition-using-fisherfaces/)
 
 [Código python ejemplo](https://github.com/bytefish/facerec)
+
+
+## Semana 3 (16/12/24 - 22/12/24)
+
+Esta semana continuo probando modelos de reconocimento facial.
+
+### - FaceNet: 
+
+[Código python](https://codificandobits.com/tutorial/reconocimiento-facial-machine-learning-python/)

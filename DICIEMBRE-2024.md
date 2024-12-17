@@ -147,6 +147,38 @@ Aquí se puede observar como el modelo "no da ni una".
 
 [Código python ejemplo](https://github.com/bytefish/facerec)
 
+No he podido probar el código puesto que me falla una librería que no puedo instalar.
+
+<br>
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/7eba43f9-cae7-4dfd-bfce-c4aea9fff9bf" width="500">
+</p>  
+ 
+<br>
+
+Lo he intentado con pip y apt install pero no existe el paquete.
+
+
+**Con pip install:**
+``` bash
+elisa@victus-16:~/uni/24-25/tfg-ematos$ pip install tinyfacerec
+Defaulting to user installation because normal site-packages is not writeable
+ERROR: Could not find a version that satisfies the requirement tinyfacerec (from versions: none)
+ERROR: No matching distribution found for tinyfacerec
+``` 
+
+**Con apt install:**
+
+
+``` bash
+elisa@victus-16:~/uni/24-25/tfg-ematos$ sudo apt install tinyfacerec
+Reading package lists... Done
+Building dependency tree... Done
+Reading state information... Done
+E: Unable to locate package tinyfacerec
+``` 
+
 
 ## Semana 3 (16/12/24 - 22/12/24)
 

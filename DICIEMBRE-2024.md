@@ -140,6 +140,14 @@ Aquí se puede observar como el modelo "no da ni una".
 
 ![image](https://github.com/user-attachments/assets/bc6cf5de-bef4-45ee-a206-f30b6ddfc7b9)
 
+He añadido más muestras a mi dataset y he creado un csv que contiene los datos del nombre de la persona.
+
+Ha mejorado un poco la predicción pero sigue sin ser muy preciso.
+
+![image](https://github.com/user-attachments/assets/73af4ccf-be53-486c-b6de-385f02a83024)
+
+
+
 
 ### - Fisherfase: 
 

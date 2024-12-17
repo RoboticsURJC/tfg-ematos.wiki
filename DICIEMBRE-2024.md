@@ -212,3 +212,6 @@ facenet = load_model('facenet_keras.h5')
 ``` 
 
 ![image](https://github.com/user-attachments/assets/37af0aed-cd2b-45ed-a85f-91c22b23f112)
+
+
+### - LBP (Local Binary Patterns): 

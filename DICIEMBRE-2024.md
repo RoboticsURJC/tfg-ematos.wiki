@@ -155,3 +155,14 @@ Esta semana continuo probando modelos de reconocimento facial.
 ### - FaceNet: 
 
 [Código python](https://codificandobits.com/tutorial/reconocimiento-facial-machine-learning-python/)
+
+Me sale un error al intentar cargar el modelo:
+
+``` python3
+
+from keras.models import load_model
+facenet = load_model('facenet_keras.h5')
+
+``` 
+
+![image](https://github.com/user-attachments/assets/37af0aed-cd2b-45ed-a85f-91c22b23f112)

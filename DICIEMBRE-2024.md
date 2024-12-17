@@ -179,6 +179,12 @@ Reading state information... Done
 E: Unable to locate package tinyfacerec
 ``` 
 
+<br>
+
+También he intentado utilizar el repositorio que contiene la fuente pero las últimas actualizaciones del repositorio ([facerec-code](https://github.com/bytefish/facerec)) son de hace 6 años. 
+
+Preguntando a mi tutor Julio y me ha dicho que probablemente no me funcione porque las librerías están obsoletas.
+
 
 ## Semana 3 (16/12/24 - 22/12/24)
 

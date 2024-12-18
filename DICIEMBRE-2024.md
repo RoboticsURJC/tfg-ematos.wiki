@@ -214,4 +214,11 @@ facenet = load_model('facenet_keras.h5')
 ![image](https://github.com/user-attachments/assets/37af0aed-cd2b-45ed-a85f-91c22b23f112)
 
 
-### - LBP (Local Binary Patterns): 
+Puede ser que el error que me sale se deba a que tengo un "batiburrillo" con las librerías que tengo instaladas en mi pc.
+
+Me ha dicho mi tutor que mejor me cree un entorno virtual para evitar conflitos entre librerías.
+
+También me ha sugerido que me lea el tfg de uno de sus alumnos [TFG Javier Martinez](https://github.com/RoboticsURJC/tfg-jmartinez) que realizó un tfg enfocado en da detección de emociones para entender mejor los pasos para entrenar un modelo.
+
+
+

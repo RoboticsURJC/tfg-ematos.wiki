@@ -222,3 +222,6 @@ También me ha sugerido que me lea el tfg de uno de sus alumnos [TFG Javier Mart
 
 
 
+## Semana 4 (23/12/24 - 29/12/24)
+
+Ya estamos de vacaciones de Navidad y empiezan los examenes finales por lo que podré avanzar poquito esta semana.

@@ -1,0 +1,1 @@
+Infrarojos en el suelo para escalar

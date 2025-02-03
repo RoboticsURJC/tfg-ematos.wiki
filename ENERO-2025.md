@@ -10,6 +10,7 @@ Estudiando para el examen de robótica de servicios, más concretamente el tema 
 ## Semana 4 (20/01/25 - 26/01/2025)
 
 Esta semana intentaré generar el dataset, ya que no he tenido mucho tiempo con los examenes y las fiestas.
+
 He estado un poco confusa con el tema del etiquetado y cómo hacerlo por lo que pregunté a mi tutor Julio y me recomendo una serie de páginas que me pueden ayudar.
 
 - [Labelbox](https://labelbox.com/)

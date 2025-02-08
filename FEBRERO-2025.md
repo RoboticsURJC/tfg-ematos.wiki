@@ -1,6 +1,7 @@
 ***
 ## Semana 1 (3/02/24 - 9/02/2025)
 
+### Etiquetado :label:
 **¿Qué el etiquetado de imágenes?** 
 
 El etiquetado de imágenes es el proceso de asociar etiquetas o marcas textuales a elementos específicos de una imagen (nombres de archivo, descripciones, etc.). Estas etiquetas se utilizan para describir y categorizar el contenido visual de la imagen, de modo que los sistemas de inteligencia artificial (IA) puedan comprenderla, analizarla y procesarla eficazmente. 
@@ -63,4 +64,20 @@ Aquí puedes ver el fichero csv generado:
 [labels_my-project-name_2025-02-08-11-56-05.csv](https://github.com/user-attachments/files/18718086/labels_my-project-name_2025-02-08-11-56-05.csv)
 
 
+### Identificación :smile: 
 
+<p align="center">
+ <img src="https://github.com/user-attachments/assets/7dc3776e-1661-4856-b045-c2afd6bc7fb6" width="500">
+</p>
+
+<br>
+
+Una vez que he etiquetado las imágenes, el siguiente paso es identificar a la persona.
+
+Ya estuve el mes de Diciembre probando algoritmos de reconocimiento/identificación facial pero no me funcionaron del todo bien puesto que estaban hechos para dataset muy concretos. 
+
+Por ello, he creado un cojunto de imagenes etiquetadas para proceder al entrenamiento de un modelo que sea capaz de reconocer/identificar una cara.
+
+Aquí se encuentra las etiquetas de las imagenes en formato YOLO [YOLO format ](https://github.com/RoboticsURJC/tfg-ematos/blob/main/test/labels_my-project-name_2025-02-08-12-12-02.zip)
+
+Este vídeo me ha ayudado a enteder como funcionan los ficheros que se han descargado al etiquetar las imágenes. ([ayuda](https://www.youtube.com/watch?v=XT-kOEa99mM))

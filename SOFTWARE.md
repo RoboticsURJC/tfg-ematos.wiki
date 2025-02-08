@@ -121,4 +121,5 @@ Es perfecto para pequeños proyectos de aprendizaje profundo de visión artifici
 La aplicación se escribió en TypeScript y se basa en el dúo React/Redux.
 
 Se puede encontrar esta página en el siguient link: [Make Sense ai](https://www.makesense.ai/)
+
 La información sobre Make Sense ai se puede encontrar  [Informacion](https://github.com/SkalskiP/make-sense)

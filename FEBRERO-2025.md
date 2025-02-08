@@ -10,3 +10,5 @@ El etiquetado de imágenes es el proceso de asociar etiquetas o marcas textuales
 <br>
 
 Voy a etiquetar imágenes para conseguir que el robot reconozca/identifique a la persona que tiene de frente.
+
+<img src="https://github.com/user-attachments/assets/72761539-1d49-4269-8885-cc611f258779" width="500">

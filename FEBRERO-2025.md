@@ -78,6 +78,10 @@ Ya estuve el mes de Diciembre probando algoritmos de reconocimiento/identificaci
 
 Por ello, he creado un cojunto de imagenes etiquetadas para proceder al entrenamiento de un modelo que sea capaz de reconocer/identificar una cara.
 
-Aquí se encuentra las etiquetas de las imagenes en formato YOLO [YOLO format ](https://github.com/RoboticsURJC/tfg-ematos/blob/main/test/labels_my-project-name_2025-02-08-12-12-02.zip)
+Aquí se encuentra las etiquetas de las imagenes en formato YOLO [YOLO format](https://github.com/RoboticsURJC/tfg-ematos/blob/main/test/labels_my-project-name_2025-02-08-12-12-02.zip).
 
-Este vídeo me ha ayudado a enteder como funcionan los ficheros que se han descargado al etiquetar las imágenes. ([ayuda](https://www.youtube.com/watch?v=XT-kOEa99mM))
+Estos vídeos me han ayudado a enteder como funcionan los ficheros que se han descargado al etiquetar las imágenes. 
+
+- [Ayuda 1 (YOLO 3)](https://www.youtube.com/watch?v=XT-kOEa99mM)
+
+- [Ayuda 2 (YOLO 11)](https://www.youtube.com/watch?v=LivJ-lzM-bM)

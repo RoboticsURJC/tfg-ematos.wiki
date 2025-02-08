@@ -86,7 +86,7 @@ sudo apt install -y python3-prctl libatlas-base-dev ffmpeg libopenjp2-7 python3-
 pip3 install numpy --upgrade
 pip3 install picamera2
 ``` 
-
+<br>
 
 ## MTCNN 
 
@@ -102,3 +102,23 @@ Para poder usarlo, hay que descargar la librería facenet-pytorch:
 ```bash
 pip install facenet-pytorch
 ```
+
+<br>
+
+## Make Sense ia 
+
+<br>
+
+<img src="https://github.com/user-attachments/assets/b769fe3f-3ea8-482e-9261-96f0ff0d5827" width="600">
+
+<br>
+<br>
+
+Es una herramienta en línea gratuita para etiquetar fotos. Gracias al uso de un navegador, no requiere ninguna instalación complicada: solo visite el sitio web y estará listo. 
+
+Es perfecto para pequeños proyectos de aprendizaje profundo de visión artificial, lo que hace que el proceso de preparación de un conjunto de datos sea mucho más fácil y rápido. Las etiquetas preparadas se pueden descargar en uno de los múltiples formatos compatibles. 
+
+La aplicación se escribió en TypeScript y se basa en el dúo React/Redux.
+
+Se puede encontrar esta página en el siguient link: [Make Sense ai](https://www.makesense.ai/)
+La información sobre Make Sense ai se puede encontrar  [Informacion](https://github.com/SkalskiP/make-sense)

@@ -38,6 +38,29 @@ Para esta prueba de etiquetado me he hecho multitud de fotos con diferentes luce
 <br>
 
 <p align="center">
- <img src="https://github.com/user-attachments/assets/30c5df2d-ec08-4f20-ab14-27de06f401ae" width="350">
+ <img src="https://github.com/user-attachments/assets/1e0311ce-fc29-4445-9884-5bcc9d73162a" width="500">
 </p>
+
+Una vez que he añadido etiqueta a todas las imágenes he exportado las anotaciones.
+
+<br>
+ 
+<p align="center">
+ <img src="https://github.com/user-attachments/assets/0eea7858-aadd-4777-81e2-7075cf2bfc98" width="500">
+</p>
+
+<br>
+
+Si exportas Single CSV file, estamos exportando un csv que contiene la etiqueta de cada imagen con el tamaño del bounding box.
+
+<br>
+ 
+<p align="center">
+ <img src="https://github.com/user-attachments/assets/54d85b53-79fd-45f5-927b-b98555c9b330" width="600">
+</p>
+
+Aquí puedes ver el fichero csv generado:
+[labels_my-project-name_2025-02-08-11-56-05.csv](https://github.com/user-attachments/files/18718086/labels_my-project-name_2025-02-08-11-56-05.csv)
+
+
 

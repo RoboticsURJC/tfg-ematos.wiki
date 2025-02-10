@@ -89,3 +89,12 @@ Estos vídeos me han ayudado a enteder como funcionan los ficheros que se han de
 <br>
 
 ## Semana 2 (10/02/24 - 16/02/2025)
+
+El etiquetado que hice la semana pasada es útil para etiquetar nuevos objetos para identificación de YOLO pero no es lo más eficiente para reconocer caras.
+
+Para evitar conflictos de paquetes/librerias que necesito usar voy a usar conda (entorno virtual).
+
+Cómo instalar conda: [conda](https://www.hostinger.es/tutoriales/instalar-anaconda-python-en-ubuntu)
+
+
+

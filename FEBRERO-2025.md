@@ -230,3 +230,5 @@ He tenido que instalar los paquetes de la siguinte forma:
  conda install -c conda-forge cudatoolkit=11.0 cudnn=8.0.5
 ```
 Se ha instalado pero de todas formas sigue sin detectarme GPU.
+
+[keras](https://github.com/D2KLab/FaceRec/tree/master/model)

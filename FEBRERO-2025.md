@@ -96,5 +96,36 @@ Para evitar conflictos de paquetes/librerias que necesito usar voy a usar conda 
 
 Cómo instalar conda: [conda](https://www.hostinger.es/tutoriales/instalar-anaconda-python-en-ubuntu)
 
+Para empezar con la identificación de persona estoy probando un código para ver cómo funciona  [kaggle](https://www.kaggle.com/code/yhuan95/face-recognition-with-facenet) pero me están surgiendo problemas con las librerias.
 
 
+``` ipynb  
+from keras.models import load_model
+``` 
+``` bash
+ModuleNotFoundError                       Traceback (most recent call last)
+Cell In[54], [line 26](vscode-notebook-cell:?execution_count=54&line=26)
+     [23](vscode-notebook-cell:?execution_count=54&line=23) print(tf.__version__)  # Verifica la versión de TensorFlow
+     [25](vscode-notebook-cell:?execution_count=54&line=25) # Verifica si el modelo 'load_model' está disponible
+---> [26](vscode-notebook-cell:?execution_count=54&line=26) from keras.models import load_model
+
+ModuleNotFoundError: No module named 'keras'
+``` 
+
+Me sale que no encuentra el módulo 'keras' pero si que está instalado:
+
+``` bash
+(tfg) elisa@victus-16:~/uni/tfg-ematos/test/detection$ pip list | grep keras
+keras                                3.8.0
+ 
+``` 
+
+También me ha dado fallo al importar el módulo mtcnn pero era porque no estaba utilizando el kernel que necesitaba.
+
+Para hacer funcionar mi programa en el entorno virtual he tenido que instalar las siguientes librerias:
+
+``` bash
+
+pip install mtcnn ipykernel tensorflow
+
+``` 

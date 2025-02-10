@@ -185,20 +185,6 @@ if len(results) == 0:
 <br>
 
 
-Además, he tenido que cambiar en la funcion **load_dataset** la forma de pasar el path a **load_face**:
-
-``` python
-# Esta forma no funcionaba ya que no encontraba fichero/directorio
-path = dir + subdir + '/'
-faces = load_face(path)
-
-#Lo he sustituido por 
-faces = load_face(dir)
-``` 
-
-<br>
-
-
 He tenido que instalar los paquetes de cudatoolkit y cudnn para poder usar la GPU y no tarde tanto en ejecutar el programa.
 
 ``` bash 

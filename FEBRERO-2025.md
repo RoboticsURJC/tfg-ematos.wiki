@@ -98,6 +98,7 @@ Cómo instalar conda: [conda](https://www.hostinger.es/tutoriales/instalar-anaco
 
 Para empezar con la identificación de persona estoy probando un código para ver cómo funciona  [kaggle](https://www.kaggle.com/code/yhuan95/face-recognition-with-facenet) pero me están surgiendo problemas con las librerias.
 
+<br>
 
 ``` python  
 from keras.models import load_model
@@ -112,23 +113,33 @@ Cell In[54], [line 26](vscode-notebook-cell:?execution_count=54&line=26)
 ModuleNotFoundError: No module named 'keras'
 ``` 
 
+<br>
+
 Me sale que no encuentra el módulo 'keras' pero si que está instalado:
 
 ``` bash
 (tfg) elisa@victus-16:~/uni/tfg-ematos/test/detection$ pip list | grep keras
 keras                                3.8.0
  
-``` 
+```
+ 
+<br>
 
 También me ha dado fallo al importar el módulo mtcnn pero era porque no estaba utilizando el kernel que necesitaba.
 
 Para hacer funcionar mi programa en el entorno virtual he tenido que instalar las siguientes librerias:
+
+<br>
 
 ``` bash
 
 pip install mtcnn ipykernel tensorflow pandas matplotlib
 
 ``` 
+
+<br>
+
+
 :warning: ***(Hay que asegurarse que el código está corriendo desde el nuevo entorno que he creado porque sino va a haber problemas y conflictos.)***
 
 Probando el código el código antes mencionado he tenido que cambiar algunas cosillas para que funcionara.
@@ -159,6 +170,10 @@ def extract_face(filename, required_size=(160, 160)):
     face_array = np.asarray(image)
     return face_array
 ```  
+
+<br>
+
+
 he tenido que añadir una condición por sino encuentra cara en el fichero porque sino había error más adelante.
 
 ``` python 
@@ -166,6 +181,9 @@ if len(results) == 0:
         print(f"No faces detected in {filename}")
         return None  # No face found, return None
 ``` 
+
+<br>
+
 
 Además, he tenido que cambiar en la funcion **load_dataset** la forma de pasar el path a **load_face**:
 
@@ -177,3 +195,52 @@ faces = load_face(path)
 #Lo he sustituido por 
 faces = load_face(dir)
 ``` 
+
+<br>
+
+
+He tenido que instalar los paquetes de cudatoolkit y cudnn para poder usar la GPU y no tarde tanto en ejecutar el programa.
+
+``` bash 
+conda install cudatoolkit=11.2 cudnn=8.1.0
+```
+
+<br>
+
+
+Pero me ha salido lo siguiente y no se han instalado.
+```
+Collecting package metadata (current_repodata.json): done
+Solving environment: failed with initial frozen solve. Retrying with flexible solve.
+Collecting package metadata (repodata.json): done
+Solving environment: failed with initial frozen solve. Retrying with flexible solve.
+
+PackagesNotFoundError: The following packages are not available from current channels:
+
+  - cudnn=8.1.0
+  - cudatoolkit=11.2
+
+Current channels:
+
+  - https://repo.anaconda.com/pkgs/main/linux-64
+  - https://repo.anaconda.com/pkgs/main/noarch
+  - https://repo.anaconda.com/pkgs/r/linux-64
+  - https://repo.anaconda.com/pkgs/r/noarch
+
+To search for alternate channels that may provide the conda package you're
+looking for, navigate to
+
+    https://anaconda.org
+
+and use the search bar at the top of the page.
+``` 
+
+<br>
+
+
+He tenido que instalar los paquetes de la siguinte forma:
+
+``` bash 
+ conda install -c conda-forge cudatoolkit=11.0 cudnn=8.0.5
+```
+Se ha instalado pero de todas formas sigue sin detectarme GPU.

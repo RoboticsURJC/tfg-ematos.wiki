@@ -99,7 +99,7 @@ Cómo instalar conda: [conda](https://www.hostinger.es/tutoriales/instalar-anaco
 Para empezar con la identificación de persona estoy probando un código para ver cómo funciona  [kaggle](https://www.kaggle.com/code/yhuan95/face-recognition-with-facenet) pero me están surgiendo problemas con las librerias.
 
 
-``` ipynb  
+``` python  
 from keras.models import load_model
 ``` 
 ``` bash
@@ -126,6 +126,54 @@ Para hacer funcionar mi programa en el entorno virtual he tenido que instalar la
 
 ``` bash
 
-pip install mtcnn ipykernel tensorflow
+pip install mtcnn ipykernel tensorflow pandas matplotlib
 
+``` 
+:warning: ***(Hay que asegurarse que el código está corriendo desde el nuevo entorno que he creado porque sino va a haber problemas y conflictos.)***
+
+Probando el código el código antes mencionado he tenido que cambiar algunas cosillas para que funcionara.
+
+En la función **extract_face**:
+``` python 
+def extract_face(filename, required_size=(160, 160)):
+    # load image from file
+    image = Image.open(filename)
+    # convert to RGB, if needed
+    image = image.convert('RGB')
+    # convert to array
+    pixels = np.asarray(image)
+    # create the detector, using default weights
+    detector = MTCNN()
+    # detect faces in the image
+    results = detector.detect_faces(pixels)
+    # extract the bounding box from the first face
+    x1, y1, width, height = results[0]['box']
+    # deal with negative pixel index
+    x1, y1 = abs(x1), abs(y1)
+    x2, y2 = x1 + width, y1 + height
+    # extract the face
+    face = pixels[y1:y2, x1:x2]
+    # resize pixels to the model size
+    image = Image.fromarray(face)
+    image = image.resize(required_size)
+    face_array = np.asarray(image)
+    return face_array
+```  
+he tenido que añadir una condición por sino encuentra cara en el fichero porque sino había error más adelante.
+
+``` python 
+if len(results) == 0:
+        print(f"No faces detected in {filename}")
+        return None  # No face found, return None
+``` 
+
+Además, he tenido que cambiar en la funcion **load_dataset** la forma de pasar el path a **load_face**:
+
+``` python
+# Esta forma no funcionaba ya que no encontraba fichero/directorio
+path = dir + subdir + '/'
+faces = load_face(path)
+
+#Lo he sustituido por 
+faces = load_face(dir)
 ``` 

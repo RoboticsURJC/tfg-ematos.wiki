@@ -85,3 +85,7 @@ Estos vídeos me han ayudado a enteder como funcionan los ficheros que se han de
 - [Ayuda 1 (YOLO 3)](https://www.youtube.com/watch?v=XT-kOEa99mM)
 
 - [Ayuda 2 (YOLO 11)](https://www.youtube.com/watch?v=LivJ-lzM-bM)
+
+<br>
+
+## Semana 2 (10/02/24 - 16/02/2025)

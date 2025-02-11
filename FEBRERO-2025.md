@@ -231,4 +231,8 @@ He tenido que instalar los paquetes de la siguinte forma:
 ```
 Se ha instalado pero de todas formas sigue sin detectarme GPU.
 
-[keras](https://github.com/D2KLab/FaceRec/tree/master/model)
+[keras](https://github.com/D2KLab/FaceRec/tree/master/model).
+
+<br>
+
+Finalmente he tenido que descartar Facenet puesto que los proyectos que he encontrado son de al menos hace 6 años y he tenido problemas de compatibilidad de librerias y no he conseguido cargar el modelo facenet-keras para entrenamiento del modelo. 

@@ -133,7 +133,7 @@ Para hacer funcionar mi programa en el entorno virtual he tenido que instalar la
 
 ``` bash
 
-pip install mtcnn ipykernel tensorflow pandas matplotlib
+pip install mtcnn ipykernel tensorflow pandas matplotlib scikit-learn
 
 ``` 
 

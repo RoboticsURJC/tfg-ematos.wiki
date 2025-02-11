@@ -40,3 +40,6 @@ Ariculos utilizamos para la investigación del tema:
 | The impact of serious games with humanoid robots on mild cognitive impairment older adults | INTERNATIONAL JOURNAL OF HUMAN-COMPUTER STUDIES | | COMPUTER SCIENCE, CYBERNETICS in SCIE edition| Q1 | 1.38 (2023)|
 |An improved face recognition algorithm and its application in attendance management system|ELSEVIER|2.7 (2023)|COMPUTER SCIENCE, THEORY & METHODS in ESCI edition|Q2|0.81 (2023)|
 
+
+He utilizado esta página para clasificar los artículos.
+[Clarivate](https://www.webofscience.com/wos/error)

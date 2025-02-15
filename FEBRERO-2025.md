@@ -238,3 +238,9 @@ Se ha instalado pero de todas formas sigue sin detectarme GPU.
 
 
 <br>
+
+
+**Finalmente, ultrasonic y keras me dan problemas de compatibilidad por lo que voy a realizar la identificación de personas mediantes YOLO únicamente, considerando que las personas que tiene que identificar es una clase de YOLO.**
+
+
+## Semana 2 (10/02/24 - 16/02/2025)

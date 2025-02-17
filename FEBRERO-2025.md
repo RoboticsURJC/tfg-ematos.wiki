@@ -366,3 +366,10 @@ Speed: 0.8ms preprocess, 13.8ms inference, 0.0ms loss, 1.3ms postprocess per ima
 Results saved to runs/detect/train11
 (tfg) elisa@victus-16:~/uni/tfg-ematos
 ```
+
+Algunos de los resultados del entremiento
+
+<p align="center">
+   <img src="https://github.com/user-attachments/assets/4557ebb9-bbb8-40e5-bf5e-9e3d55c0ccb0" 
+      width="600">
+</p>

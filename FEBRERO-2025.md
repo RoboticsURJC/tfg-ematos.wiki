@@ -244,3 +244,125 @@ Se ha instalado pero de todas formas sigue sin detectarme GPU.
 
 
 ## Semana 2 (10/02/24 - 16/02/2025)
+Entrenamiento del modelo YOLO con el dataset que he generado con imagenes de mi hermano y mías.
+
+```bash 
+ python3 train.py 
+New https://pypi.org/project/ultralytics/8.3.75 available 😃 Update with 'pip install -U ultralytics'
+Ultralytics 8.3.74 🚀 Python-3.9.21 torch-2.2.2+cu121 CUDA:0 (NVIDIA GeForce RTX 3050 Ti Laptop GPU, 3902MiB)
+engine/trainer: task=detect, mode=train, model=yolo11n.pt, data=../dataset_faces_yolo/data.yaml, epochs=10, time=None, patience=100, batch=16, imgsz=640, save=True, save_period=-1, cache=False, device=None, workers=8, project=None, name=train11, exist_ok=False, pretrained=True, optimizer=auto, verbose=True, seed=0, deterministic=True, single_cls=False, rect=False, cos_lr=False, close_mosaic=10, resume=False, amp=True, fraction=1.0, profile=False, freeze=None, multi_scale=False, overlap_mask=True, mask_ratio=4, dropout=0.0, val=True, split=val, save_json=False, save_hybrid=False, conf=None, iou=0.7, max_det=300, half=False, dnn=False, plots=True, source=None, vid_stride=1, stream_buffer=False, visualize=False, augment=False, agnostic_nms=False, classes=None, retina_masks=False, embed=None, show=False, save_frames=False, save_txt=False, save_conf=False, save_crop=False, show_labels=True, show_conf=True, show_boxes=True, line_width=None, format=torchscript, keras=False, optimize=False, int8=False, dynamic=False, simplify=True, opset=None, workspace=None, nms=False, lr0=0.01, lrf=0.01, momentum=0.937, weight_decay=0.0005, warmup_epochs=3.0, warmup_momentum=0.8, warmup_bias_lr=0.1, box=7.5, cls=0.5, dfl=1.5, pose=12.0, kobj=1.0, nbs=64, hsv_h=0.015, hsv_s=0.7, hsv_v=0.4, degrees=0.0, translate=0.1, scale=0.5, shear=0.0, perspective=0.0, flipud=0.0, fliplr=0.5, bgr=0.0, mosaic=1.0, mixup=0.0, copy_paste=0.0, copy_paste_mode=flip, auto_augment=randaugment, erasing=0.4, crop_fraction=1.0, cfg=None, tracker=botsort.yaml, save_dir=runs/detect/train11
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1739827055.519587   16152 cuda_dnn.cc:8310] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1739827055.534727   16152 cuda_blas.cc:1418] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+Overriding model.yaml nc=80 with nc=2
+
+                   from  n    params  module                                       arguments                     
+  0                  -1  1       464  ultralytics.nn.modules.conv.Conv             [3, 16, 3, 2]                 
+  1                  -1  1      4672  ultralytics.nn.modules.conv.Conv             [16, 32, 3, 2]                
+  2                  -1  1      6640  ultralytics.nn.modules.block.C3k2            [32, 64, 1, False, 0.25]      
+  3                  -1  1     36992  ultralytics.nn.modules.conv.Conv             [64, 64, 3, 2]                
+  4                  -1  1     26080  ultralytics.nn.modules.block.C3k2            [64, 128, 1, False, 0.25]     
+  5                  -1  1    147712  ultralytics.nn.modules.conv.Conv             [128, 128, 3, 2]              
+  6                  -1  1     87040  ultralytics.nn.modules.block.C3k2            [128, 128, 1, True]           
+  7                  -1  1    295424  ultralytics.nn.modules.conv.Conv             [128, 256, 3, 2]              
+  8                  -1  1    346112  ultralytics.nn.modules.block.C3k2            [256, 256, 1, True]           
+  9                  -1  1    164608  ultralytics.nn.modules.block.SPPF            [256, 256, 5]                 
+ 10                  -1  1    249728  ultralytics.nn.modules.block.C2PSA           [256, 256, 1]                 
+ 11                  -1  1         0  torch.nn.modules.upsampling.Upsample         [None, 2, 'nearest']          
+ 12             [-1, 6]  1         0  ultralytics.nn.modules.conv.Concat           [1]                           
+ 13                  -1  1    111296  ultralytics.nn.modules.block.C3k2            [384, 128, 1, False]          
+ 14                  -1  1         0  torch.nn.modules.upsampling.Upsample         [None, 2, 'nearest']          
+ 15             [-1, 4]  1         0  ultralytics.nn.modules.conv.Concat           [1]                           
+ 16                  -1  1     32096  ultralytics.nn.modules.block.C3k2            [256, 64, 1, False]           
+ 17                  -1  1     36992  ultralytics.nn.modules.conv.Conv             [64, 64, 3, 2]                
+ 18            [-1, 13]  1         0  ultralytics.nn.modules.conv.Concat           [1]                           
+ 19                  -1  1     86720  ultralytics.nn.modules.block.C3k2            [192, 128, 1, False]          
+ 20                  -1  1    147712  ultralytics.nn.modules.conv.Conv             [128, 128, 3, 2]              
+ 21            [-1, 10]  1         0  ultralytics.nn.modules.conv.Concat           [1]                           
+ 22                  -1  1    378880  ultralytics.nn.modules.block.C3k2            [384, 256, 1, True]           
+ 23        [16, 19, 22]  1    431062  ultralytics.nn.modules.head.Detect           [2, [64, 128, 256]]           
+YOLO11n summary: 319 layers, 2,590,230 parameters, 2,590,214 gradients, 6.4 GFLOPs
+
+Transferred 448/499 items from pretrained weights
+TensorBoard: Start with 'tensorboard --logdir runs/detect/train11', view at http://localhost:6006/
+Freezing layer 'model.23.dfl.conv.weight'
+AMP: running Automatic Mixed Precision (AMP) checks...
+AMP: checks passed ✅
+train: Scanning /home/elisa/uni/tfg-ematos/test/dataset_faces_yolo/labels/train... 1
+
+val: New cache created: /home/elisa/uni/tfg-ematos/test/dataset_faces_yolo/labels/val.cache
+Plotting labels to runs/detect/train11/labels.jpg... 
+optimizer: 'optimizer=auto' found, ignoring 'lr0=0.01' and 'momentum=0.937' and determining best 'optimizer', 'lr0' and 'momentum' automatically... 
+optimizer: AdamW(lr=0.001667, momentum=0.9) with parameter groups 81 weight(decay=0.0), 88 weight(decay=0.0005), 87 bias(decay=0.0)
+TensorBoard: model graph visualization added ✅
+Image sizes 640 train, 640 val
+Using 8 dataloader workers
+Logging results to runs/detect/train11
+Starting training for 10 epochs...
+Closing dataloader mosaic
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+       1/10       2.4G      2.037      4.428      2.512         10        640: 100%|██████
+                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 
+                   all         33         33    0.00335          1      0.293     0.0882
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+       2/10      2.41G      1.468      3.923      1.927         10        640: 100%|██████
+                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 
+                   all         33         33    0.00335          1      0.647      0.426
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+       3/10      2.42G      1.072      3.239      1.399          9        640: 100%|██████
+                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 
+                   all         33         33    0.00333          1      0.695      0.467
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+       4/10      2.41G     0.9942      2.853      1.333         10        640: 100%|██████
+                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 
+                   all         33         33    0.00335          1      0.845       0.52
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+       5/10      2.42G      1.056       2.44      1.365         10        640: 100%|██████
+                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 
+                   all         33         33    0.00334          1      0.972      0.658
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+       6/10      2.41G     0.9306      2.053      1.307         10        640: 100%|██████
+                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 
+                   all         33         33    0.00334          1      0.995      0.678
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+       7/10      2.42G     0.9229       1.86       1.29         10        640: 100%|██████
+                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 
+                   all         33         33    0.00333          1      0.995      0.677
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+       8/10      2.42G     0.9162      1.905      1.297         10        640: 100%|██████
+                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 
+                   all         33         33    0.00433          1      0.995      0.716
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+       9/10      2.42G     0.9193       1.72      1.281         10        640: 100%|██████
+                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 
+                   all         33         33      0.992      0.929      0.995      0.706
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+      10/10      2.41G     0.8485      1.744      1.242         10        640: 100%|██████
+                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 
+                   all         33         33      0.999       0.96      0.995      0.693
+
+10 epochs completed in 0.025 hours.
+Optimizer stripped from runs/detect/train11/weights/last.pt, 5.4MB
+Optimizer stripped from runs/detect/train11/weights/best.pt, 5.4MB
+
+Validating runs/detect/train11/weights/best.pt...
+Ultralytics 8.3.74 🚀 Python-3.9.21 torch-2.2.2+cu121 CUDA:0 (NVIDIA GeForce RTX 3050 Ti Laptop GPU, 3902MiB)
+YOLO11n summary (fused): 238 layers, 2,582,542 parameters, 0 gradients, 6.3 GFLOPs
+                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 
+                   all         33         33    0.00433          1      0.995      0.718
+                 Elisa         14         14    0.00368          1      0.995      0.714
+                  Adri         19         19    0.00498          1      0.995      0.722
+Speed: 0.8ms preprocess, 13.8ms inference, 0.0ms loss, 1.3ms postprocess per image
+Results saved to runs/detect/train11
+(tfg) elisa@victus-16:~/uni/tfg-ematos
+```

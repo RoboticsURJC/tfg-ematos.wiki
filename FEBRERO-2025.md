@@ -247,13 +247,13 @@ Se ha instalado pero de todas formas sigue sin detectarme GPU.
 Entrenamiento del modelo YOLO con el dataset que he generado con imagenes de mi hermano y mías.
 
 ```bash 
- python3 train.py 
-New https://pypi.org/project/ultralytics/8.3.75 available 😃 Update with 'pip install -U ultralytics'
+ (tfg) elisa@victus-16:~/uni/tfg-ematos/test/dataset_faces_yolo$ python3 train.py 
+New https://pypi.org/project/ultralytics/8.3.77 available 😃 Update with 'pip install -U ultralytics'
 Ultralytics 8.3.74 🚀 Python-3.9.21 torch-2.2.2+cu121 CUDA:0 (NVIDIA GeForce RTX 3050 Ti Laptop GPU, 3902MiB)
-engine/trainer: task=detect, mode=train, model=yolo11n.pt, data=../dataset_faces_yolo/data.yaml, epochs=10, time=None, patience=100, batch=16, imgsz=640, save=True, save_period=-1, cache=False, device=None, workers=8, project=None, name=train11, exist_ok=False, pretrained=True, optimizer=auto, verbose=True, seed=0, deterministic=True, single_cls=False, rect=False, cos_lr=False, close_mosaic=10, resume=False, amp=True, fraction=1.0, profile=False, freeze=None, multi_scale=False, overlap_mask=True, mask_ratio=4, dropout=0.0, val=True, split=val, save_json=False, save_hybrid=False, conf=None, iou=0.7, max_det=300, half=False, dnn=False, plots=True, source=None, vid_stride=1, stream_buffer=False, visualize=False, augment=False, agnostic_nms=False, classes=None, retina_masks=False, embed=None, show=False, save_frames=False, save_txt=False, save_conf=False, save_crop=False, show_labels=True, show_conf=True, show_boxes=True, line_width=None, format=torchscript, keras=False, optimize=False, int8=False, dynamic=False, simplify=True, opset=None, workspace=None, nms=False, lr0=0.01, lrf=0.01, momentum=0.937, weight_decay=0.0005, warmup_epochs=3.0, warmup_momentum=0.8, warmup_bias_lr=0.1, box=7.5, cls=0.5, dfl=1.5, pose=12.0, kobj=1.0, nbs=64, hsv_h=0.015, hsv_s=0.7, hsv_v=0.4, degrees=0.0, translate=0.1, scale=0.5, shear=0.0, perspective=0.0, flipud=0.0, fliplr=0.5, bgr=0.0, mosaic=1.0, mixup=0.0, copy_paste=0.0, copy_paste_mode=flip, auto_augment=randaugment, erasing=0.4, crop_fraction=1.0, cfg=None, tracker=botsort.yaml, save_dir=runs/detect/train11
+engine/trainer: task=detect, mode=train, model=yolo11n.pt, data=../dataset_faces_yolo/data.yaml, epochs=10, time=None, patience=100, batch=16, imgsz=640, save=True, save_period=-1, cache=False, device=None, workers=8, project=None, name=train, exist_ok=False, pretrained=True, optimizer=auto, verbose=True, seed=0, deterministic=True, single_cls=False, rect=False, cos_lr=False, close_mosaic=10, resume=False, amp=True, fraction=1.0, profile=False, freeze=None, multi_scale=False, overlap_mask=True, mask_ratio=4, dropout=0.0, val=True, split=val, save_json=False, save_hybrid=False, conf=None, iou=0.7, max_det=300, half=False, dnn=False, plots=True, source=None, vid_stride=1, stream_buffer=False, visualize=False, augment=False, agnostic_nms=False, classes=None, retina_masks=False, embed=None, show=False, save_frames=False, save_txt=False, save_conf=False, save_crop=False, show_labels=True, show_conf=True, show_boxes=True, line_width=None, format=torchscript, keras=False, optimize=False, int8=False, dynamic=False, simplify=True, opset=None, workspace=None, nms=False, lr0=0.01, lrf=0.01, momentum=0.937, weight_decay=0.0005, warmup_epochs=3.0, warmup_momentum=0.8, warmup_bias_lr=0.1, box=7.5, cls=0.5, dfl=1.5, pose=12.0, kobj=1.0, nbs=64, hsv_h=0.015, hsv_s=0.7, hsv_v=0.4, degrees=0.0, translate=0.1, scale=0.5, shear=0.0, perspective=0.0, flipud=0.0, fliplr=0.5, bgr=0.0, mosaic=1.0, mixup=0.0, copy_paste=0.0, copy_paste_mode=flip, auto_augment=randaugment, erasing=0.4, crop_fraction=1.0, cfg=None, tracker=botsort.yaml, save_dir=runs/detect/train
 WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
-E0000 00:00:1739827055.519587   16152 cuda_dnn.cc:8310] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
-E0000 00:00:1739827055.534727   16152 cuda_blas.cc:1418] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+E0000 00:00:1739994437.134462   17441 cuda_dnn.cc:8310] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1739994437.147464   17441 cuda_blas.cc:1418] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
 Overriding model.yaml nc=80 with nc=2
 
                    from  n    params  module                                       arguments                     
@@ -284,87 +284,95 @@ Overriding model.yaml nc=80 with nc=2
 YOLO11n summary: 319 layers, 2,590,230 parameters, 2,590,214 gradients, 6.4 GFLOPs
 
 Transferred 448/499 items from pretrained weights
-TensorBoard: Start with 'tensorboard --logdir runs/detect/train11', view at http://localhost:6006/
+TensorBoard: Start with 'tensorboard --logdir runs/detect/train', view at http://localhost:6006/
 Freezing layer 'model.23.dfl.conv.weight'
 AMP: running Automatic Mixed Precision (AMP) checks...
 AMP: checks passed ✅
-train: Scanning /home/elisa/uni/tfg-ematos/test/dataset_faces_yolo/labels/train... 1
-
-val: New cache created: /home/elisa/uni/tfg-ematos/test/dataset_faces_yolo/labels/val.cache
-Plotting labels to runs/detect/train11/labels.jpg... 
+train: Scanning /home/elisa/uni/tfg-ematos/test/dataset_faces_yolo/dataset/label
+train: WARNING ⚠️ /home/elisa/uni/tfg-ematos/test/dataset_faces_yolo/dataset/images/train/20240629_113134.jpg: corrupt JPEG restored and saved
+train: WARNING ⚠️ /home/elisa/uni/tfg-ematos/test/dataset_faces_yolo/dataset/images/train/20240629_113136.jpg: corrupt JPEG restored and saved
+train: WARNING ⚠️ /home/elisa/uni/tfg-ematos/test/dataset_faces_yolo/dataset/images/train/20240907_190005.jpg: corrupt JPEG restored and saved
+train: WARNING ⚠️ /home/elisa/uni/tfg-ematos/test/dataset_faces_yolo/dataset/images/train/20240907_190007.jpg: corrupt JPEG restored and saved
+train: WARNING ⚠️ /home/elisa/uni/tfg-ematos/test/dataset_faces_yolo/dataset/images/train/20250214_170005.jpg: corrupt JPEG restored and saved
+train: WARNING ⚠️ /home/elisa/uni/tfg-ematos/test/dataset_faces_yolo/dataset/images/train/20250214_170020.jpg: corrupt JPEG restored and saved
+train: WARNING ⚠️ /home/elisa/uni/tfg-ematos/test/dataset_faces_yolo/dataset/images/train/20250214_170033.jpg: corrupt JPEG restored and saved
+train: WARNING ⚠️ /home/elisa/uni/tfg-ematos/test/dataset_faces_yolo/dataset/images/train/20250214_170035.jpg: corrupt JPEG restored and saved
+train: New cache created: /home/elisa/uni/tfg-ematos/test/dataset_faces_yolo/dataset/labels/train.cache
+val: Scanning /home/elisa/uni/tfg-ematos/test/dataset_faces_yolo/dataset/labels/
+val: New cache created: /home/elisa/uni/tfg-ematos/test/dataset_faces_yolo/dataset/labels/val.cache
+Plotting labels to runs/detect/train/labels.jpg... 
 optimizer: 'optimizer=auto' found, ignoring 'lr0=0.01' and 'momentum=0.937' and determining best 'optimizer', 'lr0' and 'momentum' automatically... 
 optimizer: AdamW(lr=0.001667, momentum=0.9) with parameter groups 81 weight(decay=0.0), 88 weight(decay=0.0005), 87 bias(decay=0.0)
 TensorBoard: model graph visualization added ✅
 Image sizes 640 train, 640 val
 Using 8 dataloader workers
-Logging results to runs/detect/train11
+Logging results to runs/detect/train
 Starting training for 10 epochs...
 Closing dataloader mosaic
 
       Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
-       1/10       2.4G      2.037      4.428      2.512         10        640: 100%|██████
-                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 
-                   all         33         33    0.00335          1      0.293     0.0882
+       1/10      2.39G      1.677      4.118      1.798         14        640: 100%|██████████| 11/11 [00:03<00:00,  2.76it/s]
+                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100%|██████████| 1/1 [00:00<00:00,  1.2
+                   all         21         26    0.00258      0.618      0.174     0.0966
 
       Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
-       2/10      2.41G      1.468      3.923      1.927         10        640: 100%|██████
-                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 
-                   all         33         33    0.00335          1      0.647      0.426
+       2/10      2.39G      1.291       3.36      1.399         18        640: 100%|██████████| 11/11 [00:01<00:00,  6.04it/s]
+                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100%|██████████| 1/1 [00:00<00:00,  7.5
+                   all         21         26    0.00339      0.821      0.362      0.256
 
       Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
-       3/10      2.42G      1.072      3.239      1.399          9        640: 100%|██████
-                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 
-                   all         33         33    0.00333          1      0.695      0.467
+       3/10      2.41G      1.275      2.719      1.444         16        640: 100%|██████████| 11/11 [00:01<00:00,  6.16it/s]
+                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100%|██████████| 1/1 [00:00<00:00,  7.8
+                   all         21         26    0.00364      0.888      0.526      0.313
 
       Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
-       4/10      2.41G     0.9942      2.853      1.333         10        640: 100%|██████
-                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 
-                   all         33         33    0.00335          1      0.845       0.52
+       4/10      2.39G      1.219      2.413      1.321         17        640: 100%|██████████| 11/11 [00:01<00:00,  6.24it/s]
+                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100%|██████████| 1/1 [00:00<00:00,  7.8
+                   all         21         26    0.00378      0.921      0.648      0.446
 
       Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
-       5/10      2.42G      1.056       2.44      1.365         10        640: 100%|██████
-                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 
-                   all         33         33    0.00334          1      0.972      0.658
+       5/10       2.4G      1.218      2.254       1.32         17        640: 100%|██████████| 11/11 [00:01<00:00,  6.25it/s]
+                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100%|██████████| 1/1 [00:00<00:00,  7.8
+                   all         21         26       0.99      0.477      0.684      0.443
 
       Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
-       6/10      2.41G     0.9306      2.053      1.307         10        640: 100%|██████
-                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 
-                   all         33         33    0.00334          1      0.995      0.678
+       6/10       2.4G      1.169       1.99      1.256         15        640: 100%|██████████| 11/11 [00:01<00:00,  6.35it/s]
+                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100%|██████████| 1/1 [00:00<00:00,  7.2
+                   all         21         26      0.864      0.506      0.648      0.474
 
       Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
-       7/10      2.42G     0.9229       1.86       1.29         10        640: 100%|██████
-                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 
-                   all         33         33    0.00333          1      0.995      0.677
+       7/10      2.39G      1.099      1.875      1.209         12        640: 100%|██████████| 11/11 [00:01<00:00,  6.43it/s]
+                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100%|██████████| 1/1 [00:00<00:00,  7.5
+                   all         21         26      0.835      0.569      0.727      0.523
 
       Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
-       8/10      2.42G     0.9162      1.905      1.297         10        640: 100%|██████
-                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 
-                   all         33         33    0.00433          1      0.995      0.716
+       8/10      2.39G      1.121      1.773      1.217         15        640: 100%|██████████| 11/11 [00:01<00:00,  6.33it/s]
+                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100%|██████████| 1/1 [00:00<00:00,  7.4
+                   all         21         26      0.752       0.65      0.818      0.611
 
       Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
-       9/10      2.42G     0.9193       1.72      1.281         10        640: 100%|██████
-                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 
-                   all         33         33      0.992      0.929      0.995      0.706
+       9/10      2.39G      1.051      1.669      1.191         14        640: 100%|██████████| 11/11 [00:01<00:00,  6.49it/s]
+                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100%|██████████| 1/1 [00:00<00:00,  7.3
+                   all         21         26      0.878      0.804      0.898      0.626
 
       Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
-      10/10      2.41G     0.8485      1.744      1.242         10        640: 100%|██████
-                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 
-                   all         33         33      0.999       0.96      0.995      0.693
+      10/10      2.39G      1.021      1.576      1.186         14        640: 100%|██████████| 11/11 [00:01<00:00,  6.28it/s]
+                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100%|██████████| 1/1 [00:00<00:00,  7.4
+                   all         21         26       0.81      0.879       0.95      0.674
 
-10 epochs completed in 0.025 hours.
-Optimizer stripped from runs/detect/train11/weights/last.pt, 5.4MB
-Optimizer stripped from runs/detect/train11/weights/best.pt, 5.4MB
+10 epochs completed in 0.008 hours.
+Optimizer stripped from runs/detect/train/weights/last.pt, 5.5MB
+Optimizer stripped from runs/detect/train/weights/best.pt, 5.5MB
 
-Validating runs/detect/train11/weights/best.pt...
+Validating runs/detect/train/weights/best.pt...
 Ultralytics 8.3.74 🚀 Python-3.9.21 torch-2.2.2+cu121 CUDA:0 (NVIDIA GeForce RTX 3050 Ti Laptop GPU, 3902MiB)
 YOLO11n summary (fused): 238 layers, 2,582,542 parameters, 0 gradients, 6.3 GFLOPs
-                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 
-                   all         33         33    0.00433          1      0.995      0.718
-                 Elisa         14         14    0.00368          1      0.995      0.714
-                  Adri         19         19    0.00498          1      0.995      0.722
-Speed: 0.8ms preprocess, 13.8ms inference, 0.0ms loss, 1.3ms postprocess per image
-Results saved to runs/detect/train11
-(tfg) elisa@victus-16:~/uni/tfg-ematos
+                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100%|██████████| 1/1 [00:00<00:00,  8.1
+                   all         21         26      0.809      0.878       0.95      0.674
+                  Adri         11         11      0.755      0.909      0.955      0.671
+                 Elisa         15         15      0.864      0.847      0.946      0.677
+Speed: 0.3ms preprocess, 2.6ms inference, 0.0ms loss, 1.4ms postprocess per image
+Results saved to runs/detect/train
 ```
 
 Algunos de los resultados del entremiento

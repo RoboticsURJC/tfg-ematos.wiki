@@ -397,3 +397,8 @@ La semana pasada porfin conseguí entrenar un modelo que reconociera mi cara y l
 </p>
 
 Lo único es que no es muy preciso por lo que voy a probar a entrenar para que reconozca a otra persona para comprbar si el problema es que mi hermano y yo nos parecemos mucho.
+
+<p align="center">
+   <img src="https://github.com/user-attachments/assets/e8dadb57-e07d-47e3-a86c-2333c1d6b27f" 
+      width="600">
+</p>

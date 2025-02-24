@@ -243,7 +243,7 @@ Se ha instalado pero de todas formas sigue sin detectarme GPU.
 **Finalmente, ultrasonic y keras me dan problemas de compatibilidad por lo que voy a realizar la identificación de personas mediantes YOLO únicamente, considerando que las personas que tiene que identificar es una clase de YOLO.**
 
 
-## Semana 2 (10/02/24 - 16/02/2025)
+## Semana 3 (17/02/24 - 23/02/2025)
 Entrenamiento del modelo YOLO con el dataset que he generado con imagenes de mi hermano y mías.
 
 ```bash 
@@ -381,3 +381,19 @@ Algunos de los resultados del entremiento
    <img src="https://github.com/user-attachments/assets/4557ebb9-bbb8-40e5-bf5e-9e3d55c0ccb0" 
       width="600">
 </p>
+
+## Semana 4 (24/02/24 - 2/03/2025)
+
+La semana pasada porfin conseguí entrenar un modelo que reconociera mi cara y la de mi hermano.
+
+<p align="center">
+   <img src="https://github.com/user-attachments/assets/5218b757-cdd4-4939-867d-fbdffc4ca45f" 
+      width="600">
+</p>
+
+<p align="center">
+   <img src="https://github.com/user-attachments/assets/5ee4a8fb-21d7-47c7-87c3-44e2820358eb" 
+      width="600">
+</p>
+
+Lo único es que no es muy preciso por lo que voy a probar a entrenar para que reconozca a otra persona para comprbar si el problema es que mi hermano y yo nos parecemos mucho.

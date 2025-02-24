@@ -402,3 +402,5 @@ Lo único es que no es muy preciso por lo que voy a probar a entrenar para que r
    <img src="https://github.com/user-attachments/assets/e8dadb57-e07d-47e3-a86c-2333c1d6b27f" 
       width="600">
 </p>
+
+Con esta nueva persona que he etiquetado funciona mucho mejor en cuanto a precisión, por lo que el modelo se entrena bien.

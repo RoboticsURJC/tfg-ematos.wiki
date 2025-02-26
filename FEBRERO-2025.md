@@ -404,3 +404,7 @@ Lo único es que no es muy preciso por lo que voy a probar a entrenar para que r
 </p>
 
 Con esta nueva persona que he etiquetado funciona mucho mejor en cuanto a precisión, por lo que el modelo se entrena bien.
+
+### Investigación
+
+Ahora me encuentro en una fase de investigación para la estimulación cognitiva de las personas mayores.

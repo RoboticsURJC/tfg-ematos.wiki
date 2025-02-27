@@ -408,3 +408,5 @@ Con esta nueva persona que he etiquetado funciona mucho mejor en cuanto a precis
 ### Investigación
 
 Ahora me encuentro en una fase de investigación para la estimulación cognitiva de las personas mayores.
+
+(Buscar pantallas táctiles en aliexpress)

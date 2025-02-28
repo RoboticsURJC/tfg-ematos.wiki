@@ -123,3 +123,12 @@ La aplicación se escribió en TypeScript y se basa en el dúo React/Redux.
 Se puede encontrar esta página en el siguient link: [Make Sense ai](https://www.makesense.ai/)
 
 La información sobre Make Sense ai se puede encontrar  [Informacion](https://github.com/SkalskiP/make-sense)
+
+
+## OpenCV
+
+<img src="https://github.com/user-attachments/assets/20ed61ab-b6a4-411f-b9de-f4151527d93b" width="600">
+
+<br>
+
+Es una [biblioteca](https://es.wikipedia.org/wiki/Biblioteca_(programaci%C3%B3n)) [libre](https://es.wikipedia.org/wiki/Software_libre) de [visión artificial](https://es.wikipedia.org/wiki/Visi%C3%B3n_artificial) originalmente desarrollada por [Intel](https://es.wikipedia.org/wiki/Intel_Corporation). OpenCV significa Open Computer Vision (Visión Computacional Abierta). Desde que apareció su primera versión alfa en el mes de enero de 1999, se ha utilizado en una gran cantidad de aplicaciones, y hasta 2020 se la sigue mencionando como la biblioteca más popular de visión artificial.[1](https://es.wikipedia.org/wiki/OpenCV#cite_note-1)​ Detección de movimiento, reconocimiento de objetos, reconstrucción 3D a partir de imágenes, son sólo algunos ejemplos de aplicaciones de OpenCV.

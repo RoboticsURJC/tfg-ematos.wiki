@@ -410,3 +410,7 @@ Con esta nueva persona que he etiquetado funciona mucho mejor en cuanto a precis
 Ahora me encuentro en una fase de investigación para la estimulación cognitiva de las personas mayores.
 
 (Buscar pantallas táctiles en aliexpress)
+
+He tenido reunión con mi tutor Julio y nos hemos dado cuenta que mi modelo entrenado no funciona muy bien puesto que le ha detectado a él como Elisa en un 30% lo cuál es un **MUY RARO**.
+
+Por tanto voy a seguir mejorando mi reconocimento facial.

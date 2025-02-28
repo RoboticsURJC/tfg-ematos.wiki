@@ -414,3 +414,7 @@ Ahora me encuentro en una fase de investigación para la estimulación cognitiva
 He tenido reunión con mi tutor Julio y nos hemos dado cuenta que mi modelo entrenado no funciona muy bien puesto que le ha detectado a él como Elisa en un 30% lo cuál es un **MUY RARO**.
 
 Por tanto voy a seguir mejorando mi reconocimento facial.
+
+Como el enfoque que estoy tomando es crear mis propias clases que serás las personas que tiene que reconocer, no estoy teniendo en cuenta las personas a las que no tiene que reconocer.
+
+Para evitar "ignorar" a los desconocidos voy a probar face recognition de opencv para que detecte personas.

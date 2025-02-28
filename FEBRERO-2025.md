@@ -405,16 +405,10 @@ Lo único es que no es muy preciso por lo que voy a probar a entrenar para que r
 
 Con esta nueva persona que he etiquetado funciona mucho mejor en cuanto a precisión, por lo que el modelo se entrena bien.
 
-### Investigación
-
-Ahora me encuentro en una fase de investigación para la estimulación cognitiva de las personas mayores.
-
-(Buscar pantallas táctiles en aliexpress)
-
 He tenido reunión con mi tutor Julio y nos hemos dado cuenta que mi modelo entrenado no funciona muy bien puesto que le ha detectado a él como Elisa en un 30% lo cuál es un **MUY RARO**.
 
 Por tanto voy a seguir mejorando mi reconocimento facial.
 
-Como el enfoque que estoy tomando es crear mis propias clases que serás las personas que tiene que reconocer, no estoy teniendo en cuenta las personas a las que no tiene que reconocer.
+Como el enfoque que estoy tomando que es crear mis propias clases (que serás las personas que tiene que reconocer), no estoy teniendo en cuenta las personas a las que no tiene que reconocer.
 
 Para evitar "ignorar" a los desconocidos voy a probar face recognition de opencv para que detecte personas.

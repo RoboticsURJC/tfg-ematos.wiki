@@ -8,4 +8,15 @@ Para evitar que el algoritmo ignore las personas que no "conoce", uso haar casca
 
 He usado este [articulo](https://github.com/RoboticsURJC/tfg-ematos/blob/main/articles/Face_Recognition_using_Open_Source_Computer_Vision_Library_OpenCV_with_Python.pdf) para probar haar cascade y la siguente página [opencv](https://www.geeksforgeeks.org/opencv-python-program-face-detection/).
 
+El modelo que he estado entrenando no funciona bien puesto que hace falsas deteciones, por ello he probado a entrenar un modelo usando un dataset ya creado para comprobar si es que la forma de entrenamiento que estoy siguiendo es incorrecta.
+
+Para ello me he ayudado del siguiente tutorial: [entrenamiento](https://blog.roboflow.com/how-to-train-yolov8-on-a-custom-dataset/)
+
+Con este ejemplo, el entrenamiento ha funcionado por lo que el problema no es la forma de entrenar.
+
+<p align="center">
+ <img src="https://github.com/user-attachments/assets/04eb3ba5-d480-40ee-a4fe-2ac17cd89a72" width="350">
+</p>
+
+
 ## Semana 2 (10/03/2025 - 15/03/2025)

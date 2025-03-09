@@ -1,4 +1,4 @@
-## Semana 1 (02/03/2025 - 08/03/2025)
+## Semana 1 (03/03/2025 - 09/03/2025)
 
 Para evitar que el algoritmo ignore las personas que no "conoce", uso haar cascade para detectar caras y para intentar evitar falsos positivos también tengo en cuenta los ojos.
 
@@ -7,3 +7,5 @@ Para evitar que el algoritmo ignore las personas que no "conoce", uso haar casca
 </p>
 
 He usado este [articulo](https://github.com/RoboticsURJC/tfg-ematos/blob/main/articles/Face_Recognition_using_Open_Source_Computer_Vision_Library_OpenCV_with_Python.pdf) para probar haar cascade y la siguente página [opencv](https://www.geeksforgeeks.org/opencv-python-program-face-detection/).
+
+## Semana 2 (10/03/2025 - 15/03/2025)

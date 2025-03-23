@@ -2,7 +2,6 @@
 - [Hardware del proyecto](HARDWARE)
 - [Software del proyecto](SOFTWARE)
 - [Julio 2024](JULIO-2024)
-- [Agosto 2024](AGOSTO-2024)
 - [Octubre 2024](OCTUBRE-2024)
 - [Noviembre 2024](NOVIEMBRE-2024)
 - [Diciembre 2024](DICIEMBRE-2024)

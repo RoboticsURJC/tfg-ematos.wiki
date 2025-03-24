@@ -20,3 +20,5 @@ Con este ejemplo, el entrenamiento ha funcionado por lo que el problema no es la
 
 
 ## Semana 2 (10/03/2025 - 15/03/2025)
+
+https://www.luisllamas.es/en/miniconda-on-raspberry-pi/

@@ -1,6 +1,6 @@
 ## Semana 2 (07/04/2025 - 13/04/2025)
 
-Como YOLO me ha dado problemas con el reconociento he pasado a usar otro método para reconocer caras.
+Estas semanas he estado intentando arreglar el entrenamiento con YOLO porque hace deteciones falsas y no he logrado hallar el problema, tras muchos intentos he pasado a probar otro método para reconocer caras.
 
 Estoy probando a detectar caras usando la librería face_recognition y me he apoyado en un ejemplo que he encontrada para probarlo. [face-recognition](https://pypi.org/project/face-recognition/)
 

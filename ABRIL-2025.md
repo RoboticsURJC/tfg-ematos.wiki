@@ -79,3 +79,23 @@ rgb_small_frame = small_frame[:, :, ::-1]
 rgb_small_frame = cv2.cvtColor(rgb_small_frame , cv2.COLOR_BGR2RGB)
 face_locations = face_recognition.face_locations(rgb_small_frame)
 ```
+<br>
+
+He realizado algunos cambios importantes en el código para mejorar el reconocimiento de personas.
+
+- El código ahora usa un archivo .pkl para almacenar las características faciales, lo que evita tener que recalcularlas cada vez que se ejecuta el programa.
+
+- He agregado múltiples imágenes por persona para que el sistema sea más preciso al reconocer a una persona, ya que se compara con varias imágenes en lugar de una sola.
+
+He tenido un resultado satisfactorio, ya que rec
+
+<br>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/36ac66d7-139d-427e-8768-d9b6bf14ce4c" width="350" style="display: inline-block;" />
+  <img src="https://github.com/user-attachments/assets/f9177857-424e-4713-a962-faa1fa821c26" width="350" style="display: inline-block;" />
+</p>
+
+
+
+![prueba](https://github.com/user-attachments/assets/2642ce27-f59b-4fc3-baa3-683a6321677a)

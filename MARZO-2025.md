@@ -18,9 +18,3 @@ Con este ejemplo, el entrenamiento ha funcionado por lo que el problema no es la
  <img src="https://github.com/user-attachments/assets/04eb3ba5-d480-40ee-a4fe-2ac17cd89a72" width="350">
 </p>
 
-
-## Semana 2 (10/03/2025 - 15/03/2025)
-
-https://www.luisllamas.es/en/miniconda-on-raspberry-pi/
-
-https://docs.ultralytics.com/guides/raspberry-pi/#install-ultralytics-package

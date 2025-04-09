@@ -87,9 +87,7 @@ He realizado algunos cambios importantes en el código para mejorar el reconocim
 
 - He agregado múltiples imágenes por persona para que el sistema sea más preciso al reconocer a una persona, ya que se compara con varias imágenes en lugar de una sola.
 
-He tenido un resultado satisfactorio, ya que rec
-
-<br>
+Usando este método para reconocer caras he tenido mejores resultados que con otros métodos. <br> <br>
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/36ac66d7-139d-427e-8768-d9b6bf14ce4c" width="350" style="display: inline-block;" />
@@ -97,5 +95,6 @@ He tenido un resultado satisfactorio, ya que rec
 </p>
 
 
-
-![prueba](https://github.com/user-attachments/assets/2642ce27-f59b-4fc3-baa3-683a6321677a)
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/2642ce27-f59b-4fc3-baa3-683a6321677a" width="500" style="display: inline-block;" />
+</p>

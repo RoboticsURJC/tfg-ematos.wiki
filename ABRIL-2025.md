@@ -2,7 +2,76 @@
 
 Estoy probando a detectar caras usando la librería face_recognition y me he apoyado en un ejemplo que he encontrada para probarlo. [face-recognition](https://pypi.org/project/face-recognition/)
 
-El código original da fallo y buscando el problema he encontrado la solución para hacer que funcione [solución](https://github.com/ageitgey/face_recognition/issues/1582).
+El código original da fallo:
+
+```bash
+python3 test-face-rec.py 
+Traceback (most recent call last):
+  File "/home/elisa/uni/tfg-ematos/test/recognition-models/face-recognition/test-face-rec.py", line 54, in <module>
+    face_encodings = face_recognition.face_encodings(rgb_small_frame, face_locations)
+  File "/home/elisa/anaconda3/envs/tfg/lib/python3.9/site-packages/face_recognition/api.py", line 214, in face_encodings
+    return [np.array(face_encoder.compute_face_descriptor(face_image, raw_landmark_set, num_jitters)) for raw_landmark_set in raw_landmarks]
+  File "/home/elisa/anaconda3/envs/tfg/lib/python3.9/site-packages/face_recognition/api.py", line 214, in <listcomp>
+    return [np.array(face_encoder.compute_face_descriptor(face_image, raw_landmark_set, num_jitters)) for raw_landmark_set in raw_landmarks]
+TypeError: compute_face_descriptor(): incompatible function arguments. The following argument types are supported:
+    1. (self: _dlib_pybind11.face_recognition_model_v1, img: numpy.ndarray[(rows,cols,3),numpy.uint8], face: _dlib_pybind11.full_object_detection, num_jitters: int = 0, padding: float = 0.25) -> _dlib_pybind11.vector
+    2. (self: _dlib_pybind11.face_recognition_model_v1, img: numpy.ndarray[(rows,cols,3),numpy.uint8], num_jitters: int = 0) -> _dlib_pybind11.vector
+    3. (self: _dlib_pybind11.face_recognition_model_v1, img: numpy.ndarray[(rows,cols,3),numpy.uint8], faces: _dlib_pybind11.full_object_detections, num_jitters: int = 0, padding: float = 0.25) -> _dlib_pybind11.vectors
+    4. (self: _dlib_pybind11.face_recognition_model_v1, batch_img: list[numpy.ndarray[(rows,cols,3),numpy.uint8]], batch_faces: list[_dlib_pybind11.full_object_detections], num_jitters: int = 0, padding: float = 0.25) -> _dlib_pybind11.vectorss
+    5. (self: _dlib_pybind11.face_recognition_model_v1, batch_img: list[numpy.ndarray[(rows,cols,3),numpy.uint8]], num_jitters: int = 0) -> _dlib_pybind11.vectors
+
+Invoked with: <_dlib_pybind11.face_recognition_model_v1 object at 0x729e4b948270>, array([[[125, 119, 116],
+        [ 87,  82,  83],
+        [ 88,  83,  85],
+        ...,
+        [199, 199, 203],
+        [200, 199, 202],
+        [202, 200, 200]],
+
+       [[118, 114, 107],
+        [ 88,  85,  81],
+        [ 86,  79,  77],
+        ...,
+        [200, 200, 202],
+        [199, 199, 200],
+        [199, 199, 199]],
+
+       [[ 89,  86,  88],
+        [ 86,  82,  83],
+        [ 76,  69,  70],
+        ...,
+        [198, 197, 200],
+        [199, 199, 201],
+        [199, 199, 201]],
+
+       ...,
+
+       [[161, 160, 163],
+        [162, 163, 167],
+        [161, 163, 167],
+        ...,
+        [146, 148, 152],
+        [147, 148, 149],
+        [148, 148, 148]],
+
+       [[158, 159, 160],
+        [158, 160, 162],
+        [157, 159, 160],
+        ...,
+        [145, 146, 148],
+        [148, 148, 149],
+        [148, 147, 150]],
+
+       [[158, 158, 160],
+        [157, 159, 160],
+        [156, 158, 159],
+        ...,
+        [145, 145, 146],
+        [145, 145, 147],
+        [146, 146, 150]]], dtype=uint8), <_dlib_pybind11.full_object_detection object at 0x729e4e924df0>, 1
+```
+
+Y buscando el problema he encontrado la solución para hacer que funcione [solución](https://github.com/ageitgey/face_recognition/issues/1582).
 
 Hay que añadir estas líneas en el programa.
 ```python

@@ -100,3 +100,20 @@ Usando este método para reconocer caras he tenido mejores resultados que con ot
 <p align="center">
   <img src="https://github.com/user-attachments/assets/2642ce27-f59b-4fc3-baa3-683a6321677a" width="500" style="display: inline-block;" />
 </p>
+
+Tras conseguir que reconzca personas conocidas, me he puesto a ver cómo hacer para que reconozca caras desconocidas apriori.
+
+El objetivo es:
+- [ ] Detecte persona desconocida.
+- [ ] Pregunte si la quieres registar para que ya no sea desconocida.
+- [ ] Ir guiando al usuario para que registre a la persona.
+- [ ] Persona registrada.
+
+**¿Problemas con los que me he encontrado?** 
+
+Para introducir el nombre de la persona he utilizado input, pero es una función bloquante por lo que la cámara se queda congelada.
+
+![register-p1](https://github.com/user-attachments/assets/c5eb5a6a-ae05-494f-ad04-11692a8a6da8)
+
+
+

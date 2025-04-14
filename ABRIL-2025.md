@@ -138,3 +138,16 @@ Este es un ejemplo de la salida.
 <p align="center">
   <img src="https://github.com/user-attachments/assets/2a179197-010e-49fb-bd44-98f3f1cd12f5" width="500" style="display: inline-block;" />
 </p>
+
+La idea del funcionamiento de la API es:
+
+- Estar detectando caras. Sino hay persona no se puede hacer el registro.
+
+- Registrar persona desconocida y guardarla.
+
+<br>
+
+https://github.com/user-attachments/assets/7ea4999a-a77c-4d88-8b10-60395d372728
+
+
+

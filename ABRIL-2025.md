@@ -127,6 +127,8 @@ Ahora que he conseguido que reconozaca caras y resgistre caras desconocidas voy 
 
 Como estoy programando en python, buscando cómo crear la interfaz he encontrado que puedo usar las librerías como Tkinter, PyGObject, PyGTK.
 
+### Tkinter 
+
 - Información sobre [Tkinter](https://docs.python.org/es/3.13/library/tkinter.html)
 
 - [código tinker](https://github.com/Kalebu/Python-CameraApp/blob/master/app.py)
@@ -149,7 +151,11 @@ La idea del funcionamiento de la API es:
 
 https://github.com/user-attachments/assets/7ea4999a-a77c-4d88-8b10-60395d372728
 
+
 <br> <br>
+
+### PyGObject
+
 He querido probar a implementar una interfaz con la libreria pyGObject pero me ha dado problemas para la instalación.
 
 ```bash
@@ -202,3 +208,27 @@ hint: See above for details.
 
 Leyendo foros he visto que no hay soporte para ubuntu 22.04, por lo que no puedo probar esta librería. ([respuestas](https://github.com/beeware/toga/issues/3143))
  
+
+<br>
+
+### PySide6
+
+[código ejemplo](https://www.pythonguis.com/tutorials/pyqt6-creating-your-first-window/)
+
+```bash
+ python3 PySide6-interface.py 
+qt.qpa.plugin: From 6.5.0, xcb-cursor0 or libxcb-cursor0 is needed to load the Qt xcb platform plugin.
+qt.qpa.plugin: Could not load the Qt platform plugin "xcb" in "" even though it was found.
+This application failed to start because no Qt platform plugin could be initialized. Reinstalling the application may fix this problem.
+
+Available platform plugins are: wayland, minimalegl, offscreen, vnc, eglfs, minimal, xcb, linuxfb, wayland-egl, vkkhrdisplay.
+
+Aborted (core dumped)
+```
+
+He solucionado este problema instalando una librería ([solución](https://stackoverflow.com/questions/68036484/qt-qpa-plugin-could-not-load-the-qt-platform-plugin-xcb-in-even-though-it)).
+
+```bash
+sudo apt install libxcb-cursor0
+pip install PyQt6
+```

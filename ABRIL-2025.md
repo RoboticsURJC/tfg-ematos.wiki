@@ -104,16 +104,26 @@ Usando este método para reconocer caras he tenido mejores resultados que con ot
 Tras conseguir que reconzca personas conocidas, me he puesto a ver cómo hacer para que reconozca caras desconocidas apriori.
 
 El objetivo es:
-- [ ] Detecte persona desconocida.
-- [ ] Pregunte si la quieres registar para que ya no sea desconocida.
-- [ ] Ir guiando al usuario para que registre a la persona.
-- [ ] Persona registrada.
+- [x] Detecte persona desconocida.
+- [x] Pregunte si la quieres registar para que ya no sea desconocida.
+- [x] Ir guiando al usuario para que registre a la persona.
+- [x] Persona registrada.
+
+<br>
 
 **¿Problemas con los que me he encontrado?** 
 
 Para introducir el nombre de la persona he utilizado input, pero es una función bloquante por lo que la cámara se queda congelada.
 
+<br>
+
 ![register-p1](https://github.com/user-attachments/assets/c5eb5a6a-ae05-494f-ad04-11692a8a6da8)
 
+<br>
 
+## Semana 3 (14/04/2025 - 20/04/2025)
+
+Ahora que he conseguido que reconozaca caras y resgistre caras desconocidas voy a intentar hacer una interfaz para el usuario.
+
+Como estoy programando en python, buscando cómo crear la interfaz he encontrado que puedo usar las librerías como Tkinter, PyGObject, PyGTK.
 

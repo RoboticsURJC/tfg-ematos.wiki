@@ -213,6 +213,8 @@ Leyendo foros he visto que no hay soporte para ubuntu 22.04, por lo que no puedo
 
 ### PySide6
 
+Pyside6 ofrece una api más moderna y que permite una mayor personalización.
+
 [código ejemplo](https://www.pythonguis.com/tutorials/pyqt6-creating-your-first-window/)
 
 ```bash

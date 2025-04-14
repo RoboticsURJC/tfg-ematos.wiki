@@ -149,5 +149,56 @@ La idea del funcionamiento de la API es:
 
 https://github.com/user-attachments/assets/7ea4999a-a77c-4d88-8b10-60395d372728
 
+<br> <br>
+He querido probar a implementar una interfaz con la libreria pyGObject pero me ha dado problemas para la instalación.
 
+```bash
+pip3 install PyGObject
+Collecting PyGObject
+  Using cached pygobject-3.52.3.tar.gz (1.2 MB)
+  Installing build dependencies ... done
+  Getting requirements to build wheel ... done
+  Installing backend dependencies ... done
+  Preparing metadata (pyproject.toml) ... error
+  error: subprocess-exited-with-error
+  
+  × Preparing metadata (pyproject.toml) did not run successfully.
+  │ exit code: 1
+  ╰─> [23 lines of output]
+      + meson setup /tmp/pip-install-4be9jexw/pygobject_aa4deea57a5c4502b435bad2c1c3d8d4 /tmp/pip-install-4be9jexw/pygobject_aa4deea57a5c4502b435bad2c1c3d8d4/.mesonpy-s4wdw17p -Dbuildtype=release -Db_ndebug=if-release -Db_vscrt=md -Dtests=false -Dwheel=true --wrap-mode=nofallback --native-file=/tmp/pip-install-4be9jexw/pygobject_aa4deea57a5c4502b435bad2c1c3d8d4/.mesonpy-s4wdw17p/meson-python-native-file.ini
+      The Meson build system
+      Version: 1.7.2
+      Source dir: /tmp/pip-install-4be9jexw/pygobject_aa4deea57a5c4502b435bad2c1c3d8d4
+      Build dir: /tmp/pip-install-4be9jexw/pygobject_aa4deea57a5c4502b435bad2c1c3d8d4/.mesonpy-s4wdw17p
+      Build type: native build
+      Project name: pygobject
+      Project version: 3.52.3
+      C compiler for the host machine: cc (gcc 11.4.0 "cc (Ubuntu 11.4.0-1ubuntu1~22.04) 11.4.0")
+      C linker for the host machine: cc ld.bfd 2.38
+      Host machine cpu family: x86_64
+      Host machine cpu: x86_64
+      Program python3 found: YES (/home/elisa/anaconda3/envs/tfg/bin/python)
+      Found pkg-config: YES (/usr/bin/pkg-config) 0.29.2
+      Run-time dependency python found: YES 3.9
+      Found CMake: /usr/bin/cmake (3.22.1)
+      Run-time dependency girepository-2.0 found: NO (tried pkgconfig and cmake)
+      Not looking for a fallback subproject for the dependency girepository-2.0 because:
+      Use of fallback dependencies is disabled.
+      
+      ../meson.build:31:9: ERROR: Dependency 'girepository-2.0' is required but not found.
+      
+      A full log can be found at /tmp/pip-install-4be9jexw/pygobject_aa4deea57a5c4502b435bad2c1c3d8d4/.mesonpy-s4wdw17p/meson-logs/meson-log.txt
+      [end of output]
+  
+  note: This error originates from a subprocess, and is likely not a problem with pip.
+error: metadata-generation-failed
 
+× Encountered error while generating package metadata.
+╰─> See above for output.
+
+note: This is an issue with the package mentioned above, not pip.
+hint: See above for details.
+```
+
+Leyendo foros he visto que no hay soporte para python mayor de 3.5, por lo que no puedo probar esta librería. ([respuestas](https://github.com/beeware/toga/issues/3143))
+ 

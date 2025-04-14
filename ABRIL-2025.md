@@ -200,5 +200,5 @@ note: This is an issue with the package mentioned above, not pip.
 hint: See above for details.
 ```
 
-Leyendo foros he visto que no hay soporte para python mayor de 3.5, por lo que no puedo probar esta librería. ([respuestas](https://github.com/beeware/toga/issues/3143))
+Leyendo foros he visto que no hay soporte para ubuntu 22.04, por lo que no puedo probar esta librería. ([respuestas](https://github.com/beeware/toga/issues/3143))
  

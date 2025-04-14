@@ -127,3 +127,14 @@ Ahora que he conseguido que reconozaca caras y resgistre caras desconocidas voy 
 
 Como estoy programando en python, buscando cómo crear la interfaz he encontrado que puedo usar las librerías como Tkinter, PyGObject, PyGTK.
 
+- Información sobre [Tkinter](https://docs.python.org/es/3.13/library/tkinter.html)
+
+- [código tinker](https://github.com/Kalebu/Python-CameraApp/blob/master/app.py)
+
+He utilizado el código anterior de base para ver cómo funciona el módulo tkinter.
+
+Este es un ejemplo de la salida. 
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/2a179197-010e-49fb-bd44-98f3f1cd12f5" width="500" style="display: inline-block;" />
+</p>

@@ -211,7 +211,7 @@ Leyendo foros he visto que no hay soporte para ubuntu 22.04, por lo que no puedo
 
 <br>
 
-### PySide6
+### PySide6 
 
 Pyside6 ofrece una api más moderna y que permite una mayor personalización.
 
@@ -236,7 +236,7 @@ pip install PyQt6
 ```
 <br>
 
-### Interacción humano-robot
+### Interacción humano-robot :robot: 
 
 Mientras voy probando cómo hacer la interfaz también estoy buscando información sobre la interacción entre la máquina y la persona.
 
@@ -245,3 +245,5 @@ He encontrado:
 - DialogFlow [(dialogflow)](https://cloud.google.com/dialogflow/docs)
 
 - Rasa [(rasa)](https://rasa.com/)
+
+- TinyLlama [(tinyllama)](https://github.com/jzhang38/TinyLlama)

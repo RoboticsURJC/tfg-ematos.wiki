@@ -257,3 +257,15 @@ Para instalar dialogflow, he utilizado el siguiente comando.
 ```bash
 sudo snap install cxcli
 ```
+
+**Crear proyecto**
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/2c7a5b53-6079-4c04-a5ec-bdfa8b15ce8a" width="500" style="display: inline-block;" />
+</p>
+
+**Habilitar API**
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/d5f473f6-e0f4-4dd5-8925-d74379b52a94" width="500" style="display: inline-block;" />
+</p>

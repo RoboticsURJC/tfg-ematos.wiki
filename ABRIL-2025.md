@@ -234,3 +234,14 @@ He solucionado este problema instalando una librería ([solución](https://stack
 sudo apt install libxcb-cursor0
 pip install PyQt6
 ```
+<br>
+
+### Interacción humano-robot
+
+Mientras voy probando cómo hacer la interfaz también estoy buscando información sobre la interacción entre la máquina y la persona.
+
+He encontrado:
+
+- DialogFlow [dialogflow](https://cloud.google.com/dialogflow/docs)
+
+

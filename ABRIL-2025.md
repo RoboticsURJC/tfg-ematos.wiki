@@ -252,11 +252,7 @@ He encontrado:
 
 #### - DialogFlow
 
-Para instalar dialogflow, he utilizado el siguiente comando.
-
-```bash
-sudo snap install cxcli
-```
+Para instalar dialogflow
 
 **Crear proyecto**
 
@@ -269,3 +265,96 @@ sudo snap install cxcli
 <p align="center">
   <img src="https://github.com/user-attachments/assets/d5f473f6-e0f4-4dd5-8925-d74379b52a94" width="500" style="display: inline-block;" />
 </p>
+
+
+```bash
+./install.sh 
+Welcome to the Google Cloud CLI!
+
+To help improve the quality of this product, we collect anonymized usage data
+and anonymized stacktraces when crashes are encountered; additional information
+is available at <https://cloud.google.com/sdk/usage-statistics>. This data is
+handled in accordance with our privacy policy
+<https://cloud.google.com/terms/cloud-privacy-notice>. You may choose to opt in this
+collection now (by choosing 'Y' at the below prompt), or at any time in the
+future by running the following command:
+
+    gcloud config set disable_usage_reporting false
+
+Do you want to help improve the Google Cloud CLI (y/N)?  N
+
+
+Your current Google Cloud CLI version is: 518.0.0
+The latest available version is: 518.0.0
+
+┌─────────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+│                                                    Components                                                   │
+├───────────────┬──────────────────────────────────────────────────────┬──────────────────────────────┬───────────┤
+│     Status    │                         Name                         │              ID              │    Size   │
+├───────────────┼──────────────────────────────────────────────────────┼──────────────────────────────┼───────────┤
+│ Not Installed │ App Engine Go Extensions                             │ app-engine-go                │   4.7 MiB │
+│ Not Installed │ Appctl                                               │ appctl                       │  21.0 MiB │
+│ Not Installed │ Artifact Registry Go Module Package Helper           │ package-go-module            │   < 1 MiB │
+│ Not Installed │ Cloud Bigtable Command Line Tool                     │ cbt                          │  19.1 MiB │
+│ Not Installed │ Cloud Bigtable Emulator                              │ bigtable                     │   7.8 MiB │
+│ Not Installed │ Cloud Datastore Emulator                             │ cloud-datastore-emulator     │  36.2 MiB │
+│ Not Installed │ Cloud Firestore Emulator                             │ cloud-firestore-emulator     │  46.9 MiB │
+│ Not Installed │ Cloud Pub/Sub Emulator                               │ pubsub-emulator              │  62.4 MiB │
+│ Not Installed │ Cloud Run Proxy                                      │ cloud-run-proxy              │  13.3 MiB │
+│ Not Installed │ Cloud SQL Proxy v2                                   │ cloud-sql-proxy              │  14.9 MiB │
+│ Not Installed │ Cloud Spanner Emulator                               │ cloud-spanner-emulator       │  37.7 MiB │
+│ Not Installed │ Google Container Registry's Docker credential helper │ docker-credential-gcr        │   1.8 MiB │
+│ Not Installed │ Kustomize                                            │ kustomize                    │   4.3 MiB │
+│ Not Installed │ Log Streaming                                        │ log-streaming                │  18.2 MiB │
+│ Not Installed │ Managed Flink Client                                 │ managed-flink-client         │ 383.4 MiB │
+│ Not Installed │ Minikube                                             │ minikube                     │  45.2 MiB │
+│ Not Installed │ Nomos CLI                                            │ nomos                        │  33.3 MiB │
+│ Not Installed │ On-Demand Scanning API extraction helper             │ local-extract                │  31.6 MiB │
+│ Not Installed │ Skaffold                                             │ skaffold                     │  32.9 MiB │
+│ Not Installed │ Spanner migration tool                               │ spanner-migration-tool       │  28.1 MiB │
+│ Not Installed │ Terraform Tools                                      │ terraform-tools              │  66.6 MiB │
+│ Not Installed │ anthos-auth                                          │ anthos-auth                  │  22.0 MiB │
+│ Not Installed │ config-connector                                     │ config-connector             │  91.1 MiB │
+│ Not Installed │ enterprise-certificate-proxy                         │ enterprise-certificate-proxy │  10.5 MiB │
+│ Not Installed │ gcloud Alpha Commands                                │ alpha                        │   < 1 MiB │
+│ Not Installed │ gcloud Beta Commands                                 │ beta                         │   < 1 MiB │
+│ Not Installed │ gcloud app Java Extensions                           │ app-engine-java              │ 128.3 MiB │
+│ Not Installed │ gcloud app Python Extensions                         │ app-engine-python            │   3.8 MiB │
+│ Not Installed │ gcloud app Python Extensions (Extra Libraries)       │ app-engine-python-extras     │   < 1 MiB │
+│ Not Installed │ gke-gcloud-auth-plugin                               │ gke-gcloud-auth-plugin       │   3.5 MiB │
+│ Not Installed │ istioctl                                             │ istioctl                     │  24.7 MiB │
+│ Not Installed │ kpt                                                  │ kpt                          │  15.1 MiB │
+│ Not Installed │ kubectl                                              │ kubectl                      │   < 1 MiB │
+│ Not Installed │ kubectl-oidc                                         │ kubectl-oidc                 │  22.0 MiB │
+│ Not Installed │ pkg                                                  │ pkg                          │           │
+│ Installed     │ BigQuery Command Line Tool                           │ bq                           │   1.8 MiB │
+│ Installed     │ Bundled Python 3.12                                  │ bundled-python3-unix         │  89.2 MiB │
+│ Installed     │ Cloud Storage Command Line Tool                      │ gsutil                       │  11.8 MiB │
+│ Installed     │ Google Cloud CLI Core Libraries                      │ core                         │  21.4 MiB │
+│ Installed     │ Google Cloud CRC32C Hash Tool                        │ gcloud-crc32c                │   1.4 MiB │
+└───────────────┴──────────────────────────────────────────────────────┴──────────────────────────────┴───────────┘
+To install or remove components at your current SDK version [518.0.0], run:
+  $ gcloud components install COMPONENT_ID
+  $ gcloud components remove COMPONENT_ID
+
+To update your SDK installation to the latest version [518.0.0], run:
+  $ gcloud components update
+
+
+Modify profile to update your $PATH and enable shell command completion?
+
+Do you want to continue (Y/n)?  Y
+
+The Google Cloud SDK installer will now prompt you to update an rc file to bring the Google Cloud 
+CLIs into your environment.
+
+Enter a path to an rc file to update, or leave blank to use [/home/elisa/.bashrc]:  
+Backing up [/home/elisa/.bashrc] to [/home/elisa/.bashrc.backup].
+[/home/elisa/.bashrc] has been updated.
+
+==> Start a new shell for the changes to take effect.
+
+
+For more information on how to get started, please visit:
+  https://cloud.google.com/sdk/docs/quickstarts
+```

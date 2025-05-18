@@ -4,6 +4,12 @@ Estas semanas he estado intentando arreglar el entrenamiento con YOLO porque hac
 
 Estoy probando a detectar caras usando la librería face_recognition y me he apoyado en un ejemplo que he encontrada para probarlo. [face-recognition](https://pypi.org/project/face-recognition/)
 
+He tenido que instalar el módulo:
+
+```bash
+pip3 install face_recognition
+```
+
 El código original da fallo:
 
 ```bash

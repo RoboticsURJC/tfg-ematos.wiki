@@ -10,3 +10,4 @@
 - [Marzo 2025](MARZO-2025)
 - [Abril 2025](ABRIL-2025)
 - [Mayo 2025](MAYO-2025)
+- [Junio 2025](JUNIO-2025)

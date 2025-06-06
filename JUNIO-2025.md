@@ -4,7 +4,7 @@ Tras varios problemas de compatibilidad con versiones de python y buscando soluc
 
 He instalado Raspberry Pi Os Legacy (bulleye) cuya última actualización es de el **6/05/2025** porlo que está bastante actualizado.
 
-He decidio instalar está versión porque viene con python 3.8 por defecto, siendo compatible con la google coral.
+He decidio instalar está versión porque viene con python 3.9 por defecto, siendo compatible con la google coral.
 
 
 ```bash
@@ -25,3 +25,7 @@ He solucionado este error:
 ```bash
  sudo apt install libblas3 libatlas-base-dev libopenblas-base
 ```  
+
+```bash
+pip install opencv-python
+```

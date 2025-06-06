@@ -6,6 +6,13 @@ He instalado Raspberry Pi Os Legacy (bulleye) cuya última actualización es de 
 
 He decidio instalar está versión porque viene con python 3.9 por defecto, siendo compatible con la google coral.
 
+Tras instalar el nuevo sistema, tengo que rehacer el código de la interfaz que ya tenía hecho debido a diversos motivos:
+
+- No tengo compatibildad con PySide6 por lo que voy a usar PyQt5.
+- Tengo que usar el módulo de la cámara en vez de la cámara del portátil.
+- No puedo usar facer_recognition ya que necesito usar la google coral que utiliza tensores.
+
+
 
 ```bash
 Traceback (most recent call last):

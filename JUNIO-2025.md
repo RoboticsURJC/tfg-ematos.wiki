@@ -65,3 +65,61 @@ Voy a probar a usar Blazeface para detectar carar, para ello, he tenido que inst
 pip3 install tflite-runtime
 ``` 
 
+Para saber como manejar los tensores he encontrado esta página: [tensores](https://gist.github.com/ShawnHymel/a0dcef36e6724bdc3781b09555a51c67)
+
+El modelo preentrenado para la detección de caras lo he encontrado en la siguiente página: [modelo](https://ai.google.dev/edge/mediapipe/solutions/vision/face_detector?hl=es-419)
+
+Con esto puedo probar la detección de personas en la raspberry usando la google coral pero me ha dado el siguiente error al intentar lanzar el código
+
+```bash
+python3 blaze-face-test.py 
+
+A module that was compiled using NumPy 1.x cannot be run in
+NumPy 2.0.2 as it may crash. To support both 1.x and 2.x
+versions of NumPy, modules must be compiled with NumPy 2.0.
+Some module may need to rebuild instead e.g. with 'pybind11>=2.12'.
+
+If you are a user of the module, the easiest solution will be to
+downgrade to 'numpy<2' or try to upgrade the affected module.
+We expect that some modules will need time to support NumPy 2.
+
+Traceback (most recent call last):  File "/home/elisa/tfg-ematos/test/detection/blaze-face-test.py", line 4, in <module>
+    from picamera2 import Picamera2, Preview
+  File "/usr/lib/python3/dist-packages/picamera2/__init__.py", line 9, in <module>
+    from .picamera2 import Picamera2, Preview
+  File "/usr/lib/python3/dist-packages/picamera2/picamera2.py", line 23, in <module>
+    from picamera2.encoders import Encoder, H264Encoder, MJPEGEncoder, Quality
+  File "/usr/lib/python3/dist-packages/picamera2/encoders/__init__.py", line 3, in <module>
+    from .jpeg_encoder import JpegEncoder
+  File "/usr/lib/python3/dist-packages/picamera2/encoders/jpeg_encoder.py", line 3, in <module>
+    import simplejpeg
+  File "/usr/lib/python3/dist-packages/simplejpeg/__init__.py", line 1, in <module>
+    from ._jpeg import encode_jpeg
+Traceback (most recent call last):
+  File "__init__.pxd", line 882, in numpy.import_array
+AttributeError: _ARRAY_API not found
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/elisa/tfg-ematos/test/detection/blaze-face-test.py", line 4, in <module>
+    from picamera2 import Picamera2, Preview
+  File "/usr/lib/python3/dist-packages/picamera2/__init__.py", line 9, in <module>
+    from .picamera2 import Picamera2, Preview
+  File "/usr/lib/python3/dist-packages/picamera2/picamera2.py", line 23, in <module>
+    from picamera2.encoders import Encoder, H264Encoder, MJPEGEncoder, Quality
+  File "/usr/lib/python3/dist-packages/picamera2/encoders/__init__.py", line 3, in <module>
+    from .jpeg_encoder import JpegEncoder
+  File "/usr/lib/python3/dist-packages/picamera2/encoders/jpeg_encoder.py", line 3, in <module>
+    import simplejpeg
+  File "/usr/lib/python3/dist-packages/simplejpeg/__init__.py", line 1, in <module>
+    from ._jpeg import encode_jpeg
+  File "simplejpeg/_jpeg.pyx", line 17, in init simplejpeg._jpeg
+  File "__init__.pxd", line 884, in numpy.import_array
+ImportError: numpy.core.multiarray failed to import
+```
+y lo he solucionado:
+
+``` bash 
+pip3 install numpy==1.24.4 --force-reinstall
+````

@@ -47,7 +47,9 @@ Para utilizar la cámara he seguido la siguiente guía: [Pi Camera](https://proj
 
 ## Coral USB Accelerator
 
-El acelerador USB Coral agrega un coprocesador Edge TPU a su sistema, lo que permite la inferencia de aprendizaje automático de alta velocidad en una amplia gama de sistemas, simplemente conectándolo a un puerto USB.
+El acelerador USB Coral agrega un coprocesador Edge TPU a su sistema, lo que permite la inferencia de aprendizaje automático de alta velocidad en una amplia gama de sistemas, simplemente conectándolo a un puerto USB. 
+
+Para instalarla seguir los siguientes pasos: [google-coral](https://coral.ai/docs/accelerator/get-started/#requirements)
 
 <br>
 
@@ -56,4 +58,3 @@ El acelerador USB Coral agrega un coprocesador Edge TPU a su sistema, lo que per
 width="400">
 </p>
 
-[google-coral](https://coral.ai/docs/accelerator/get-started/#requirements)

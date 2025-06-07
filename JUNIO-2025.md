@@ -67,7 +67,7 @@ pip3 install tflite-runtime
 
 Para saber como manejar los tensores he encontrado esta página: [tensores](https://gist.github.com/ShawnHymel/a0dcef36e6724bdc3781b09555a51c67)
 
-El modelo preentrenado para la detección de caras lo he encontrado en la siguiente página: [modelo](https://duckduckgo.com/?q=blazeface.tflite&t=raspberrypi&ia=web)
+El modelo preentrenado para la detección de caras lo he encontrado en la siguiente página: [modelo](https://github.com/ibaiGorordo/BlazeFace-TFLite-Inference/tree/main/models)
 
 Con esto puedo probar la detección de personas en la raspberry usando la google coral pero me ha dado el siguiente error al intentar lanzar el código
 

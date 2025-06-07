@@ -14,7 +14,6 @@ pip install opencv-python
 
 Para instalar la google coral he seguido los siguientes comandos:
 
-[mobilefacenet tflite](https://github.com/MCarlomagno/FaceRecognitionAuth/blob/master/assets/mobilefacenet.tflite)
 ``` bash 
  echo "deb https://packages.cloud.google.com/apt coral-edgetpu-stable main" | sudo tee /etc/apt/sources.list.d/coral-edgetpu.list
 
@@ -130,4 +129,5 @@ Para el reconocimiento de personas voy a utilizar mobilefacenet que utiliza embe
 
 Me he ayudado del siguiente código: [mobilefacenet](https://www.kaggle.com/code/jasonhcwong/mobilefacenet)
 
+[mobilefacenet tflite](https://github.com/MCarlomagno/FaceRecognitionAuth/blob/master/assets/mobilefacenet.tflite)
 

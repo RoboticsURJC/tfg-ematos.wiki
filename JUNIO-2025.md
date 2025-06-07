@@ -132,3 +132,18 @@ Me he ayudado del siguiente código: [mobilefacenet](https://www.kaggle.com/code
 [mobilefacenet tflite](https://github.com/MCarlomagno/FaceRecognitionAuth/blob/master/assets/mobilefacenet.tflite)
 
 Casi tengo el programa de detección y reconocimiento facial, solo tengo que retocar el dataset de personas conocidas para comprobar si me está fallando el reconocimiento por eso.
+
+En el código he añadido un try cath para comprobar que se está usando la google coral para ejecutar el código:
+
+```bash
+try:
+    detector = tflite.Interpreter(
+        model_path="face_detection_front.tflite",
+        experimental_delegates=[tflite.load_delegate('libedgetpu.so.1')]
+    )
+
+    print(" \n-------- Edge TPU detected and working -------- \n")
+except Exception as e:
+    print("Error at charging Edge TPU:", e)
+    detector = tflite.Interpreter(model_path="face_detection_front.tflite")
+```

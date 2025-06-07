@@ -131,3 +131,4 @@ Me he ayudado del siguiente código: [mobilefacenet](https://www.kaggle.com/code
 
 [mobilefacenet tflite](https://github.com/MCarlomagno/FaceRecognitionAuth/blob/master/assets/mobilefacenet.tflite)
 
+Casi tengo el programa de detección y reconocimiento facial, solo tengo que retocar el dataset de personas conocidas para comprobar si me está fallando el reconocimiento por eso.

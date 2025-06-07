@@ -55,3 +55,5 @@ El acelerador USB Coral agrega un coprocesador Edge TPU a su sistema, lo que per
 <img src="https://github.com/user-attachments/assets/4425023d-7508-4d82-b97f-74a4a072e519"
 width="400">
 </p>
+
+[google-coral](https://coral.ai/docs/accelerator/get-started/#requirements)

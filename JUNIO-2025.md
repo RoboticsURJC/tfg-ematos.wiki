@@ -1,4 +1,4 @@
-## Semana 1 (05/06/2025 - 11/06/2025)
+## Semana 1 (05/06/2025 - 08/06/2025)
 
 Tras varios problemas de compatibilidad con versiones de python y buscando soluciones he decido probar a cambiar la versión de raspberry pi os que tenía instalado.
 

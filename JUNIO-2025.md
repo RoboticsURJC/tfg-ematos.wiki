@@ -54,7 +54,6 @@ Me estoy ayudando de diferentes páginas para para entender y empezar a crear la
 
 - [Cámara en directo](https://www.tutorialspoint.com/creating-a-camera-application-using-pyqt5)
 
-<br>
 
 #### Detección
 

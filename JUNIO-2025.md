@@ -53,3 +53,15 @@ He solucionado este error:
 Me estoy ayudando de diferentes páginas para para entender y empezar a crear la interfaz:
 
 - [Cámara en directo](https://www.tutorialspoint.com/creating-a-camera-application-using-pyqt5)
+
+<br>
+
+#### Detección
+
+Voy a probar a usar Blazeface para detectar carar, para ello, he tenido que instalar la librería de tensorflow lite(para que no sea tan pesada para la raspberry):
+<br>
+
+```bash
+pip3 install tflite-runtime
+``` 
+

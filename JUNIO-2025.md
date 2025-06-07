@@ -12,8 +12,6 @@ Tras instalar el nuevo sistema, tengo que rehacer el código de la interfaz que 
 - Tengo que usar el módulo de la cámara en vez de la cámara del portátil.
 - No puedo usar facer_recognition ya que necesito usar la google coral que utiliza tensores.
 
-
-
 ```bash
 Traceback (most recent call last):
   File "/home/elisa/tfg-ematos/test/apis/tkinter-interface.py", line 1, in <module>
@@ -36,3 +34,7 @@ He solucionado este error:
 ```bash
 pip install opencv-python
 ```
+
+Me estoy ayudando de diferentes páginas para para entender y empezar a crear la interfaz:
+
+- [Cámara en directo](https://www.tutorialspoint.com/creating-a-camera-application-using-pyqt5)

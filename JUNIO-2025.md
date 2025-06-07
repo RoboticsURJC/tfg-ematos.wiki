@@ -123,3 +123,11 @@ y lo he solucionado:
 ``` bash 
 pip3 install numpy==1.24.4 --force-reinstall
 ````
+
+#### Reconocimiento
+
+Para el reconocimiento de personas voy a utilizar mobilefacenet que utiliza embeddings faciales para luego compararlos. 
+
+Me he ayudado del siguiente código: [mobilefacenet](https://www.kaggle.com/code/jasonhcwong/mobilefacenet)
+
+

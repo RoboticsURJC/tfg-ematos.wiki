@@ -147,3 +147,6 @@ except Exception as e:
     print("Error at charging Edge TPU:", e)
     detector = tflite.Interpreter(model_path="face_detection_front.tflite")
 ```
+
+
+

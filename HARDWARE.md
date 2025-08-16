@@ -58,3 +58,14 @@ Para instalarla seguir los siguientes pasos: [google-coral](https://coral.ai/doc
 width="400">
 </p>
 
+<br>
+
+## Intel® Neural Compute Stick 2
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/e82f9ffa-d87b-48ca-b99e-0f1e58e80222"
+width="600">
+</p>
+<br>
+
+La Neural Compute Stick 2 (NCS2)  es una unidad USB que ofrece acceso a las funciones de una red neuronal sin necesidad de usar un hardware de grandes dimensiones y costoso. Le permite integrar una solución de visión informática e inteligencia artificial (AI) a sus dispositivos de extremo e IoT.

@@ -16,4 +16,9 @@ por lo que descarté esta solución también.
 
 Este repo tiene un script que te automatiza los pasos de instalacion de librerias y dependecias de openvino [script útil](https://github.com/EthanGaoTianyu/NCS2Data/blob/main/Shell%20code/OpenVINORuntime.sh) me funcionó hasta cierto punto pero no acabó de compilar.
 
-Así que finalmente, sin la neural stick funcianando y sin encontrar una solución óptima de reconocimiento facial con el 
+Así que finalmente, sin la neural stick funcianando y sin encontrar una solución óptima de reconocimiento facial con la google coral he decidido pasar a otro planteamiento.
+
+La raspberry va ser el núcleo de los sensores y todo lo hardware y mi portátil va a ser el "cerebro".
+Va ser como un sistema distribuido.
+El portátil y la raspberry **tienen que estar conectados a la misma red** para que funcione. 
+

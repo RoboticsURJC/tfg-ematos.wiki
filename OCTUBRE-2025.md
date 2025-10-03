@@ -22,3 +22,7 @@ La raspberry va ser el núcleo de los sensores y todo lo hardware y mi portátil
 Va ser como un sistema distribuido.
 El portátil y la raspberry **tienen que estar conectados a la misma red** para que funcione. 
 
+Este es un poco el principio del funcionamiento que tengo por ahora:
+<img width="743" height="502" alt="image" src="https://github.com/user-attachments/assets/e631b4e6-1687-430e-8a56-2d29f16dd06b" />
+
+

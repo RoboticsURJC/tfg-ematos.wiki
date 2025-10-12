@@ -24,4 +24,21 @@ El portátil y la raspberry **tienen que estar conectados a la misma red** para 
 Este es un poco el principio del funcionamiento que tengo por ahora:
 <img width="743" height="502" alt="image" src="https://github.com/user-attachments/assets/e631b4e6-1687-430e-8a56-2d29f16dd06b" />
 
+# Semana 2 (05/10/2025 - 12/10/2025)
+
+Esta semana he tenido reunión con mi tutor Julio y me ha dado alguno consejos para mejorar mi planteamiento.
+
+Está bien la idea de cliente-servidor pero hay que medir la latencia que hay entre ellos porque podría ser un problema en la aplicación.
+
+También me ha ayudado con la idea del diseño del robot:
+
+- No debería tener una altura mayor que la de nuestros ojos cuando estamos sentados.
+
+- La pantalla no puede ser muy pequeña.
+
+Además, también he aprovechado para comprar algunas cosillas para empezar a "trastear"
+
+<br>
+
+<img width="753" height="769" alt="image" src="https://github.com/user-attachments/assets/415e5240-f68f-4e97-b913-86f82ec99fc6" />
 

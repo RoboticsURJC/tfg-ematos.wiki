@@ -42,3 +42,8 @@ Además, también he aprovechado para comprar algunas cosillas para empezar a "t
 
 <img width="753" height="769" alt="image" src="https://github.com/user-attachments/assets/415e5240-f68f-4e97-b913-86f82ec99fc6" />
 
+# Semana 3 (19/10/2025-25/10/2025)
+
+Me han llegado las componentes que pedí, así que voy a "cacharrear" un poco esta semana.
+
+[servo ejemplo](https://www.tecnosalva.com/control-de-un-servomotor-con-arduino/)

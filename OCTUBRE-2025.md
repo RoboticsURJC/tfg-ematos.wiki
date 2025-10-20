@@ -47,3 +47,5 @@ Además, también he aprovechado para comprar algunas cosillas para empezar a "t
 Me han llegado las componentes que pedí, así que voy a "cacharrear" un poco esta semana.
 
 [servo ejemplo](https://www.tecnosalva.com/control-de-un-servomotor-con-arduino/)
+
+[modulo lcd ejemplo](https://forum.arduino.cc/t/arduino-mega-y-pantalla-tft-psi-ili9341/353430)

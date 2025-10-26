@@ -88,5 +88,6 @@ print(self.picam2.camera_config)
 ``` python
 'format': 'XBGR8888'
 ```
+<br>
 
 :exclamation:  Para solucionar el problema hay que eliminar la conversión de BGR a RGB, y el formato de QImage de RGB888 a RGBA8888 :exclamation: 

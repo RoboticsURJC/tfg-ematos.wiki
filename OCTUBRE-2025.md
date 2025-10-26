@@ -49,3 +49,42 @@ Me han llegado las componentes que pedí, así que voy a "cacharrear" un poco es
 [servo ejemplo](https://www.tecnosalva.com/control-de-un-servomotor-con-arduino/)
 
 [modulo lcd ejemplo](https://forum.arduino.cc/t/arduino-mega-y-pantalla-tft-psi-ili9341/353430)
+
+Además también he estado probando código, pero me ha estado dando fallo la imagen pues me salía azul al intentar usar la librería pyside5.
+
+
+<br>
+
+``` python 
+def update_frame(self):
+        frame = self.picam2.capture_array()
+        if frame is not None:
+            frame = cv2.flip(frame, 1)
+
+            # Aseguramos que el frame sea continuo en memoria
+            frame = np.ascontiguousarray(frame)
+
+            # Convertir correctamente a RGB para mostrar
+            rgb = cv2.cvtColor(frame, cv2.COLOR_BGR2RGB)
+
+            h, w, ch = rgb.shape
+            bytes_per_line = ch * w
+
+            img = QImage(rgb.data, w, h, bytes_per_line, QImage.Format_RGB888)
+            pixmap = QPixmap.fromImage(img).scaled(640, 480, Qt.KeepAspectRatio)
+            self.image_label.setPixmap(pixmap)
+
+            # Guardamos el frame original (BGR) para enviar al servidor
+            self.current_frame = frame
+
+```
+
+Para ver el formato de la imagen que devuelve la camera pi 
+
+``` python
+print(self.picam2.camera_config)
+```
+
+``` python
+'format': 'XBGR8888'
+```

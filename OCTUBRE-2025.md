@@ -118,3 +118,50 @@ Hice dos versiones, una con la librería de tinker y otra con pyside.
 
 **PYSIDE5:**
 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/07f91036-0496-4e83-9b4d-77c8cc27ae59" width="45%">
+  <img src="https://github.com/user-attachments/assets/c11525d9-43b2-4b17-adc3-253ee292dab4" width="50%">
+</p>
+
+<br>
+<br>
+
+En el servidor se puede observar: 
+
+<img width="740" height="374" alt="Screenshot from 2025-11-02 13-51-31" src="https://github.com/user-attachments/assets/7a583e6f-2eef-4c0f-a5ed-26b3e5e24031" />
+
+<br>
+
+<br>
+
+<br>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/1095ec35-3b4b-4de9-beea-9fa070bbeb4b" width="45%">
+  <img src="https://github.com/user-attachments/assets/a78dcb40-9231-4c39-9750-137a59871e71" width="50%">
+</p>
+<br>
+<br>
+<br>
+
+En el servidor se puede observar: 
+
+<img width="740" height="374" alt="Screenshot from 2025-11-02 13-53-10" src="https://github.com/user-attachments/assets/5e43a5da-5f5a-4be1-869d-fd190a015ecb" />
+
+
+<br>
+<br>
+<br>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/dcc178d9-cabf-441b-a881-348311de559a" width="45%">
+  <img src="https://github.com/user-attachments/assets/8281dbec-f582-4aba-87ae-c99eb7c64bc0" width="50%">
+</p>
+
+<br>
+<br>
+
+
+En el servidor se puede observar: 
+
+<img width="740" height="374" alt="Screenshot from 2025-11-02 13-54-08" src="https://github.com/user-attachments/assets/6229f9c1-698d-4260-90d3-5d150620fd4c" />

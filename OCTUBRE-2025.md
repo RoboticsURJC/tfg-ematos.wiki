@@ -91,3 +91,30 @@ print(self.picam2.camera_config)
 <br>
 
 :exclamation:  Para solucionar el problema hay que eliminar la conversión de BGR a RGB, y el formato de QImage de RGB888 a RGBA8888 :exclamation: 
+
+<br>
+
+# Semana 4 (27/10/2025-31/10/2025)
+
+Ya tengo la interfaz más o menos bonita para el registro.
+
+Hice dos versiones, una con la librería de tinker y otra con pyside.
+
+**TINKER:**
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/d8834fc5-67b7-4ba7-9c5d-bb71718e85f4" width="45%">
+  <img src="https://github.com/user-attachments/assets/67030ab1-9c3c-465f-9ba2-048568c3fce9" width="45%">
+</p>
+
+<br>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/54887d1c-5b99-4ee3-aa04-de9363f002b5" width="45%">
+  <img src="https://github.com/user-attachments/assets/09812693-a4de-4f71-9346-2984f6705316" width="45%">
+</p>
+
+<br>
+
+**PYSIDE5:**
+

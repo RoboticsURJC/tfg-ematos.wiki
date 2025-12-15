@@ -14,4 +14,4 @@
 - [Agosto 2025](AGOSTO-2025)
 - [Octubre 2025](OCTUBRE-2025)
 - [Noviembre 2025](NOVIEMBRE-2025)
-- [Diciembre](DICIEMBRE-2025)
+- [Diciembre 2025](DICIEMBRE-2025)

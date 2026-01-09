@@ -11,3 +11,15 @@ Adjunto esquema de los pines de la raspberry para poder ver los pines que tiene.
 <p align="center">
   <img src="https://github.com/user-attachments/assets/5b1bb4c0-9a74-4e8b-85d8-333277912360" width="50%">
 </p>
+
+<br>
+
+Como necesito conectar pines como MISO o SCK he encontrado un esquema de pines detallado para aclararme mejor como conectar los cables de la LCD a la raspberry.
+
+<br>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/ebe30d0d-f0d0-4bc9-8d07-2927a62d0bac" width="60%">
+</p>
+
+<br>

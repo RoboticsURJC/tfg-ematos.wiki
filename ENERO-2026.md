@@ -19,7 +19,7 @@ Como necesito conectar pines como MISO o SCK he encontrado un esquema de pines d
 <br>
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/ebe30d0d-f0d0-4bc9-8d07-2927a62d0bac" width="60%">
+  <img src="https://github.com/user-attachments/assets/ebe30d0d-f0d0-4bc9-8d07-2927a62d0bac" width="70%">
 </p>
 
 <br>

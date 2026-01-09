@@ -6,4 +6,8 @@ Esta semana intentaré dejar a punto el LCD de la "cara" del robot.
  
 Adjunto esquema de los pines de la raspberry para poder ver los pines que tiene.
 
-<img width="901" height="881" alt="image" src="https://github.com/user-attachments/assets/5b1bb4c0-9a74-4e8b-85d8-333277912360" />
+<br>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/5b1bb4c0-9a74-4e8b-85d8-333277912360" width="50%">
+</p>

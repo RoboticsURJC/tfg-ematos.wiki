@@ -25,3 +25,31 @@ Como necesito conectar pines como MISO o SCK he encontrado un esquema de pines d
 <br>
 
 La información la he encontrado en esta página: [conexiones](https://www.luisllamas.es/pinput-raspberry-pi/)
+
+Gracias a estos esquemas he podido conectar el LCD aunque he tenido un fallo al conectar un pin del led. 
+
+Para comprar que está bien
+
+Hay que conetarlo al pin 3.3V
+
+
+<br>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/52ed0492-ca7f-4242-af4d-be61de0fa76a" width="70%">
+</p>
+
+<br>
+
+Una vez conectado el led correctamente se ha encendido el display:
+
+
+<br>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/205c92d1-cb38-49cc-8229-81c1d38b636c" width="50%">
+</p>
+
+<br> 
+
+

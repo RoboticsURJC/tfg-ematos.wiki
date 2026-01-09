@@ -23,3 +23,5 @@ Como necesito conectar pines como MISO o SCK he encontrado un esquema de pines d
 </p>
 
 <br>
+
+La información la he encontrado en esta página: [conexiones](https://www.luisllamas.es/pinput-raspberry-pi/)

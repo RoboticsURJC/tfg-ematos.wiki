@@ -53,3 +53,20 @@ Una vez conectado el led correctamente se ha encendido el display:
 <br> 
 
 
+Los pines que he utilizado son: 
+
+``` bash
+
+MOSI (SDI) = PIN 19
+MISO (SDO) = PIN 21
+CLK (SCK) = PIN 23
+CS = PIN 24
+VCC = 3.3V
+GND = GND
+DC = PIN 16
+RESET = PIN 18
+LED = PIN 1
+
+```
+
+

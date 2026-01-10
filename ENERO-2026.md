@@ -69,4 +69,32 @@ LED = PIN 1
 
 ```
 
+He tenido que instalar libreria de **adafruit_ili9341** (he tenido que forzar la instalación porque sino me daba error y lo instalado con **--break-system-packages**) para poder utilizar el LCD con la raspberry.
+
+Una he conseguido instalar las librerías, he probado a dibujar unos ojos, con diferentes estilos.
+
+<br>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/c614895a-2278-48bc-b314-0676de4743ba"  width="50%">
+</p>
+
+<br>
+
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/143cdac3-a501-4ca2-8211-d8545640a956"  width="50%">
+</p>
+
+<br>
+
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/a2ab575b-a6b3-414c-8bd4-ee0f7c66c083"  width="25%">
+</p>
+
+<br>
+
+
+
 

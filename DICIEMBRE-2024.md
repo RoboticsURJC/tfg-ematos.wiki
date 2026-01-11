@@ -22,6 +22,11 @@ He encontrado esta página que dice que la solución es crear un entorno virtual
 
 <br>
 
+
+***
+
+<br>
+
 ## Semana 2 (2/12/24 - 8/12/24)
 
 Hablando con mi compañera Julia entendí que tenía que entrenar el modelo en mi pc y luego utilizarlo en las raspberry porque sino me iba a dar muchos problemas, como ya me están dando.
@@ -105,7 +110,13 @@ El resultado de combinar yolo y MTCNN es el siguiente:
 
 <br>
 
-## Semana 2 (9/12/24 - 15/12/24)
+
+
+***
+
+<br>
+
+## Semana 3 (9/12/24 - 15/12/24)
 
 Esta semana voy a dedicarla a probar algoritmos de identificación facial.
 
@@ -194,7 +205,11 @@ También he intentado utilizar el repositorio que contiene la fuente pero las ú
 Preguntando a mi tutor Julio y me ha dicho que probablemente no me funcione porque las librerías están obsoletas.
 
 
-## Semana 3 (16/12/24 - 22/12/24)
+***
+
+<br>
+
+## Semana 4 (16/12/24 - 22/12/24)
 
 Esta semana continuo probando modelos de reconocimento facial.
 
@@ -222,6 +237,10 @@ También me ha sugerido que me lea el tfg de uno de sus alumnos [TFG Javier Mart
 
 
 
-## Semana 4 (23/12/24 - 29/12/24)
+***
+
+<br>
+
+## Semana 5 (23/12/24 - 29/12/24)
 
 Ya estamos de vacaciones de Navidad y empiezan los examenes finales por lo que podré avanzar poquito esta semana.

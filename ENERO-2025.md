@@ -7,6 +7,10 @@ Estudiando para el examen de robótica de servicios, más concretamente el tema 
 
 
 
+***
+
+<br>
+
 ## Semana 4 (20/01/25 - 26/01/2025)
 
 Esta semana intentaré generar el dataset, ya que no he tenido mucho tiempo con los examenes y las fiestas.

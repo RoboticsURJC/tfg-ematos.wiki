@@ -88,6 +88,12 @@ Estos vídeos me han ayudado a enteder como funcionan los ficheros que se han de
 
 <br>
 
+
+
+***
+
+<br>
+
 ## Semana 2 (10/02/24 - 16/02/2025)
 
 El etiquetado que hice la semana pasada es útil para etiquetar nuevos objetos para identificación de YOLO pero no es lo más eficiente para reconocer caras.
@@ -243,6 +249,11 @@ Se ha instalado pero de todas formas sigue sin detectarme GPU.
 **Finalmente, ultrasonic y keras me dan problemas de compatibilidad por lo que voy a realizar la identificación de personas mediantes YOLO únicamente, considerando que las personas que tiene que identificar es una clase de YOLO.**
 
 
+***
+
+<br>
+
+
 ## Semana 3 (17/02/24 - 23/02/2025)
 Entrenamiento del modelo YOLO con el dataset que he generado con imagenes de mi hermano y mías.
 
@@ -381,6 +392,12 @@ Algunos de los resultados del entremiento
    <img src="https://github.com/user-attachments/assets/4557ebb9-bbb8-40e5-bf5e-9e3d55c0ccb0" 
       width="600">
 </p>
+
+
+
+***
+
+<br>
 
 ## Semana 4 (24/02/24 - 2/03/2025)
 

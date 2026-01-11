@@ -12,6 +12,11 @@ Tras decidir (por el momento) qué voy hacer, estoy viendo cómo modificar el mo
 
 <br>
 
+
+***
+
+<br>
+
 ## Semana 2 (4/11/24 - 10/11/24)
 
 He estado mirando cómo modificar el modelo 3D.
@@ -28,6 +33,10 @@ He buscado cómo modificar ficheros stl (ficheros para impresión 3D) y me he ap
 width="600">
 </p>
 
+
+<br>
+
+***
 
 <br>
 
@@ -64,6 +73,11 @@ libcamera-hello --timeout 0
 
 <br>
 
+
+***
+
+<br>
+
 ## Semana 4 (18/11/24 - 24/11/24)
 
 Esta semana  me he centrado en buscar y probar algoritmos de detección de caras.
@@ -83,6 +97,11 @@ He utilizado el algoritmo que se describe en el artículo en una asignatura de l
 
 Por ello, voy a probar YOLO para detectar las caras.
 
+
+<br>
+
+
+***
 
 <br>
 

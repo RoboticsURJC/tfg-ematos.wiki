@@ -148,6 +148,11 @@ except Exception as e:
     detector = tflite.Interpreter(model_path="face_detection_front.tflite")
 ```
 
+
+***
+
+<br>
+
 ## Semana 2 (09/06/2025 - 15/06/2025)
 
 [LFFD](https://github.com/YonghaoHe/LFFD-A-Light-and-Fast-Face-Detector-for-Edge-Devices)

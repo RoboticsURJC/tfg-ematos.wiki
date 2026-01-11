@@ -95,6 +95,10 @@ Una he conseguido instalar las librerías, he probado a dibujar unos ojos, con d
 
 <br>
 
+Además de los ojos también estoy con la interacción humano-robot y para ello me he instalado la librería de SpeechRecognition usando estas fuentes de información: [Speech Recognition using raspberry pi 4](https://www.theengineeringprojects.com/2022/05/speech-recognition-system-using-raspberry-pi-4.html) y [Problema con instalación SpeechRecognition](https://stackoverflow.com/questions/53425242/install-speechrecognition-in-raspberry-python)
 
+``` bash
 
+sudo pip3 install SpeechRecognition --break-system-packages
 
+``` 

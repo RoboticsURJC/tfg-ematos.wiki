@@ -127,6 +127,12 @@ Para introducir el nombre de la persona he utilizado input, pero es una función
 
 <br>
 
+
+
+***
+
+<br>
+
 ## Semana 3 (14/04/2025 - 20/04/2025)
 
 Ahora que he conseguido que reconozaca caras y resgistre caras desconocidas voy a intentar hacer una interfaz para el usuario.

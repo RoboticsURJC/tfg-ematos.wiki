@@ -118,3 +118,34 @@ Haciendo una pequeña prueba, he conseguido grabar un audio corto y que lo trasc
 </p>
 
 <br>
+
+
+***
+
+<br>
+
+# Semana 3 (12/01/2026 - 18/01/2026)
+
+Esta semana sigo trabajando en diferentes frentes.
+
+He añadido el botón para encender la raspberry 
+
+<br>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/beea9e33-7666-4b6e-9db9-25c849724926"   width="60%">
+</p>
+
+<br>
+
+Vídeo demostración:
+
+<br>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/119b0594-16dd-475f-8572-5649e57f9f37"   width="60%">
+</p>
+
+<br>
+
+

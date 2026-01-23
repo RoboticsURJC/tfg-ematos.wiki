@@ -149,3 +149,49 @@ Vídeo demostración:
 <br>
 
 
+***
+
+<br>
+
+# Semana 4 (18/01/2026 - 25/01/2026)
+
+Esta semana he estado arreglando el uso del botón para encender, apagar y reinicar la raspberry.
+
+He buscado como hacerlo y me he basado en la siguiente página para hacerlo: [boton](http://kio4.com/raspberry/3B_apagar_pulsador.htm)
+
+
+``` python 
+#!/usr/bin/python3
+import RPi.GPIO as GPIO
+import time
+import os
+
+BOTON = 17          # PIN 11
+TIEMPO_REINICIO = 4   # segundos
+
+GPIO.setmode(GPIO.BCM)
+GPIO.setup(BOTON, GPIO.IN, pull_up_down=GPIO.PUD_UP)
+
+try:
+    while True:
+        if GPIO.input(BOTON) == GPIO.LOW:
+            t0 = time.time()
+
+            # mientras esté pulsado
+            while GPIO.input(BOTON) == GPIO.LOW:
+                time.sleep(0.05)
+
+            duracion = time.time() - t0
+
+            if duracion >= TIEMPO_REINICIO:
+                os.system("reboot")
+            else:
+                os.system("shutdown -h now")
+
+        time.sleep(0.1)
+
+except KeyboardInterrupt:
+    GPIO.cleanup()
+``` 
+
+Este fichero lo he dejado en **/usr/local/bin**

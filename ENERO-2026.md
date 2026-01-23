@@ -194,4 +194,15 @@ except KeyboardInterrupt:
     GPIO.cleanup()
 ``` 
 
-Este fichero lo he dejado en **/usr/local/bin**
+Este fichero lo he dejado en **/usr/local/bin** y luego he creado el servicio **power_button.service** en /etc/systemd/system/.
+
+Para que se ejecute el script hay que cargar el servicio de la siguiente forma:
+
+``` 
+sudo systemctl daemon-reload
+sudo systemctl enable power_button.service
+sudo systemctl start power_button.service
+
+Una vez que he el botón ha funcionado voy a añadir un led para poder comprobar de forma visual cómo van las cosas.
+
+``` 

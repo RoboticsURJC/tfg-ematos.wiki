@@ -205,3 +205,42 @@ sudo systemctl start power_button.service
 ``` 
 
 Una vez que he el botón ha funcionado voy a añadir un led para poder comprobar de forma visual cómo van las cosas.
+
+<br>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/00d79b5d-1c8b-48a3-ae1e-019fb98b55e4"   width="60%">
+</p>
+
+<br>
+
+
+Ha funcionado el botón pero solo para una acción, o para **enceder** o para **apagar** pero las dos cosas a la vez no.
+
+***
+
+También he estado intentanto probar las ruedas para empezar con el montaje de la parte física del robot y he tenido que añadir los cables al motor:
+
+<br>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/03a1bfaa-c152-4ce5-87b1-2d42ebda979a"   width="20%">
+</p>
+
+<br>
+
+Además he temido que pedir un componente para poder conectarlo a la raspberry:
+
+
+***
+
+Por otro lado he cambiado la expresión facial del robot:
+
+<br>
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/5428c556-5a90-45fd-82c5-9c358d694e53"   width="50%">
+</p>
+
+<br>
+
+

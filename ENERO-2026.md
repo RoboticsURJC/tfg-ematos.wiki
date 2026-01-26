@@ -244,3 +244,4 @@ Por otro lado he cambiado la expresión facial del robot:
 <br>
 
 
+[vosk models](https://alphacephei.com/vosk/models)

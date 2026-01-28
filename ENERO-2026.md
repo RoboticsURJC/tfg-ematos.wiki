@@ -245,3 +245,4 @@ Por otro lado he cambiado la expresión facial del robot:
 
 
 [vosk models](https://alphacephei.com/vosk/models)
+[tts](https://pidiylab.com/text-to-speech-raspberry-pi-piper/)

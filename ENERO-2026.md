@@ -249,3 +249,5 @@ Por otro lado he cambiado la expresión facial del robot:
 [tts](https://pidiylab.com/text-to-speech-raspberry-pi-piper/)
 
 [git piper](https://github.com/rhasspy/piper)
+
+[piper voice](https://huggingface.co/rhasspy/piper-voices/tree/main/es/es_ES/carlfm/x_low)

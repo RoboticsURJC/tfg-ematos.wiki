@@ -243,11 +243,50 @@ Por otro lado he cambiado la expresión facial del robot:
 
 <br>
 
+***
 
-[vosk models](https://alphacephei.com/vosk/models)
+# Semana 5 (26/01/2026 - 31/01/2026)
 
-[tts](https://pidiylab.com/text-to-speech-raspberry-pi-piper/)
+Esta semana me he llegado el controlador que pedí para poder usar las rueda del robot y poder conectarlo a la raspberry.
 
-[git piper](https://github.com/rhasspy/piper)
+<br>
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/4e88cd1c-acb2-4d05-bffb-500124f0c159"   width="30%">
+</p>
 
-[piper voice](https://huggingface.co/rhasspy/piper-voices/tree/main/es/es_ES/carlfm/x_low)
+<br>
+
+Además de ello también he estado probando **vosk** como stt (speech to text) y **piper** como tts (text to spech) para ver como funcionaba una posible interación humano robot.
+
+He encontrado información en las siguientes páginas:
+
+- [vosk models](https://alphacephei.com/vosk/models)
+
+- [tts](https://pidiylab.com/text-to-speech-raspberry-pi-piper/)
+
+- [git piper](https://github.com/rhasspy/piper)
+
+- [piper voice](https://huggingface.co/rhasspy/piper-voices/tree/main/es/es_ES/carlfm/x_low)
+
+<br>
+
+Elegí distintos modelos de voz pero alguno no funcionaba del todo bien:
+
+<br>
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/4e88cd1c-acb2-4d05-bffb-500124f0c159"   width="30%">
+</p>
+<br>
+
+
+
+<p align="center">
+  <video width="30%" controls>
+    <source src="https://github.com/user-attachments/assets/a72aaa01-69cc-4ded-b652-66d7d3be7a91" type="video/mp4">
+  </video>
+</p>
+
+
+
+https://github.com/user-attachments/assets/a72aaa01-69cc-4ded-b652-66d7d3be7a91
+

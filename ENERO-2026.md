@@ -272,21 +272,12 @@ He encontrado información en las siguientes páginas:
 
 Elegí distintos modelos de voz pero alguno no funcionaba del todo bien:
 
-<br>
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/4e88cd1c-acb2-4d05-bffb-500124f0c159"   width="30%">
-</p>
-<br>
-
-
-
-<p align="center">
-  <video width="30%" controls>
-    <source src="https://github.com/user-attachments/assets/a72aaa01-69cc-4ded-b652-66d7d3be7a91" type="video/mp4">
-  </video>
-</p>
-
-
-
 https://github.com/user-attachments/assets/a72aaa01-69cc-4ded-b652-66d7d3be7a91
+
+<br>
+
+Este funcionaba bien pero la voz no me convence del todo y también es verdad que tarda bastante en responder.
+
+https://github.com/user-attachments/assets/76f7bff4-aaf4-406e-a821-d6ef41ee7044
+
 

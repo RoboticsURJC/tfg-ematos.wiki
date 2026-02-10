@@ -16,7 +16,7 @@ Por otro lado, he buscado la hoja de espeficaciones del controlador L298N para e
 
 Los pines de las raspberry que llevo utilizados hasta el momento son:
 
-- [x] Pin 3.3 (1) -> Pantalla led
+- [x] Pin 3.3V (1) -> Pantalla led
 - [x] Pin 5V (2) -> Botón apagado 
 - [ ] Pin GPIO2 (3) 
 - [ ] Pin 5V (4)  
@@ -31,27 +31,28 @@ Los pines de las raspberry que llevo utilizados hasta el momento son:
 - [x] Pin GPIO13 (13) -> Botón apagado
 - [ ] Pin GND (14)
 - [ ] Pin GPIO22 (15) 
-- [ ] Pin  (16) -> Pantalla led 
-- [ ] Pin 3.3 (1) -> Pantalla led
-- [ ] Pin 3.3 (1) -> Pantalla led 
-- [ ] Pin 3.3 (1) -> Pantalla led
-- [ ] Pin 3.3 (1) -> Pantalla led
-- [ ] Pin 3.3 (1) -> Pantalla led
-- [ ] Pin 3.3 (1) -> Pantalla led 
-- [ ] Pin 3.3 (1) -> Pantalla led
-- [ ] Pin 3.3 (1) -> Pantalla led 
-- [ ] Pin 3.3 (1) -> Pantalla led
-- [ ] Pin 3.3 (1) -> Pantalla led
-- [ ] Pin 3.3 (1) -> Pantalla led
-- [ ] Pin 3.3 (1) -> Pantalla led 
-- [ ] Pin 3.3 (1) -> Pantalla led
-- [ ] Pin 3.3 (1) -> Pantalla led 
-- [ ] Pin 3.3 (1) -> Pantalla led
-- [ ] Pin 3.3 (1) -> Pantalla led
-- [ ] Pin 3.3 (1) -> Pantalla led
-- [ ] Pin 3.3 (1) -> Pantalla led 
-- [ ] Pin 3.3 (1) -> Pantalla led
-- [ ] Pin 3.3 (1) -> Pantalla led
+- [x] Pin GPIO23 (16) -> Pantalla led (DC)
+- [ ] Pin 3.3V (17)
+- [x] Pin GPIO24 (18) -> Pantalla led (Reset) 
+- [x] Pin GPIO10 (19) -> Pantalla led (MOSI)
+- [ ] Pin GND (20) 
+- [x] Pin GPIO9 (21) -> Pantalla led (MISO)
+- [ ] Pin GPIO25 (22)  
+- [x] Pin GPIO11 (23) -> Pantalla led (CLK)
+- [x] Pin GPIO8 (24) -> Pantalla led (CS) 
+- [ ] Pin GND (25) 
+- [ ] Pin GPIO27 (26) 
+- [ ] Pin DNC (27) 
+- [ ] Pin DNC (28) 
+- [ ] Pin GPIO5 (29)
+- [ ] Pin GND (30) 
+- [ ] Pin GPIO6 (31) 
+- [ ] Pin GPIO12 (32) 
+- [x] Pin GPIO13 (33) -> Led de encendido
+- [ ] Pin GND (34) 
+- [x] Pin GPIO19 (35) -> Led de encendido
+- [x] Pin GPIO16 (36) -> Led de encendido
+- [ ] Pin GPIO26 (37)
 - [ ] Pin GPIO20 (38) 
 - [x] Pin GPIO39 (39) -> Botón apagado
 - [ ] Pin GPIO21 (40)

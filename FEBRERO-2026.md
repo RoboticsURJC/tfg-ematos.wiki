@@ -78,7 +78,7 @@ Así es como se va el controlador conectado a la rueda:
 <br>
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/92e04406-c0cf-4ecf-bc9e-b7fe677bc1f7" width="60%">
+  <img src="https://github.com/user-attachments/assets/92e04406-c0cf-4ecf-bc9e-b7fe677bc1f7" width="70%">
 </p>
 
 <br>

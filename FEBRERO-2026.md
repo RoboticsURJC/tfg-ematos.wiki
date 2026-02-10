@@ -56,3 +56,32 @@ Los pines de las raspberry que llevo utilizados hasta el momento son:
 - [ ] Pin GPIO20 (38) 
 - [x] Pin GPIO39 (39) -> Botón apagado
 - [ ] Pin GPIO21 (40)
+
+<br>
+
+Para alimentar el controlador necesito 12 voltios por lo que he usado un cargador antiguo que tenía por casa.
+
+Para poder conectar el cargador al controlador he tendido que pelar el cable.
+
+
+<br>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/daac15d7-b970-4149-bb45-7c9276f5d405" width="30%">
+</p>
+
+<br>
+
+Así es como se va el controlador conectado a la rueda:
+
+
+<br>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/92e04406-c0cf-4ecf-bc9e-b7fe677bc1f7" width="60%">
+</p>
+
+<br>
+
+
+

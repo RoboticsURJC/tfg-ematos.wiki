@@ -83,5 +83,15 @@ Así es como se va el controlador conectado a la rueda:
 
 <br>
 
+Como el motor no se ha encendido, tengo que usar el multímetro para ver si se está conectado mal algun cable.
 
+Mientras arreglo eso, voy a empezar con el desarrollo de los juegos.
+
+Como estoy trabajando con la raspberry voy a usar la librería [pygame](https://www.pygame.org/news) de python para programar los juegos ya que no es muy pesado.
+
+Para instalarlo:
+
+``` bash 
+sudo apt install python3-pygame
+``` 
 

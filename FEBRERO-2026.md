@@ -95,3 +95,34 @@ Para instalarlo:
 sudo apt install python3-pygame
 ``` 
 
+
+***
+# Semana 2 (16/02/2026 - 22/02/2026)
+
+Ya me ha llegado la pila para el multímetro, por lo que ya puedo comprobar la polaridad de los cables.
+
+<br>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/45acf9a0-12a2-4786-86e0-357e44ef9de1" width="60%">
+</p>
+
+Al hacer las mediciones, me di cuenta de que estaba poniendo los cables al revés, el gnd en el vcc y vicersa.
+
+
+<br>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/b8181be3-e3b1-45bf-acdd-feeba3d2fac5" width="60%">
+</p>
+
+Si el voltaje es positivo, el cable que es medido por la pata roja es VCC, en mi caso estaba usando el contrario.  
+
+Una vez he arreglado las conexiones, se ha encendido el led del controlador:
+
+<br>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/926d74d5-98fb-4ba0-8370-a181a0aa42ff" width="60%">
+</p>
+

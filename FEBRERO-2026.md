@@ -126,3 +126,13 @@ Una vez he arreglado las conexiones, se ha encendido el led del controlador:
   <img src="https://github.com/user-attachments/assets/926d74d5-98fb-4ba0-8370-a181a0aa42ff" width="60%">
 </p>
 
+Rueda en funcionamiento:
+
+<br>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/1d1ee5ca-a232-4ec9-8df0-b36940e2a9c3" width="60%">
+</p>
+
+
+

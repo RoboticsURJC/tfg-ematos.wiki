@@ -138,3 +138,19 @@ Rueda en funcionamiento:
 
 Para los juegos he encotrado un ejemplo para generar un juego de memoria en el siguiente repo: [juego memoria](https://github.com/parzibyte/memoria-python)
 
+Este es el ejemplo que dan:
+
+
+<br>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/e5b684df-128f-4e05-a68f-814c2f4e7bac" width="50%">
+</p>
+
+Lo he cambiado un poco la interaz para hacerlo más interactivo:
+
+<br>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/fc1764dc-ca27-4a11-af22-307d5e8ae286" width="50%">
+</p>

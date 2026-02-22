@@ -134,5 +134,7 @@ Rueda en funcionamiento:
   <img src="https://github.com/user-attachments/assets/1d1ee5ca-a232-4ec9-8df0-b36940e2a9c3" width="60%">
 </p>
 
+<br>
 
+Para los juegos he encotrado un ejemplo para generar un juego de memoria en el siguiente repo: [juego memoria](https://github.com/parzibyte/memoria-python)
 

@@ -154,3 +154,13 @@ Lo he cambiado un poco la interaz para hacerlo más interactivo:
 <p align="center">
   <img src="https://github.com/user-attachments/assets/fc1764dc-ca27-4a11-af22-307d5e8ae286" width="50%">
 </p>
+
+<br>
+
+Añadiendo alguna mejora:
+
+<br>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/ff7e87e2-f29f-42f0-8cf2-9c0244a88fa5" width="50%">
+</p>

@@ -185,3 +185,5 @@ Para hacer una prueba de que funciona:
 ``` bash
 pico2wave es-ES -w=prueba.wav "Hola, esto es una prueba en Raspberry Pi" && aplay prueba.wav
 ``` 
+
+He encontrado esta informacion aquí: [picotts](https://forums.raspberrypi.com/viewtopic.php?t=220494)

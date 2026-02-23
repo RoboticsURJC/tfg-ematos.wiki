@@ -170,7 +170,18 @@ Añadiendo alguna mejora:
 ***
 # Semana 3 (23/02/2026 - 28/02/2026)
 
+
+El modo de interacción offline va un poco lento en la primera intervención por lo que voy a probar con otro modelo de TTS a ver si va más rápido.
+
+Para ello he tenido que instalar:
+
 ``` bash
 sudo apt install libttspico-utils -y
 
+``` 
+
+Para hacer una prueba de que funciona:
+
+``` bash
+pico2wave es-ES -w=prueba.wav "Hola, esto es una prueba en Raspberry Pi" && aplay prueba.wav
 ``` 

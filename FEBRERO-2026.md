@@ -164,3 +164,13 @@ Añadiendo alguna mejora:
 <p align="center">
   <img src="https://github.com/user-attachments/assets/ff7e87e2-f29f-42f0-8cf2-9c0244a88fa5" width="50%">
 </p>
+
+<br>
+
+***
+# Semana 3 (23/02/2026 - 28/02/2026)
+
+``` bash
+sudo apt install libttspico-utils -y
+
+``` 

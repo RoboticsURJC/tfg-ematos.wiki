@@ -187,3 +187,12 @@ pico2wave es-ES -w=prueba.wav "Hola, esto es una prueba en Raspberry Pi" && apla
 ``` 
 
 He encontrado esta informacion aquí: [picotts](https://forums.raspberrypi.com/viewtopic.php?t=220494)
+
+<br>
+
+https://github.com/user-attachments/assets/5b91ca0d-b5dd-4d78-96a0-18676a7917a4
+
+
+
+
+

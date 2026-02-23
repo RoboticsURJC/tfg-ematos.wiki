@@ -190,7 +190,18 @@ He encontrado esta informacion aquí: [picotts](https://forums.raspberrypi.com/v
 
 <br>
 
+Funcionamiento:
+
+<br>
+
 https://github.com/user-attachments/assets/5b91ca0d-b5dd-4d78-96a0-18676a7917a4
+
+<br>
+
+Una vez que me ha funcionado picotts con bastante soltura, voy a empezar con una conversación un poco más fluida. Para ello voy a usar la biblioteca **speech_recognition** que funciona de forma online.
+
+Como es algo más pesado, el cerebro de la operación va a ser mi portátil **(servidor)** y la raspberry **(cliente)** va a hacer peticiones para las respuestas.
+
 
 
 

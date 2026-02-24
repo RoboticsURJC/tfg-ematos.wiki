@@ -46,16 +46,16 @@ Los pines de las raspberry que llevo utilizados hasta el momento son:
 - [ ] Pin DNC (28) 
 - [ ] Pin GPIO5 (29)
 - [ ] Pin GND (30) 
-- [ ] Pin GPIO6 (31) 
+- [x] Pin GPIO6 (31) Rueda 2
 - [ ] Pin GPIO12 (32) 
-- [x] Pin GPIO13 (33) -> Led de encendido
+- [x] Pin GPIO13 (33) -> Rueda 2
 - [ ] Pin GND (34) 
 - [x] Pin GPIO19 (35) -> Led de encendido
 - [x] Pin GPIO16 (36) -> Led de encendido
 - [ ] Pin GPIO26 (37)
-- [ ] Pin GPIO20 (38) 
+- [x] Pin GPIO20 (38) -> Rueda 1
 - [x] Pin GPIO39 (39) -> Botón apagado
-- [ ] Pin GPIO21 (40)
+- [x] Pin GPIO21 (40) -> Rueda 1
 
 <br>
 

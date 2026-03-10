@@ -61,7 +61,7 @@ Por otro lado también he estado montado una maqueta del robot encartón para ha
 <br>
 
 
-# Semana 1 (09/03/2026 - 15/03/2026)
+# Semana 2 (09/03/2026 - 15/03/2026)
 
 He estado trabajando en el modelo 3D para la impresión de las partes del robot y esto es lo que tengo por ahora:
 

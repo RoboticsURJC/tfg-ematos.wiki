@@ -1,3 +1,39 @@
 # Semana 1 (02/03/2026 - 08/03/2026)
 
 [Sopa de letras](https://github.com/AgusM01/Sopa_De_Letras)
+
+Esta semana he estado arreglando el problema de las ruedas, no funcionaba bien el movimiento porque lo tenía conectado al pin que no era.
+
+Además he aprovechado para pegar bien los cables al motor de las ruedas
+
+<br>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/9526b5ee-2e88-4dc5-af5e-55177818efca" width="50%">
+</p>
+
+<br>
+
+ y conectar bien los cables al controlador.
+
+<br>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/5ad48875-a740-421a-8420-0bf28ac32818" width="50%">
+</p>
+
+<br>
+
+También he añadido un texto en la cara del robot para saber en que estado está:
+
+- Escuchando
+- Hablando 
+- Procesando
+
+<br>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/a784cbcc-3ee2-472c-ad8d-6a939b3386b3" width="40%">
+</p>
+
+<br>

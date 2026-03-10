@@ -59,3 +59,17 @@ Por otro lado también he estado montado una maqueta del robot encartón para ha
 </p>
 
 <br>
+
+
+# Semana 1 (09/03/2026 - 15/03/2026)
+
+He estado trabajando en el modelo 3D para la impresión de las partes del robot y esto es lo que tengo por ahora:
+
+<br>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/fc7f3b6a-e34b-4f62-be11-60a1ad253d84" width="60%">
+</p>
+
+<br>
+

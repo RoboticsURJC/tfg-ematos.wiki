@@ -37,3 +37,13 @@ También he añadido un texto en la cara del robot para saber en que estado est�
 </p>
 
 <br>
+
+Por otro lado también he estado montado una maqueta del robot encartón para hacerme una idea de las dimensiones y de qué necesito.
+
+<br>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/f69f2fb5-ac0d-4db4-bb04-b332d83f6e10"  width="60%">
+</p>
+
+<br>

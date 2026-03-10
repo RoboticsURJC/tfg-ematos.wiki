@@ -47,3 +47,15 @@ Por otro lado también he estado montado una maqueta del robot encartón para ha
 </p>
 
 <br>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/05a9fc57-58a9-4eb5-86d6-f88110ec4a26"  width="30%">
+</p>
+
+<br>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/905b06ce-6094-4ce1-989d-a458a08813fb" width="60%">
+</p>
+
+<br>

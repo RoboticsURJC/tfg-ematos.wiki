@@ -73,3 +73,15 @@ He estado trabajando en el modelo 3D para la impresión de las partes del robot 
 
 <br>
 
+# Semana 3 (16/03/2026 - 22/03/2026)
+
+He hecho algunas mejoras al diseño del robot,además de añadir huecos para algunos sensores que necesita.
+Todavía queda un poco para acabar el diseño pero está cerca.
+
+<br>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/ddfc4d46-a140-499e-b515-89590290f38f" width="60%">
+</p>
+
+<br>

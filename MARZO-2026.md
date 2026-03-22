@@ -1,7 +1,5 @@
 # Semana 1 (02/03/2026 - 08/03/2026)
 
-[Sopa de letras](https://github.com/AgusM01/Sopa_De_Letras)
-
 Esta semana he estado arreglando el problema de las ruedas, no funcionaba bien el movimiento porque lo tenía conectado al pin que no era.
 
 Además he aprovechado para pegar bien los cables al motor de las ruedas
@@ -82,6 +80,26 @@ Todavía queda un poco para acabar el diseño pero está cerca.
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/ddfc4d46-a140-499e-b515-89590290f38f" width="60%">
+</p>
+
+<br>
+
+También he estado trabajando en nuevos juegos como sopa de letras:
+
+La fuente del juego es el siguiente repositorio: [Sopa de letras](https://github.com/AgusM01/Sopa_De_Letras) (pero he hecho mejoras)
+
+<br>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/bc664876-b0ee-446d-8cb3-244d0261c164" width="60%">
+</p>
+
+<br>
+
+<br>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/88f64a95-d4cf-44b3-aab7-fa6564e02f33" width="60%">
 </p>
 
 <br>

@@ -110,3 +110,12 @@ La fuente del juego es el siguiente repositorio: [Sopa de letras](https://github
 [Mistral model](https://huggingface.co/TheBloke/Mistral-7B-v0.1-GGUF/blob/main/mistral-7b-v0.1.Q4_K_M.gguf)
 
 [repositorio llama](https://github.com/ggml-org/llama.cpp)
+
+Para compilar:
+
+``` bash
+cmake -B build
+
+# Para evitar que "pete" el pc usar x cores
+cmake --build build -j4 
+``` 

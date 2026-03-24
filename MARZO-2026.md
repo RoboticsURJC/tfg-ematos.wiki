@@ -107,7 +107,8 @@ La fuente del juego es el siguiente repositorio: [Sopa de letras](https://github
 # Semana 3 (23/03/2026 - 29/03/2026)
 
 
-[Mistral model](https://huggingface.co/TheBloke/Mistral-7B-v0.1-GGUF/blob/main/mistral-7b-v0.1.Q4_K_M.gguf)
+[Modelo Mistral](https://huggingface.co/TheBloke/Mistral-7B-v0.1-GGUF/blob/main/mistral-7b-v0.1.Q4_K_M.gguf)
+[Modelo llama chat](https://huggingface.co/TheBloke/Llama-2-7B-Chat-GGUF/blob/main/llama-2-7b-chat.Q4_K_M.gguf)
 
 [repositorio llama](https://github.com/ggml-org/llama.cpp)
 

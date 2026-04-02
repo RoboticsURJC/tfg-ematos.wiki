@@ -121,3 +121,13 @@ cmake -B build
 # Para evitar que "pete" el pc usar x cores
 cmake --build build -j4 
 ``` 
+
+Bocetos de las piezas del robot que he hecho para tener claras las medidas:
+
+<br>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/b941465a-76f9-42e0-8dab-0d08979c0136" width="70%">
+</p>
+
+<br>

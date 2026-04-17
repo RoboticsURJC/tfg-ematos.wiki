@@ -25,9 +25,12 @@ Durante las últimas dos semanas he estado evaluando distintos modelos de lengua
 
 Para decidir qué modelo se va utilizar, he evaluado la latencia entre el trabajo de servidor-cliente y la calidad de las respuestas.
 
-El trabajo realizado para poder recibir una respuesta es la que se muestra en el diagrama siguiente:
+El trabajo realizado para poder recibir una respuesta es lo que se muestra en el diagrama siguiente:
 
 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/fa388748-6056-44b1-8cdf-60ba2ed988ec" width="50%">
+</p>
 
 
 Los prompts utilizados para la evalución han sido los siguientes:

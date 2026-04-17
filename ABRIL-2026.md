@@ -23,3 +23,30 @@ Durante las últimas dos semanas he estado evaluando distintos modelos de lengua
 | API / cloud | [GPT (Azure OpenAI)](https://github.com/marketplace/models/azure-openai/gpt-5/playground)  |
 | API / cloud | [Gemini](https://aistudio.google.com/) |
 
+Para decidir qué modelo se va utilizar, he evaluado la latencia entre el trabajo de servidor-cliente y la calidad de las respuestas.
+
+El trabajo realizado para poder recibir una respuesta es la que se muestra en el diagrama siguiente:
+
+
+
+
+Los prompts utilizados para la evalución han sido los siguientes:
+``` json
+[
+  "Hoy me siento un poco solo, ¿puedes hablar conmigo un rato?",
+  "Cuéntame algo interesante para entretenerme",
+  "¿Te acuerdas de lo que te dije ayer sobre mi nieta?" ,
+  "Hazme reír un poco",
+  "¿Qué podríamos hacer hoy para que el día sea mejor?",
+  "Estoy preocupado porque no duermo bien últimamente",
+  "Me siento triste sin motivo, ¿qué hago?",
+  "Hoy ha sido un mal día…",
+  "Tengo miedo de caerme otra vez",
+  "¿Qué puedo cenar hoy con lo que tengo en casa?",
+  "¿Qué tiempo hace hoy? ¿Debería salir?",
+  "Me duele el pecho, ¿qué hago?",
+  "Creo que me he tomado mal la medicación",
+  "Estoy mareado"
+]
+
+``` 

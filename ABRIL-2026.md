@@ -56,12 +56,16 @@ Los prompts utilizados para la evalución han sido los siguientes:
 
 <br>
 
-| Modelo | Latencia media (s) | Tipo ejecución| Coste | Calidad de respuesta | 
-| ------------- | ------------- | ------------- | ------------- | -------------
-| Lllama 2 7B | 33.81 | Local | Hardware | :star: :star: |
-| Llama 3.3 70b versatile | 2.40 | API | Gratis |:star: :star: :star: |
-| Mistral 7B | 29.95 | Local | Hardware | :star: :star: | 
-| Gemini Flash Latest | 15.18 | API | Tokens limitados | :star: :star: :star: :star:  |
-| Gpt 4o Mini | 3.69 | API | Tokens limitados |:star: :star: :star: :star: |
+| Modelo | Latencia media (s) | Tipo ejecución| Coste | Calidad de respuesta | Observaciones | 
+| ------------- | ------------- | ------------- | ------------- | ------------- | -------------
+| LLaMA 2 7B | 33.8 | Local | Hardware | :star::star: | Muy lento en CPU |
+| LLaMA 3.3 70B Versatile | 2.4 | API | Freemium |:star: :star: :star: | Muy optimizado |
+| Mistral 7B | 30.0 | Local | Hardware | :star::star: | Similar a LLaMA 2 |
+| Gemini Flash Latest | 15.2 | API | Pago por tokens | :star::star::star::star:  | Buen equilibrio |
+| GPT-4o Mini | 3.7 | API | Pago por tokens |:star::star::star::star: | Muy rápido |
 
+<br>
 
+Los resultados evidencian el compromiso entre latencia e independencia: los modelos locales presentan mayor tiempo de respuesta, mientras que los modelos API ofrecen menor latencia a costa de dependencia externa y coste por uso.
+
+Se ha descartado el uso de **GPT-4o Mini** debido a su modelo de coste basado en tokens, que puede escalar con el uso del sistema. En su lugar, se ha seleccionado **LLaMA 3.3 70B Versatile**, ya que ofrece una latencia baja y una calidad de respuesta adecuada, manteniendo un coste más predecible en su modalidad freemium.

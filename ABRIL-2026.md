@@ -57,8 +57,9 @@ Los prompts utilizados para la evalución han sido los siguientes:
 | Modelo | Latencia media (s) | Tipo ejecución| Coste | Calidad de respuesta | 
 | ------------- | ------------- | ------------- | ------------- | -------------
 | Lllama 2 7B | 33.80962789936356 | Local | Hardware | :star: :star: |
-| Llama 3.3 70b versatile | 2.401690596357152 | API |  |:star: :star: :star: |
+| Llama 3.3 70b versatile | 2.401690596357152 | API | Gratis |:star: :star: :star: |
 | Mistral 7B | 29.95603764300001 | Local | Hardware | :star: :star: | 
 | Gemini Flash Latest | 15.176469349571562 | API | Tokens limitados | :star: :star: :star: :star:  |
 | Gpt 4o Mini | 3.6908136937143223 | API | Tokens limitados |:star: :star: :star: :star: |
+
 

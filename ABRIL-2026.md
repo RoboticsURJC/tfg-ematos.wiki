@@ -1,4 +1,4 @@
-# Semana 3 (13/03/2026 - 19/03/2026)
+# Semana 3 (13/04/2026 - 19/04/2026)
 
 Ya casi está acabado el modelo 3D del robot para su impresión, solo faltan algunos huecos para añadir tornillos.
 
@@ -101,4 +101,7 @@ De cualquier forma, he comprado una nueva cámara USB para poder seguir avanzado
 Otro problema que ha surgido en estos días, es en relación con el modelo 3D del robot.
 
 Estoy utilizando la impresora de un amigo,  dicha impresora no puede imprimir de una sola pieza algunas partes del robot. Tengo que buscar una solución para que el robot sea estable y no se rompa ya que algunas piezas van a estar formadas por varias partes.
+
+
+# Semana 4 (20/04/2026 - 26/04/2026)
 

@@ -69,3 +69,36 @@ Los prompts utilizados para la evalución han sido los siguientes:
 Los resultados evidencian el compromiso entre latencia e independencia: los modelos locales presentan mayor tiempo de respuesta, mientras que los modelos API ofrecen menor latencia a costa de dependencia externa y coste por uso.
 
 Se ha descartado el uso de **GPT-4o Mini** debido a su modelo de coste basado en tokens, que puede escalar con el uso del sistema. En su lugar, se ha seleccionado **LLaMA 3.3 70B Versatile**, ya que ofrece una latencia baja y una calidad de respuesta adecuada, manteniendo un coste más predecible en su modalidad freemium.
+
+<br>
+
+## PROBLEMA DE A LA SEMANA
+
+### PiCamera
+Iba a pasar a integrar todo el sistema, con los avances que he hecho en las diferentes partes del sistema pero de forma inesperada la PiCamera ha dejado de funcionar.
+
+He probado a varios comandos para comprobar si la picamera está siendo detectada por la placa como:
+
+``` bash 
+rpicam-hello
+libcamera-hello --list-cameras
+```
+Pero no aparece que no existen cámaras.
+
+También he probado en hacer :
+
+``` bash
+sudo raspi-config
+```
+
+Para gestionar ajustes del sistema y comprobar si aparece la cámara, pero con el mismo resultado anterior, nada relacionado con la cámara.
+Le he mandado un correo a mi tutor para ver si sabía que ha podido pasar o si conoce alguna solución.
+
+Me ha dicho que puedo probar a reinstalar el SSOO para comprobar que no se me haya quedado pillada la PiCamera.
+De cualquier forma, he comprado una nueva cámara USB para poder seguir avanzado en caso de que la solución no funcione.
+
+### Diseño 3D
+Otro problema que ha surgido en estos días, es en relación con el modelo 3D del robot.
+
+Estoy utilizando la impresora de un amigo,  dicha impresora no puede imprimir de una sola pieza algunas partes del robot. Tengo que buscar una solución para que el robot sea estable y no se rompa ya que algunas piezas van a estar formadas por varias partes.
+

@@ -66,6 +66,8 @@ Los prompts utilizados para la evalución han sido los siguientes:
 
 <br>
 
+[uso de ollama python](https://github.com/ollama/ollama-python)
+
 Los resultados evidencian el compromiso entre latencia e independencia: los modelos locales presentan mayor tiempo de respuesta, mientras que los modelos API ofrecen menor latencia a costa de dependencia externa y coste por uso.
 
 Se ha descartado el uso de **GPT-4o Mini** debido a su modelo de coste basado en tokens, que puede escalar con el uso del sistema. En su lugar, se ha seleccionado **LLaMA 3.3 70B Versatile**, ya que ofrece una latencia baja y una calidad de respuesta adecuada, manteniendo un coste más predecible en su modalidad freemium.

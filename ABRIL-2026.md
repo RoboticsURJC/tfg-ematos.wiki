@@ -104,6 +104,30 @@ Otro problema que ha surgido en estos días, es en relación con el modelo 3D de
 
 Estoy utilizando la impresora de un amigo,  dicha impresora no puede imprimir de una sola pieza algunas partes del robot. Tengo que buscar una solución para que el robot sea estable y no se rompa ya que algunas piezas van a estar formadas por varias partes.
 
+<br>
 
 # Semana 4 (20/04/2026 - 26/04/2026)
 
+Las soluciones propuestas para intentar hacer fucionar la cámara no han funcionado por lo que pasaré a usar la cámara que me he comprado.
+
+Por otro lado ya he acabado el modelo 3D y está en proceso de impresión.
+
+
+**Modelo 3D**
+
+[Screencast from 04-27-2026 04:31:13 PM.webm](https://github.com/user-attachments/assets/2cf7336a-b6b2-4ae6-91cc-4b8d382a4932)
+
+<br>
+
+**Piezas stl**
+
+[Screencast from 04-27-2026 04:38:49 PM.webm](https://github.com/user-attachments/assets/93460b5c-e750-4b2c-aebd-b0a72ddf96ea)
+
+
+En el siguiente enlace se puede encontrar las piezas a imprimir en formato stl y el modelado de las piezas en formao FCStd: [modelo piezas](https://github.com/RoboticsURJC/tfg-ematos/tree/main/3D-model)
+
+<br>
+
+
+
+# Semana 5 (27/04/2026 - 30/04/2026)

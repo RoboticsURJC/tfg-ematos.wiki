@@ -149,11 +149,11 @@ Es una de las alternativas para programar GUI en Python, en vez de usar Tkinter 
 
 <br>
 
-## Arduino IDE
-[IDE link](https://www.arduino.cc/en/software/)
+## Librerías instaladas
 
-<img src="https://github.com/user-attachments/assets/284c445c-b257-43b6-a1e3-ec8beb968684" width="300">
-<br>
-El Arduino IDE es un Entorno de Desarrollo Integrado (IDE) de software libre y de código abierto que sirve para escribir, compilar y cargar programas en placas Arduino. Es la herramienta principal para dar instrucciones a la placa de hardware Arduino y se utiliza para crear prototipos electrónicos en proyectos como sistemas automatizados o de control de luces. 
+```bash
+sudo apt install libportaudio2
+pip install sounddevice --break-system-packages
+```
 
 

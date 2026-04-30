@@ -152,11 +152,14 @@ Es una de las alternativas para programar GUI en Python, en vez de usar Tkinter 
 ## Librerías instaladas
 
 ```bash
+sudo apt nstall ffmpeg
+sudo apt install opencv-contrib-python --break-system-packages
 sudo apt install libportaudio2
 pip install sounddevice --break-system-packages
 pip3 install vosk --break-system-packages
 pip3 install adafruit-blinka --break-system-packages
 sudo pip3 install adafruit-circuitpython-rgb-display --break-system-packages
+sudo apt-get install libttspico-utils
 ```
 
 

@@ -131,3 +131,16 @@ En el siguiente enlace se puede encontrar las piezas a imprimir en formato stl y
 
 
 # Semana 5 (27/04/2026 - 30/04/2026)
+
+He estado escribiendo los capítulos 3, 4,2 y 5 de la memoria durante la semana pasada.
+
+Las piezas del robot se están imprimiendo, por lo que ahora me he centrado más en la parte software e interagración del sistema.
+
+Ahora estoy integrando el audio y el procesamiento del lenguaje, que sigue más o menos los siguientes pasos:
+
+<br>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/1bfc9ddd-a292-4850-be19-a5157fe84bf1" width="70%">
+</p>
+

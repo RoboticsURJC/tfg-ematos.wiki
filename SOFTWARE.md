@@ -160,6 +160,7 @@ pip3 install vosk --break-system-packages
 pip3 install adafruit-blinka --break-system-packages
 sudo pip3 install adafruit-circuitpython-rgb-display --break-system-packages
 sudo apt-get install libttspico-utils
+sudo apt install espeak-ng mbrola mbrola-es1
 ```
 
 

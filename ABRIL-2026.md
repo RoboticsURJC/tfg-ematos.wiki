@@ -144,3 +144,24 @@ Ahora estoy integrando el audio y el procesamiento del lenguaje, que sigue más 
   <img src="https://github.com/user-attachments/assets/1bfc9ddd-a292-4850-be19-a5157fe84bf1" width="70%">
 </p>
 
+<br>
+
+A continuación un vídeo de la ejecución de este flujo:
+
+<br>
+
+https://github.com/user-attachments/assets/a82ed11b-9cbc-40ac-80e6-b743f264c5e7
+
+<br>
+
+He añadido unos plásticos para recoger bien los cables:
+
+
+<br>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/3f2d1926-ee39-431a-93e4-e4b81e2c382b" width="70%">
+</p>
+
+
+

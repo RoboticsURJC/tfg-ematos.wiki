@@ -20,3 +20,4 @@
 - [Marzo 2026](MARZO-2026)
 - [Abril 2026](ABRIL-2026)
 - [Mayo 2026](MAYO-2026)
+- [Junio 2026](JUNIO-2026)

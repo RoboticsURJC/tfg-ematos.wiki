@@ -7,11 +7,66 @@ Demo de funcionamiento parcial:
 https://github.com/user-attachments/assets/2cee5b3f-d066-4827-bfa0-55f1c206aa8a
 
 
+**Montaje del robot:**
+
+<br>
+
+***- Base y lateral:***
 
 <br>
 
 <p align="center">
-  <img src="" width="100%">
+  <img
+    src="https://github.com/user-attachments/assets/716c0390-4626-4f0f-b9c2-2d78ac93eca7"
+    width="300"
+    height="500"
+  >
 </p>
 
 <br>
+
+<p align="center">
+  <img
+    src="https://github.com/user-attachments/assets/4c569778-bc3f-4ba9-af98-610b08c47b68"
+    width="700"
+    height="500"
+  >
+</p>
+
+***- Frontal  cara robot:***
+
+<br>
+
+<p align="center">
+  <img
+    src="https://github.com/user-attachments/assets/9d690a27-cf25-4e4c-aa2c-0e3537f3a284"
+    width="700"
+    height="500"
+  >
+</p>
+
+
+<br>
+
+<p align="center">
+  <img
+    src="https://github.com/user-attachments/assets/2a16b087-176e-4ebc-935f-f9aa9e5383d8"
+    width="700"
+    height="500"
+  >
+</p>
+
+<br>
+
+***- Semi montaje del robot:***
+
+<br>
+
+<p align="center">
+  <img
+    src="https://github.com/user-attachments/assets/0cbecca2-7332-4a3b-aeb7-816acb7acdf5" 
+    width="800"
+    height="500"
+  >
+</p>
+

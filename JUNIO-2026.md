@@ -232,5 +232,6 @@ Las pantallas de la interfaz están casi acabadas:
   >
 </p>
 
+Falta añadir los juegos de memoria y estimulación.
 
 

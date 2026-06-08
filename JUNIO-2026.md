@@ -111,4 +111,126 @@ He agrandado algunos agujeros para poder encajar los tornillos:
   >
 </p>
 
+Las pantallas de la interfaz están casi acabadas:
+
+  
+## Inicio sistema:
+
+<br>
+
+<p align="center">
+  <img
+    src="https://github.com/user-attachments/assets/92616ff0-26b0-4e7d-bc87-870d12cf5f95"   
+    width="800"
+    height="500"
+  >
+</p>
+
+<br>
+
+## Pantalla de login:
+
+<br>
+
+<p align="center">
+  <img
+    src="https://github.com/user-attachments/assets/0d47430b-ddfb-46ec-94a7-d3444e270a3e"  
+    width="800"
+    height="500"
+  >
+</p>
+
+
+
+<br>
+
+
+## Home/Launcher:
+
+<br>
+
+<p align="center">
+  <img
+    src="https://github.com/user-attachments/assets/d92b5a6d-b0b7-428b-8577-019d4bb31283"  
+    width="800"
+    height="500"
+  >
+</p>
+
+<br>
+
+
+## Calendario:
+
+<br>
+
+<p align="center">
+  <img
+    src="https://github.com/user-attachments/assets/53f85945-e450-48a6-b1c9-a48c6e5463b5"  
+    width="800"
+    height="500"
+  >
+</p>
+
+<br>
+
+<p align="center">
+  <img
+    src="https://github.com/user-attachments/assets/933c25d2-d02e-4f9d-89e2-b8f0c0766d68"  
+    width="800"
+    height="500"
+  >
+</p>
+
+<br>
+
+
+## Notas:
+
+<br>
+
+<p align="center">
+  <img
+    src="https://github.com/user-attachments/assets/c72b4904-1924-46c2-88ef-c30076be74fd"  
+    width="800"
+    height="500"
+  >
+</p>
+
+<br>
+
+<p align="center">
+  <img
+    src="https://github.com/user-attachments/assets/52aa88db-2e3f-45b8-93d6-e1d20c571985"
+    width="800"
+    height="500"
+  >
+</p>
+
+<br>
+
+
+## Recordatorios:
+
+<br>
+
+<p align="center">
+  <img
+    src="https://github.com/user-attachments/assets/08874bcb-b999-4f13-8e7f-2f25b8b38f78"  
+    width="800"
+    height="500"
+  >
+</p>
+
+<br>
+
+<p align="center">
+  <img
+    src="https://github.com/user-attachments/assets/7c6a963b-6507-4b0b-aa12-b2b422e3d5cd" 
+    width="800"
+    height="500"
+  >
+</p>
+
+
 

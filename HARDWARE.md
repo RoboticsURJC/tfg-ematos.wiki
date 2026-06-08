@@ -69,3 +69,22 @@ width="600">
 <br>
 
 La Neural Compute Stick 2 (NCS2)  es una unidad USB que ofrece acceso a las funciones de una red neuronal sin necesidad de usar un hardware de grandes dimensiones y costoso. Le permite integrar una solución de visión informática e inteligencia artificial (AI) a sus dispositivos de extremo e IoT.
+
+
+<br>
+
+## Impresora CREALITY CR-6 SE
+
+<br>
+
+La Creality CR-6 SE es una impresora 3D de tecnología FDM (filamento fundido) que destaca por su facilidad de uso y excelente calidad de impresión. Equipada con autonivelación inteligente, placa base ultrasilenciosa y un práctico cajón de herramientas.
+
+<br>
+<p align="center">
+<img src="https://github.com/user-attachments/assets/7a02ca95-0495-45fc-88ff-189dba034d44"
+width="600">
+</p>
+<br>
+
+
+[página creality](https://www.creality.com/es/products/cr-6-se-3d-printer)

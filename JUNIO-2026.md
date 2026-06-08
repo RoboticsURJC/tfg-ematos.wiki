@@ -70,3 +70,45 @@ https://github.com/user-attachments/assets/2cee5b3f-d066-4827-bfa0-55f1c206aa8a
   >
 </p>
 
+<br>
+
+Para que el robot tenga un aspecto más amable, he pitando algunas piezas.
+
+<br>
+
+<p align="center">
+  <img
+    src="https://github.com/user-attachments/assets/8e2f27e9-0861-4164-9886-b5b9fc0fd839" 
+    width="800"
+    height="500"
+  >
+</p>
+
+
+# Semana 2 (08/06/2026 - 14/06/2026)
+
+<br>
+
+He agrandado algunos agujeros para poder encajar los tornillos:
+<br>
+
+<p align="center">
+  <img
+    src="https://github.com/user-attachments/assets/64841723-200c-4ce3-bbc9-e58afe5312eb"  
+    width="800"
+    height="500"
+  >
+</p>
+
+
+<br>
+
+<p align="center">
+  <img
+    src="https://github.com/user-attachments/assets/9778f4bb-ea11-498e-bf9e-f7f8007148f1"   
+    width="800"
+    height="500"
+  >
+</p>
+
+

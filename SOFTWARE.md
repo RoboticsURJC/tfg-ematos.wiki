@@ -163,6 +163,7 @@ sudo apt-get install libttspico-utils
 sudo apt install espeak-ng mbrola mbrola-es1
 sudo apt install gunicorn
 sudo apt-get install python3-pyqt5.qtsvg
+sudo apt install python3-pyqt5.qtwebengine
 ```
 
 

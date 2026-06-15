@@ -251,11 +251,38 @@ Falta añadir los juegos de memoria y estimulación.
 
 <br>
 
+<p align="center">
+  <img
+    src="https://github.com/user-attachments/assets/2da6e2aa-7cf0-48c7-9af5-4943a167c2d2"   
+    width="800"
+    height="500"
+  >
+</p>
+
+<br>
+
+<p align="center">
+  <img
+    src="https://github.com/user-attachments/assets/145a21c6-4f8a-4f0e-a2fa-a19121c0ab0f"
+    width="400"
+    height="400"
+  >
+</p>
+
+<br>
+
+
+
 
 ## Pruebas del sistema
 
 https://github.com/user-attachments/assets/b37c3854-a1c4-4205-b4ea-8b9cfec4ea8e
 
+
+<br>
+
+
+https://github.com/user-attachments/assets/2e0c3baf-774c-47d1-9b34-a740d48fe1ed
 
 
 

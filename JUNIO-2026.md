@@ -235,3 +235,27 @@ Las pantallas de la interfaz están casi acabadas:
 Falta añadir los juegos de memoria y estimulación.
 
 
+# Semana 3 (15/06/2026 - 21/06/2026)
+
+## Sistema hardware 
+
+<br>
+
+<p align="center">
+  <img
+    src="https://github.com/user-attachments/assets/be213d49-db55-43f9-b165-82ea24fd5d6c"  
+    width="800"
+    height="500"
+  >
+</p>
+
+<br>
+
+
+## Pruebas del sistema
+
+https://github.com/user-attachments/assets/b37c3854-a1c4-4205-b4ea-8b9cfec4ea8e
+
+
+
+

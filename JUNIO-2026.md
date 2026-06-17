@@ -272,6 +272,15 @@ Falta añadir los juegos de memoria y estimulación.
 <br>
 
 
+<p align="center">
+  <img
+    src="https://github.com/user-attachments/assets/f305d9fa-43c8-4dac-a7a4-5020bbed5f5f"
+    width="600"
+    height="400"
+  >
+</p>
+
+<br>
 
 
 ## Pruebas del sistema
@@ -283,6 +292,30 @@ https://github.com/user-attachments/assets/b37c3854-a1c4-4205-b4ea-8b9cfec4ea8e
 
 
 https://github.com/user-attachments/assets/2e0c3baf-774c-47d1-9b34-a740d48fe1ed
+
+<br>
+
+### - Prueba de led de estado
+
+<br>
+
+
+https://github.com/user-attachments/assets/503bdb12-b94d-41e3-bec7-09334abe5595
+
+<br>
+
+### - Prueba recordatorios/eventos por voz
+
+<br>
+
+
+https://github.com/user-attachments/assets/07de42f8-0812-469b-8412-cd592899f121
+
+
+<br>
+
+
+https://github.com/user-attachments/assets/17205909-3a62-456c-890e-16e276d0f5d6
 
 
 

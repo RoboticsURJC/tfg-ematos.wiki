@@ -295,6 +295,12 @@ https://github.com/user-attachments/assets/2e0c3baf-774c-47d1-9b34-a740d48fe1ed
 
 <br>
 
+https://github.com/user-attachments/assets/eaa1b37b-6a7b-47b0-9cf4-a247517f9a91
+
+
+<br>
+
+
 ### - Prueba de led de estado
 
 <br>
@@ -314,8 +320,21 @@ https://github.com/user-attachments/assets/07de42f8-0812-469b-8412-cd592899f121
 
 <br>
 
-
 https://github.com/user-attachments/assets/17205909-3a62-456c-890e-16e276d0f5d6
+
+<br>
+
+
+### - Prueba llm
+
+<br>
+
+Añadir recordatorio no ha funcionado al principio del todo bien, ya que el parse de las sentencias que escucha era muy rígido.
+
+<br>
+
+https://github.com/user-attachments/assets/dc7d66b9-c06d-44b7-ab30-0b6eac88204a
+
 
 
 

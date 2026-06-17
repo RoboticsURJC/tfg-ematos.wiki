@@ -315,6 +315,13 @@ https://github.com/user-attachments/assets/503bdb12-b94d-41e3-bec7-09334abe5595
 <br>
 
 
+https://github.com/user-attachments/assets/c647c26a-3f8f-4d15-a4c4-c79b434416de
+
+
+
+<br>
+
+
 https://github.com/user-attachments/assets/07de42f8-0812-469b-8412-cd592899f121
 
 
@@ -335,6 +342,45 @@ Añadir recordatorio no ha funcionado al principio del todo bien, ya que el pars
 
 https://github.com/user-attachments/assets/dc7d66b9-c06d-44b7-ab30-0b6eac88204a
 
+<br>
+
+### - Prueba activacion de asistente por voz
+
+<br>
+
+https://github.com/user-attachments/assets/759c9806-3209-4f75-bf30-71484d5197b6
+
+<br>
+
+
+### - Prueba sugerencia juego/movilidad
+
+<br>
+
+https://github.com/user-attachments/assets/1a019ff5-d9fc-40a8-b373-db682c02b07f
+
+<br>
+
+https://github.com/user-attachments/assets/ac792724-6cb8-4f2f-8d49-616cb53eba92
+
+<br>
+
+### - Prueba juegos
+
+<br>
+
+
+https://github.com/user-attachments/assets/21a78188-ebad-48c8-b4b7-15afcf70cade
+
+<br>
+
+
+https://github.com/user-attachments/assets/52a00b70-76d1-41d0-97d4-e2a906a775aa
+
+<br>
+
+
+https://github.com/user-attachments/assets/aa7a4955-4281-4c89-8ec2-650fe996b228
 
 
 
